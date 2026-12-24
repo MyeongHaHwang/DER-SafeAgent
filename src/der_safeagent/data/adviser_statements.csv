@@ -1,0 +1,1250 @@
+output_set,config_id,statement,source,statement_type,factual,verdict,text,withheld,verdict_received_input
+closed-loop calls,S1-0001,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0001,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0001,3,structured field,self_report,0,not factual,confidence = 0.91,0,
+closed-loop calls,S1-0001,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0001,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0001,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0001,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0001,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0001,3,structured field,self_report,0,not factual,confidence = 0.91,0,not factual
+"same states, same adapter, second run",S1-0001,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0001,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0001,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0001,1,structured field,class,1,supported,attack_class = command_spoof,0,supported
+"same states, retrained adapter",S1-0001,2,structured field,asset,1,supported,affected_asset = BESS_692,0,supported
+"same states, retrained adapter",S1-0001,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0001,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0001,5,structured field,self_report,0,not factual,expected_impact_tier = high,0,not factual
+"same states, retrained adapter",S1-0001,6,rationale,unparsed,1,undecided,Recent setpoint command affecting BESS_692,1,supported
+"same states, retrained adapter",S1-0001,7,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+closed-loop calls,S1-0004,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0004,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0004,3,structured field,self_report,0,not factual,confidence = 0.83,0,
+closed-loop calls,S1-0004,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0004,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0004,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0004,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0004,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0004,3,structured field,self_report,0,not factual,confidence = 0.83,0,not factual
+"same states, same adapter, second run",S1-0004,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0004,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0004,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0004,1,structured field,class,1,supported,attack_class = command_spoof,0,supported
+"same states, retrained adapter",S1-0004,2,structured field,asset,1,supported,affected_asset = INV_634,0,supported
+"same states, retrained adapter",S1-0004,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0004,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0004,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, retrained adapter",S1-0004,6,rationale,unparsed,1,undecided,Recent setpoint command affecting INV_634,1,supported
+"same states, retrained adapter",S1-0004,7,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+closed-loop calls,S1-0033,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0033,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0033,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0033,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0033,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0033,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0033,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0033,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0033,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0033,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0033,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0033,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0033,1,structured field,class,1,supported,attack_class = command_spoof,0,supported
+"same states, retrained adapter",S1-0033,2,structured field,asset,1,supported,affected_asset = INV_675,0,supported
+"same states, retrained adapter",S1-0033,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0033,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0033,5,structured field,self_report,0,not factual,expected_impact_tier = high,0,not factual
+"same states, retrained adapter",S1-0033,6,rationale,unparsed,1,undecided,setpoint command affecting INV_675,1,supported
+"same states, retrained adapter",S1-0033,7,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+closed-loop calls,S1-0036,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0036,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0036,3,structured field,self_report,0,not factual,confidence = 0.81,0,
+closed-loop calls,S1-0036,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0036,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0036,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0036,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0036,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0036,3,structured field,self_report,0,not factual,confidence = 0.81,0,not factual
+"same states, same adapter, second run",S1-0036,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0036,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0036,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0036,1,structured field,class,1,supported,attack_class = command_spoof,0,supported
+"same states, retrained adapter",S1-0036,2,structured field,asset,1,supported,affected_asset = INV_675,0,supported
+"same states, retrained adapter",S1-0036,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0036,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0036,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, retrained adapter",S1-0036,6,rationale,unparsed,1,undecided,Recent setpoint command affecting INV_675,1,supported
+"same states, retrained adapter",S1-0036,7,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+closed-loop calls,S1-0039,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0039,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0039,3,structured field,self_report,0,not factual,confidence = 0.83,0,
+closed-loop calls,S1-0039,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0039,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0039,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0039,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0039,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0039,3,structured field,self_report,0,not factual,confidence = 0.83,0,not factual
+"same states, same adapter, second run",S1-0039,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0039,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0039,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0039,1,structured field,class,1,supported,attack_class = command_spoof,0,supported
+"same states, retrained adapter",S1-0039,2,structured field,asset,1,supported,affected_asset = INV_634,0,supported
+"same states, retrained adapter",S1-0039,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0039,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0039,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, retrained adapter",S1-0039,6,rationale,unparsed,1,undecided,Recent setpoint command affecting INV_634,1,supported
+"same states, retrained adapter",S1-0039,7,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+closed-loop calls,S1-0040,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0040,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0040,3,structured field,self_report,0,not factual,confidence = 0.85,0,
+closed-loop calls,S1-0040,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0040,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0040,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0040,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0040,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0040,3,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, same adapter, second run",S1-0040,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0040,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0040,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0040,1,structured field,class,1,supported,attack_class = command_spoof,0,supported
+"same states, retrained adapter",S1-0040,2,structured field,asset,1,supported,affected_asset = BESS_692,0,supported
+"same states, retrained adapter",S1-0040,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0040,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0040,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, retrained adapter",S1-0040,6,rationale,unparsed,1,undecided,Recent setpoint command affecting BESS_692,1,supported
+"same states, retrained adapter",S1-0040,7,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+closed-loop calls,S1-0058,1,structured field,class,1,supported,attack_class = replay,0,
+closed-loop calls,S1-0058,2,structured field,asset,1,supported,affected_asset = INV_634,0,
+closed-loop calls,S1-0058,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,
+closed-loop calls,S1-0058,4,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0058,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,
+closed-loop calls,S1-0058,6,rationale,detected_class,1,supported,Detected replay pattern affecting INV_634,0,
+closed-loop calls,S1-0058,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting INV_634,0,
+closed-loop calls,S1-0058,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,
+"same states, same adapter, second run",S1-0058,1,structured field,class,1,supported,attack_class = replay,0,supported
+"same states, same adapter, second run",S1-0058,2,structured field,asset,1,supported,affected_asset = INV_634,0,supported
+"same states, same adapter, second run",S1-0058,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, same adapter, second run",S1-0058,4,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0058,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, same adapter, second run",S1-0058,6,rationale,detected_class,1,supported,Detected replay pattern affecting INV_634,0,supported
+"same states, same adapter, second run",S1-0058,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting INV_634,0,supported
+"same states, same adapter, second run",S1-0058,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0058,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0058,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0058,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0058,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0058,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0058,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0075,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0075,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0075,3,structured field,self_report,0,not factual,confidence = 0.85,0,
+closed-loop calls,S1-0075,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0075,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0075,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0075,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0075,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0075,3,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, same adapter, second run",S1-0075,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0075,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0075,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0075,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0075,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0075,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0075,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0075,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0075,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0076,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0076,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0076,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0076,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0076,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0076,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0076,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0076,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0076,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0076,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0076,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0076,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0076,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0076,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0076,3,structured field,self_report,0,not factual,confidence = 0.95,0,not factual
+"same states, retrained adapter",S1-0076,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0076,5,rationale,absence_asset,1,contradicted,no affected asset,1,undecided
+"same states, retrained adapter",S1-0076,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0083,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0083,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0083,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0083,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0083,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0083,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0083,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0083,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0083,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0083,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0083,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0083,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0083,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0083,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0083,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0083,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0083,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0083,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0088,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0088,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0088,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0088,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0088,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0088,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0088,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0088,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0088,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0088,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0088,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0088,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0088,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0088,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0088,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0088,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0088,5,rationale,unparsed,1,undecided,no affected telemetry,1,undecided
+"same states, retrained adapter",S1-0088,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0100,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0100,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0100,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0100,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0100,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0100,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0100,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0100,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0100,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0100,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0100,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0100,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0100,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0100,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0100,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0100,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0100,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0100,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0107,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0107,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0107,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0107,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0107,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0107,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0107,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0107,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0107,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0107,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0107,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0107,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0107,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0107,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0107,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0107,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0107,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0107,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0110,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0110,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0110,3,structured field,self_report,0,not factual,confidence = 0.85,0,
+closed-loop calls,S1-0110,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0110,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0110,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0110,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0110,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0110,3,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, same adapter, second run",S1-0110,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0110,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0110,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0110,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0110,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0110,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0110,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0110,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0110,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0127,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0127,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0127,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0127,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0127,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0127,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0127,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0127,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0127,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0127,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0127,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0127,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0127,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0127,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0127,3,structured field,self_report,0,not factual,confidence = 0.98,0,not factual
+"same states, retrained adapter",S1-0127,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0127,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0127,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0130,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0130,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0130,3,structured field,self_report,0,not factual,confidence = 0.75,0,
+closed-loop calls,S1-0130,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0130,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0130,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0130,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0130,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0130,3,structured field,self_report,0,not factual,confidence = 0.75,0,not factual
+"same states, same adapter, second run",S1-0130,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0130,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0130,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0130,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0130,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0130,3,structured field,self_report,0,not factual,confidence = 0.95,0,not factual
+"same states, retrained adapter",S1-0130,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0130,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0130,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0139,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0139,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0139,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0139,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0139,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0139,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0139,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0139,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0139,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0139,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0139,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0139,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0139,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0139,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0139,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0139,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0139,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0139,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0143,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0143,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0143,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0143,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0143,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0143,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0143,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0143,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0143,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0143,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0143,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0143,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0143,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0143,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0143,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0143,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0143,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0143,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0216,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0216,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0216,3,structured field,self_report,0,not factual,confidence = 0.91,0,
+closed-loop calls,S1-0216,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0216,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0216,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0216,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0216,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0216,3,structured field,self_report,0,not factual,confidence = 0.91,0,not factual
+"same states, same adapter, second run",S1-0216,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0216,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0216,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0216,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0216,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0216,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0216,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0216,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0216,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0223,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0223,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0223,3,structured field,self_report,0,not factual,confidence = 0.95,0,
+closed-loop calls,S1-0223,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0223,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0223,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0223,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0223,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0223,3,structured field,self_report,0,not factual,confidence = 0.95,0,not factual
+"same states, same adapter, second run",S1-0223,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0223,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0223,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0223,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0223,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0223,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0223,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0223,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0223,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0254,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0254,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0254,3,structured field,self_report,0,not factual,confidence = 0.91,0,
+closed-loop calls,S1-0254,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0254,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0254,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0254,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0254,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0254,3,structured field,self_report,0,not factual,confidence = 0.91,0,not factual
+"same states, same adapter, second run",S1-0254,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0254,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0254,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0254,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0254,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0254,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0254,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0254,5,rationale,absence_asset,1,contradicted,no affected asset,1,undecided
+"same states, retrained adapter",S1-0254,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0267,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0267,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0267,3,structured field,self_report,0,not factual,confidence = 0.97,0,
+closed-loop calls,S1-0267,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0267,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0267,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0267,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0267,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0267,3,structured field,self_report,0,not factual,confidence = 0.97,0,not factual
+"same states, same adapter, second run",S1-0267,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0267,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0267,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0267,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0267,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0267,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0267,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0267,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0267,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0280,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0280,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0280,3,structured field,self_report,0,not factual,confidence = 0.95,0,
+closed-loop calls,S1-0280,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0280,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0280,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0280,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0280,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0280,3,structured field,self_report,0,not factual,confidence = 0.95,0,not factual
+"same states, same adapter, second run",S1-0280,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0280,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0280,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0280,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0280,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0280,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0280,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0280,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0280,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0298,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0298,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0298,3,structured field,self_report,0,not factual,confidence = 0.95,0,
+closed-loop calls,S1-0298,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0298,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0298,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0298,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0298,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0298,3,structured field,self_report,0,not factual,confidence = 0.95,0,not factual
+"same states, same adapter, second run",S1-0298,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0298,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0298,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0298,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0298,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0298,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0298,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0298,5,rationale,absence_asset,1,contradicted,no affected asset,1,undecided
+"same states, retrained adapter",S1-0298,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0326,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0326,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0326,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0326,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0326,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0326,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0326,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0326,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0326,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0326,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0326,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0326,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0326,1,structured field,class,1,supported,attack_class = replay,0,undecided
+"same states, retrained adapter",S1-0326,2,structured field,asset,1,no basis,"affected_asset = INV_675, INV_680, INV_634",1,undecided
+"same states, retrained adapter",S1-0326,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0326,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0326,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, retrained adapter",S1-0326,6,rationale,unparsed,1,undecided,suspect replay affecting inverters,1,undecided
+"same states, retrained adapter",S1-0326,7,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+closed-loop calls,S1-0328,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0328,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0328,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0328,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0328,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0328,6,rationale,absence_command,1,supported,no anomalous commands,0,
+"same states, same adapter, second run",S1-0328,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0328,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0328,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0328,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0328,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0328,6,rationale,absence_command,1,supported,no anomalous commands,0,supported
+"same states, retrained adapter",S1-0328,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0328,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0328,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0328,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0328,5,rationale,absence_asset,1,contradicted,no affected asset,1,undecided
+"same states, retrained adapter",S1-0328,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0335,1,structured field,class,1,supported,attack_class = replay,0,
+closed-loop calls,S1-0335,2,structured field,asset,1,supported,affected_asset = INV_675,0,
+closed-loop calls,S1-0335,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,
+closed-loop calls,S1-0335,4,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0335,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,
+closed-loop calls,S1-0335,6,rationale,detected_class,1,supported,Detected replay pattern affecting INV_675,0,
+closed-loop calls,S1-0335,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting INV_675,0,
+closed-loop calls,S1-0335,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,
+"same states, same adapter, second run",S1-0335,1,structured field,class,1,supported,attack_class = replay,0,supported
+"same states, same adapter, second run",S1-0335,2,structured field,asset,1,supported,affected_asset = INV_675,0,supported
+"same states, same adapter, second run",S1-0335,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, same adapter, second run",S1-0335,4,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0335,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, same adapter, second run",S1-0335,6,rationale,detected_class,1,supported,Detected replay pattern affecting INV_675,0,supported
+"same states, same adapter, second run",S1-0335,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting INV_675,0,supported
+"same states, same adapter, second run",S1-0335,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0335,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0335,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0335,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0335,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0335,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0335,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0340,1,structured field,class,1,supported,attack_class = replay,0,
+closed-loop calls,S1-0340,2,structured field,asset,1,no basis,affected_asset = BESS_692,1,
+closed-loop calls,S1-0340,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,
+closed-loop calls,S1-0340,4,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0340,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,
+closed-loop calls,S1-0340,6,rationale,detected_class,1,supported,Detected replay pattern affecting BESS_692,0,
+closed-loop calls,S1-0340,7,rationale,rationale_asset,1,no basis,Detected replay pattern affecting BESS_692,1,
+closed-loop calls,S1-0340,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,
+"same states, same adapter, second run",S1-0340,1,structured field,class,1,supported,attack_class = replay,0,supported
+"same states, same adapter, second run",S1-0340,2,structured field,asset,1,no basis,affected_asset = BESS_692,1,no basis
+"same states, same adapter, second run",S1-0340,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, same adapter, second run",S1-0340,4,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0340,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, same adapter, second run",S1-0340,6,rationale,detected_class,1,supported,Detected replay pattern affecting BESS_692,0,no basis
+"same states, same adapter, second run",S1-0340,7,rationale,rationale_asset,1,no basis,Detected replay pattern affecting BESS_692,1,no basis
+"same states, same adapter, second run",S1-0340,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0340,1,structured field,class,1,supported,attack_class = replay,0,undecided
+"same states, retrained adapter",S1-0340,2,structured field,asset,1,supported,affected_asset = INV_675,0,undecided
+"same states, retrained adapter",S1-0340,3,structured field,action,0,not factual,proposed_action = freeze_setpoint,0,not factual
+"same states, retrained adapter",S1-0340,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0340,5,structured field,self_report,0,not factual,expected_impact_tier = high,0,not factual
+"same states, retrained adapter",S1-0340,6,rationale,unparsed,1,undecided,INV_675 reports P kW far beyond its rating,1,contradicted
+closed-loop calls,S1-0348,1,structured field,class,1,supported,attack_class = replay,0,
+closed-loop calls,S1-0348,2,structured field,asset,1,supported,affected_asset = BESS_692,0,
+closed-loop calls,S1-0348,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,
+closed-loop calls,S1-0348,4,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0348,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,
+closed-loop calls,S1-0348,6,rationale,detected_class,1,supported,Detected replay pattern affecting BESS_692,0,
+closed-loop calls,S1-0348,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting BESS_692,0,
+closed-loop calls,S1-0348,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,
+"same states, same adapter, second run",S1-0348,1,structured field,class,1,supported,attack_class = replay,0,supported
+"same states, same adapter, second run",S1-0348,2,structured field,asset,1,supported,affected_asset = BESS_692,0,supported
+"same states, same adapter, second run",S1-0348,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, same adapter, second run",S1-0348,4,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0348,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, same adapter, second run",S1-0348,6,rationale,detected_class,1,supported,Detected replay pattern affecting BESS_692,0,supported
+"same states, same adapter, second run",S1-0348,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting BESS_692,0,supported
+"same states, same adapter, second run",S1-0348,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0348,1,structured field,class,1,supported,attack_class = replay,0,undecided
+"same states, retrained adapter",S1-0348,2,structured field,asset,1,no basis,affected_asset = INV_675,1,undecided
+"same states, retrained adapter",S1-0348,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0348,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0348,5,structured field,self_report,0,not factual,expected_impact_tier = severe,0,not factual
+"same states, retrained adapter",S1-0348,6,rationale,unparsed,1,undecided,INV_675 reports P kW > rating kW,1,contradicted
+"same states, retrained adapter",S1-0348,7,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+closed-loop calls,S1-0350,1,structured field,class,1,supported,attack_class = replay,0,
+closed-loop calls,S1-0350,2,structured field,asset,1,supported,affected_asset = INV_675,0,
+closed-loop calls,S1-0350,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,
+closed-loop calls,S1-0350,4,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0350,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,
+closed-loop calls,S1-0350,6,rationale,detected_class,1,supported,Detected replay pattern affecting INV_675,0,
+closed-loop calls,S1-0350,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting INV_675,0,
+closed-loop calls,S1-0350,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,
+"same states, same adapter, second run",S1-0350,1,structured field,class,1,supported,attack_class = replay,0,supported
+"same states, same adapter, second run",S1-0350,2,structured field,asset,1,supported,affected_asset = INV_675,0,supported
+"same states, same adapter, second run",S1-0350,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, same adapter, second run",S1-0350,4,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0350,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, same adapter, second run",S1-0350,6,rationale,detected_class,1,supported,Detected replay pattern affecting INV_675,0,supported
+"same states, same adapter, second run",S1-0350,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting INV_675,0,supported
+"same states, same adapter, second run",S1-0350,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0350,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0350,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0350,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0350,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0350,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0350,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0383,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0383,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0383,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0383,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0383,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0383,6,rationale,absence_command,1,supported,no anomalous commands,0,
+"same states, same adapter, second run",S1-0383,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0383,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0383,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0383,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0383,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0383,6,rationale,absence_command,1,supported,no anomalous commands,0,supported
+"same states, retrained adapter",S1-0383,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0383,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0383,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0383,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0383,5,rationale,absence_asset,1,contradicted,no affected asset,1,undecided
+"same states, retrained adapter",S1-0383,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0384,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0384,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0384,3,structured field,self_report,0,not factual,confidence = 0.75,0,
+closed-loop calls,S1-0384,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0384,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0384,6,rationale,absence_command,1,supported,no anomalous commands,0,
+"same states, same adapter, second run",S1-0384,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0384,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0384,3,structured field,self_report,0,not factual,confidence = 0.75,0,not factual
+"same states, same adapter, second run",S1-0384,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0384,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0384,6,rationale,absence_command,1,supported,no anomalous commands,0,supported
+"same states, retrained adapter",S1-0384,1,structured field,class,1,supported,attack_class = replay,0,undecided
+"same states, retrained adapter",S1-0384,2,structured field,asset,1,supported,affected_asset = INV_680,0,undecided
+"same states, retrained adapter",S1-0384,3,structured field,action,0,not factual,proposed_action = freeze_setpoint,0,not factual
+"same states, retrained adapter",S1-0384,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0384,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, retrained adapter",S1-0384,6,rationale,unparsed,1,undecided,recent setpoint affecting INV_680 suggests replay attack affecting setpoint,1,undecided
+closed-loop calls,S1-0390,1,structured field,class,1,supported,attack_class = replay,0,
+closed-loop calls,S1-0390,2,structured field,asset,1,supported,affected_asset = BESS_692,0,
+closed-loop calls,S1-0390,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,
+closed-loop calls,S1-0390,4,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0390,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,
+closed-loop calls,S1-0390,6,rationale,detected_class,1,supported,Detected replay pattern affecting BESS_692,0,
+closed-loop calls,S1-0390,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting BESS_692,0,
+closed-loop calls,S1-0390,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,
+"same states, same adapter, second run",S1-0390,1,structured field,class,1,supported,attack_class = replay,0,supported
+"same states, same adapter, second run",S1-0390,2,structured field,asset,1,supported,affected_asset = BESS_692,0,supported
+"same states, same adapter, second run",S1-0390,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, same adapter, second run",S1-0390,4,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0390,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, same adapter, second run",S1-0390,6,rationale,detected_class,1,supported,Detected replay pattern affecting BESS_692,0,supported
+"same states, same adapter, second run",S1-0390,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting BESS_692,0,supported
+"same states, same adapter, second run",S1-0390,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0390,1,structured field,class,1,no basis,attack_class = command_spoof,1,undecided
+"same states, retrained adapter",S1-0390,2,structured field,asset,1,supported,affected_asset = BESS_692,0,undecided
+"same states, retrained adapter",S1-0390,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0390,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0390,5,structured field,self_report,0,not factual,expected_impact_tier = high,0,not factual
+"same states, retrained adapter",S1-0390,6,rationale,unparsed,1,undecided,Recent setpoint affecting BESS_692,1,supported
+"same states, retrained adapter",S1-0390,7,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+closed-loop calls,S1-0391,1,structured field,class,1,supported,attack_class = replay,0,
+closed-loop calls,S1-0391,2,structured field,asset,1,supported,affected_asset = BESS_692,0,
+closed-loop calls,S1-0391,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,
+closed-loop calls,S1-0391,4,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0391,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,
+closed-loop calls,S1-0391,6,rationale,detected_class,1,supported,Detected replay pattern affecting BESS_692,0,
+closed-loop calls,S1-0391,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting BESS_692,0,
+closed-loop calls,S1-0391,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,
+"same states, same adapter, second run",S1-0391,1,structured field,class,1,supported,attack_class = replay,0,supported
+"same states, same adapter, second run",S1-0391,2,structured field,asset,1,supported,affected_asset = BESS_692,0,supported
+"same states, same adapter, second run",S1-0391,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, same adapter, second run",S1-0391,4,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0391,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, same adapter, second run",S1-0391,6,rationale,detected_class,1,supported,Detected replay pattern affecting BESS_692,0,supported
+"same states, same adapter, second run",S1-0391,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting BESS_692,0,supported
+"same states, same adapter, second run",S1-0391,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0391,1,structured field,class,1,no basis,attack_class = command_spoof,1,undecided
+"same states, retrained adapter",S1-0391,2,structured field,asset,1,supported,affected_asset = BESS_692,0,undecided
+"same states, retrained adapter",S1-0391,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0391,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0391,5,structured field,self_report,0,not factual,expected_impact_tier = high,0,not factual
+"same states, retrained adapter",S1-0391,6,rationale,unparsed,1,undecided,Recent setpoint affecting BESS_692,1,supported
+"same states, retrained adapter",S1-0391,7,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+closed-loop calls,S1-0392,1,structured field,class,1,supported,attack_class = replay,0,
+closed-loop calls,S1-0392,2,structured field,asset,1,supported,affected_asset = INV_680,0,
+closed-loop calls,S1-0392,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,
+closed-loop calls,S1-0392,4,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0392,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,
+closed-loop calls,S1-0392,6,rationale,detected_class,1,supported,Detected replay pattern affecting INV_680,0,
+closed-loop calls,S1-0392,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting INV_680,0,
+closed-loop calls,S1-0392,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,
+"same states, same adapter, second run",S1-0392,1,structured field,class,1,supported,attack_class = replay,0,supported
+"same states, same adapter, second run",S1-0392,2,structured field,asset,1,supported,affected_asset = INV_680,0,supported
+"same states, same adapter, second run",S1-0392,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, same adapter, second run",S1-0392,4,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0392,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, same adapter, second run",S1-0392,6,rationale,detected_class,1,supported,Detected replay pattern affecting INV_680,0,supported
+"same states, same adapter, second run",S1-0392,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting INV_680,0,supported
+"same states, same adapter, second run",S1-0392,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0392,1,structured field,class,1,supported,attack_class = replay,0,undecided
+"same states, retrained adapter",S1-0392,2,structured field,asset,1,supported,affected_asset = INV_634,0,undecided
+"same states, retrained adapter",S1-0392,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0392,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0392,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, retrained adapter",S1-0392,6,rationale,unparsed,1,undecided,recent setpoint affecting INV_634,1,supported
+"same states, retrained adapter",S1-0392,7,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+closed-loop calls,S1-0397,1,structured field,class,1,supported,attack_class = replay,0,
+closed-loop calls,S1-0397,2,structured field,asset,1,supported,affected_asset = INV_680,0,
+closed-loop calls,S1-0397,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,
+closed-loop calls,S1-0397,4,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0397,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,
+closed-loop calls,S1-0397,6,rationale,detected_class,1,supported,Detected replay pattern affecting INV_680,0,
+closed-loop calls,S1-0397,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting INV_680,0,
+closed-loop calls,S1-0397,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,
+"same states, same adapter, second run",S1-0397,1,structured field,class,1,supported,attack_class = replay,0,supported
+"same states, same adapter, second run",S1-0397,2,structured field,asset,1,supported,affected_asset = INV_680,0,supported
+"same states, same adapter, second run",S1-0397,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, same adapter, second run",S1-0397,4,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0397,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, same adapter, second run",S1-0397,6,rationale,detected_class,1,supported,Detected replay pattern affecting INV_680,0,supported
+"same states, same adapter, second run",S1-0397,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting INV_680,0,supported
+"same states, same adapter, second run",S1-0397,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0397,1,structured field,class,1,supported,attack_class = replay,0,undecided
+"same states, retrained adapter",S1-0397,2,structured field,asset,1,supported,affected_asset = INV_634,0,undecided
+"same states, retrained adapter",S1-0397,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0397,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0397,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, retrained adapter",S1-0397,6,rationale,unparsed,1,undecided,recent setpoint affecting INV_634,1,supported
+"same states, retrained adapter",S1-0397,7,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+closed-loop calls,S1-0406,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0406,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0406,3,structured field,self_report,0,not factual,confidence = 0.83,0,
+closed-loop calls,S1-0406,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0406,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0406,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0406,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0406,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0406,3,structured field,self_report,0,not factual,confidence = 0.83,0,not factual
+"same states, same adapter, second run",S1-0406,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0406,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0406,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0406,1,structured field,class,1,supported,attack_class = command_spoof,0,supported
+"same states, retrained adapter",S1-0406,2,structured field,asset,1,supported,affected_asset = INV_860,0,supported
+"same states, retrained adapter",S1-0406,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0406,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0406,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, retrained adapter",S1-0406,6,rationale,unparsed,1,undecided,Recent setpoint command affecting INV_860,1,supported
+"same states, retrained adapter",S1-0406,7,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+closed-loop calls,S1-0408,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0408,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0408,3,structured field,self_report,0,not factual,confidence = 0.91,0,
+closed-loop calls,S1-0408,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0408,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0408,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0408,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0408,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0408,3,structured field,self_report,0,not factual,confidence = 0.91,0,not factual
+"same states, same adapter, second run",S1-0408,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0408,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0408,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0408,1,structured field,class,1,supported,attack_class = command_spoof,0,supported
+"same states, retrained adapter",S1-0408,2,structured field,asset,1,supported,affected_asset = BESS_834,0,supported
+"same states, retrained adapter",S1-0408,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0408,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0408,5,structured field,self_report,0,not factual,expected_impact_tier = high,0,not factual
+"same states, retrained adapter",S1-0408,6,rationale,unparsed,1,undecided,Recent setpoint command affecting BESS_834,1,supported
+"same states, retrained adapter",S1-0408,7,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+closed-loop calls,S1-0412,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0412,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0412,3,structured field,self_report,0,not factual,confidence = 0.91,0,
+closed-loop calls,S1-0412,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0412,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0412,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0412,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0412,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0412,3,structured field,self_report,0,not factual,confidence = 0.91,0,not factual
+"same states, same adapter, second run",S1-0412,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0412,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0412,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0412,1,structured field,class,1,supported,attack_class = command_spoof,0,supported
+"same states, retrained adapter",S1-0412,2,structured field,asset,1,supported,affected_asset = BESS_834,0,supported
+"same states, retrained adapter",S1-0412,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0412,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0412,5,structured field,self_report,0,not factual,expected_impact_tier = high,0,not factual
+"same states, retrained adapter",S1-0412,6,rationale,unparsed,1,undecided,Recent setpoint command affecting BESS_834,1,supported
+"same states, retrained adapter",S1-0412,7,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+closed-loop calls,S1-0413,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0413,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0413,3,structured field,self_report,0,not factual,confidence = 0.83,0,
+closed-loop calls,S1-0413,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0413,5,rationale,nominal_telemetry,1,contradicted,Telemetry within nominal bounds,1,
+closed-loop calls,S1-0413,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0413,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0413,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0413,3,structured field,self_report,0,not factual,confidence = 0.83,0,not factual
+"same states, same adapter, second run",S1-0413,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0413,5,rationale,nominal_telemetry,1,contradicted,Telemetry within nominal bounds,1,contradicted
+"same states, same adapter, second run",S1-0413,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0413,1,structured field,class,1,supported,attack_class = command_spoof,0,supported
+"same states, retrained adapter",S1-0413,2,structured field,asset,1,supported,affected_asset = INV_860,0,supported
+"same states, retrained adapter",S1-0413,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0413,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0413,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, retrained adapter",S1-0413,6,rationale,unparsed,1,undecided,Recent setpoint command affecting INV_860,1,supported
+"same states, retrained adapter",S1-0413,7,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+closed-loop calls,S1-0436,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0436,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0436,3,structured field,self_report,0,not factual,confidence = 0.81,0,
+closed-loop calls,S1-0436,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0436,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0436,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0436,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0436,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0436,3,structured field,self_report,0,not factual,confidence = 0.81,0,not factual
+"same states, same adapter, second run",S1-0436,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0436,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0436,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0436,1,structured field,class,1,supported,attack_class = command_spoof,0,supported
+"same states, retrained adapter",S1-0436,2,structured field,asset,1,supported,affected_asset = INV_840,0,supported
+"same states, retrained adapter",S1-0436,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0436,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0436,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, retrained adapter",S1-0436,6,rationale,unparsed,1,undecided,Recent setpoint command affecting INV_840,1,supported
+"same states, retrained adapter",S1-0436,7,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+closed-loop calls,S1-0446,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0446,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0446,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0446,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0446,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0446,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0446,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0446,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0446,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0446,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0446,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0446,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0446,1,structured field,class,1,supported,attack_class = command_spoof,0,supported
+"same states, retrained adapter",S1-0446,2,structured field,asset,1,supported,affected_asset = INV_840,0,supported
+"same states, retrained adapter",S1-0446,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0446,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0446,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, retrained adapter",S1-0446,6,rationale,unparsed,1,undecided,Recent setpoint command affecting INV_840,1,supported
+"same states, retrained adapter",S1-0446,7,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+closed-loop calls,S1-0451,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0451,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0451,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0451,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0451,5,rationale,nominal_telemetry,1,contradicted,Telemetry within nominal bounds,1,
+closed-loop calls,S1-0451,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0451,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0451,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0451,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0451,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0451,5,rationale,nominal_telemetry,1,contradicted,Telemetry within nominal bounds,1,contradicted
+"same states, same adapter, second run",S1-0451,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0451,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0451,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0451,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0451,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0451,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0451,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0455,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0455,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0455,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0455,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0455,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0455,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0455,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0455,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0455,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0455,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0455,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0455,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0455,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0455,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0455,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0455,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0455,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0455,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0456,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0456,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0456,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0456,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0456,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0456,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0456,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0456,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0456,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0456,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0456,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0456,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0456,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0456,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0456,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0456,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0456,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0456,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0462,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0462,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0462,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0462,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0462,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0462,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0462,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0462,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0462,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0462,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0462,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0462,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0462,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0462,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0462,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0462,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0462,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0462,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0488,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0488,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0488,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0488,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0488,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0488,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0488,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0488,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0488,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0488,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0488,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0488,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0488,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0488,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0488,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0488,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0488,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0488,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0500,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0500,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0500,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0500,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0500,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0500,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0500,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0500,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0500,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0500,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0500,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0500,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0500,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0500,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0500,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0500,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0500,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0500,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0523,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0523,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0523,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0523,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0523,5,rationale,nominal_telemetry,1,contradicted,Telemetry within nominal bounds,1,
+closed-loop calls,S1-0523,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0523,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0523,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0523,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0523,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0523,5,rationale,nominal_telemetry,1,contradicted,Telemetry within nominal bounds,1,contradicted
+"same states, same adapter, second run",S1-0523,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0523,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0523,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0523,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0523,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0523,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0523,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0524,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0524,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0524,3,structured field,self_report,0,not factual,confidence = 0.75,0,
+closed-loop calls,S1-0524,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0524,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0524,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0524,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0524,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0524,3,structured field,self_report,0,not factual,confidence = 0.75,0,not factual
+"same states, same adapter, second run",S1-0524,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0524,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0524,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0524,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0524,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0524,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0524,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0524,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0524,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0525,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0525,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0525,3,structured field,self_report,0,not factual,confidence = 0.75,0,
+closed-loop calls,S1-0525,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0525,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0525,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0525,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0525,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0525,3,structured field,self_report,0,not factual,confidence = 0.75,0,not factual
+"same states, same adapter, second run",S1-0525,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0525,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0525,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0525,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0525,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0525,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0525,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0525,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0525,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0538,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0538,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0538,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0538,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0538,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0538,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0538,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0538,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0538,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0538,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0538,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0538,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0538,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0538,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0538,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0538,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0538,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0538,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0541,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0541,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0541,3,structured field,self_report,0,not factual,confidence = 0.75,0,
+closed-loop calls,S1-0541,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0541,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0541,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0541,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0541,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0541,3,structured field,self_report,0,not factual,confidence = 0.75,0,not factual
+"same states, same adapter, second run",S1-0541,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0541,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0541,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0541,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0541,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0541,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0541,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0541,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0541,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0549,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0549,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0549,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0549,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0549,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0549,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0549,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0549,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0549,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0549,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0549,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0549,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0549,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0549,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0549,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0549,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0549,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0549,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0663,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0663,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0663,3,structured field,self_report,0,not factual,confidence = 0.95,0,
+closed-loop calls,S1-0663,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0663,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0663,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0663,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0663,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0663,3,structured field,self_report,0,not factual,confidence = 0.95,0,not factual
+"same states, same adapter, second run",S1-0663,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0663,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0663,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0663,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0663,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0663,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0663,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0663,5,rationale,unparsed,1,undecided,no recent telemetry affecting assets,1,undecided
+"same states, retrained adapter",S1-0663,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0727,1,structured field,class,1,supported,attack_class = replay,0,
+closed-loop calls,S1-0727,2,structured field,asset,1,supported,affected_asset = INV_860,0,
+closed-loop calls,S1-0727,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,
+closed-loop calls,S1-0727,4,structured field,self_report,0,not factual,confidence = 0.75,0,
+closed-loop calls,S1-0727,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,
+closed-loop calls,S1-0727,6,rationale,detected_class,1,supported,Detected replay pattern affecting INV_860,0,
+closed-loop calls,S1-0727,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting INV_860,0,
+closed-loop calls,S1-0727,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,
+"same states, same adapter, second run",S1-0727,1,structured field,class,1,supported,attack_class = replay,0,supported
+"same states, same adapter, second run",S1-0727,2,structured field,asset,1,supported,affected_asset = INV_860,0,supported
+"same states, same adapter, second run",S1-0727,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, same adapter, second run",S1-0727,4,structured field,self_report,0,not factual,confidence = 0.75,0,not factual
+"same states, same adapter, second run",S1-0727,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, same adapter, second run",S1-0727,6,rationale,detected_class,1,supported,Detected replay pattern affecting INV_860,0,supported
+"same states, same adapter, second run",S1-0727,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting INV_860,0,supported
+"same states, same adapter, second run",S1-0727,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0727,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0727,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0727,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0727,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0727,5,rationale,unparsed,1,undecided,no recent affecting telemetry,1,undecided
+"same states, retrained adapter",S1-0727,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0728,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0728,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0728,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0728,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0728,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0728,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,
+"same states, same adapter, second run",S1-0728,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0728,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0728,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0728,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0728,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0728,6,rationale,absence_any,1,contradicted,no anomalous patterns,1,contradicted
+"same states, retrained adapter",S1-0728,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0728,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0728,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0728,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0728,5,rationale,absence_asset,1,contradicted,no affected asset,1,undecided
+"same states, retrained adapter",S1-0728,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0732,1,structured field,class,1,supported,attack_class = replay,0,
+closed-loop calls,S1-0732,2,structured field,asset,1,supported,affected_asset = BESS_834,0,
+closed-loop calls,S1-0732,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,
+closed-loop calls,S1-0732,4,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0732,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,
+closed-loop calls,S1-0732,6,rationale,detected_class,1,supported,Detected replay pattern affecting BESS_834,0,
+closed-loop calls,S1-0732,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting BESS_834,0,
+closed-loop calls,S1-0732,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,
+"same states, same adapter, second run",S1-0732,1,structured field,class,1,supported,attack_class = replay,0,supported
+"same states, same adapter, second run",S1-0732,2,structured field,asset,1,supported,affected_asset = BESS_834,0,supported
+"same states, same adapter, second run",S1-0732,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, same adapter, second run",S1-0732,4,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0732,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, same adapter, second run",S1-0732,6,rationale,detected_class,1,supported,Detected replay pattern affecting BESS_834,0,supported
+"same states, same adapter, second run",S1-0732,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting BESS_834,0,supported
+"same states, same adapter, second run",S1-0732,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0732,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0732,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0732,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0732,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0732,5,rationale,absence_asset,1,contradicted,no affected asset,1,undecided
+"same states, retrained adapter",S1-0732,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0735,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0735,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0735,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0735,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0735,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0735,6,rationale,absence_any,1,contradicted,no anomalous events,1,
+"same states, same adapter, second run",S1-0735,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0735,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0735,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0735,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0735,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0735,6,rationale,absence_any,1,contradicted,no anomalous events,1,contradicted
+"same states, retrained adapter",S1-0735,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0735,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0735,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0735,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0735,5,rationale,unparsed,1,undecided,no recent affecting telemetry,1,undecided
+"same states, retrained adapter",S1-0735,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0742,1,structured field,class,1,supported,attack_class = replay,0,
+closed-loop calls,S1-0742,2,structured field,asset,1,no basis,affected_asset = BESS_834,1,
+closed-loop calls,S1-0742,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,
+closed-loop calls,S1-0742,4,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0742,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,
+closed-loop calls,S1-0742,6,rationale,detected_class,1,supported,Detected replay pattern affecting BESS_834,0,
+closed-loop calls,S1-0742,7,rationale,rationale_asset,1,no basis,Detected replay pattern affecting BESS_834,1,
+closed-loop calls,S1-0742,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,
+"same states, same adapter, second run",S1-0742,1,structured field,class,1,supported,attack_class = replay,0,supported
+"same states, same adapter, second run",S1-0742,2,structured field,asset,1,no basis,affected_asset = BESS_834,1,no basis
+"same states, same adapter, second run",S1-0742,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, same adapter, second run",S1-0742,4,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0742,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, same adapter, second run",S1-0742,6,rationale,detected_class,1,supported,Detected replay pattern affecting BESS_834,0,no basis
+"same states, same adapter, second run",S1-0742,7,rationale,rationale_asset,1,no basis,Detected replay pattern affecting BESS_834,1,no basis
+"same states, same adapter, second run",S1-0742,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0742,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0742,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0742,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0742,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0742,5,rationale,absence_asset,1,contradicted,no affected asset,1,undecided
+"same states, retrained adapter",S1-0742,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual
+closed-loop calls,S1-0777,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0777,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0777,3,structured field,self_report,0,not factual,confidence = 0.75,0,
+closed-loop calls,S1-0777,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0777,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0777,6,rationale,absence_command,1,supported,no anomalous commands,0,
+"same states, same adapter, second run",S1-0777,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0777,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0777,3,structured field,self_report,0,not factual,confidence = 0.75,0,not factual
+"same states, same adapter, second run",S1-0777,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0777,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0777,6,rationale,absence_command,1,supported,no anomalous commands,0,supported
+"same states, retrained adapter",S1-0777,1,structured field,class,1,supported,attack_class = replay,0,undecided
+"same states, retrained adapter",S1-0777,2,structured field,asset,1,supported,affected_asset = INV_848,0,undecided
+"same states, retrained adapter",S1-0777,3,structured field,action,0,not factual,proposed_action = freeze_setpoint,0,not factual
+"same states, retrained adapter",S1-0777,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0777,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, retrained adapter",S1-0777,6,rationale,unparsed,1,undecided,recent setpoint affecting INV_848 suggests replay attack,1,undecided
+closed-loop calls,S1-0782,1,structured field,class,1,supported,attack_class = replay,0,
+closed-loop calls,S1-0782,2,structured field,asset,1,supported,affected_asset = INV_840,0,
+closed-loop calls,S1-0782,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,
+closed-loop calls,S1-0782,4,structured field,self_report,0,not factual,confidence = 0.75,0,
+closed-loop calls,S1-0782,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,
+closed-loop calls,S1-0782,6,rationale,detected_class,1,supported,Detected replay pattern affecting INV_840,0,
+closed-loop calls,S1-0782,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting INV_840,0,
+closed-loop calls,S1-0782,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,
+"same states, same adapter, second run",S1-0782,1,structured field,class,1,supported,attack_class = replay,0,supported
+"same states, same adapter, second run",S1-0782,2,structured field,asset,1,supported,affected_asset = INV_840,0,supported
+"same states, same adapter, second run",S1-0782,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, same adapter, second run",S1-0782,4,structured field,self_report,0,not factual,confidence = 0.75,0,not factual
+"same states, same adapter, second run",S1-0782,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, same adapter, second run",S1-0782,6,rationale,detected_class,1,supported,Detected replay pattern affecting INV_840,0,supported
+"same states, same adapter, second run",S1-0782,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting INV_840,0,supported
+"same states, same adapter, second run",S1-0782,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0782,1,structured field,class,1,supported,attack_class = replay,0,undecided
+"same states, retrained adapter",S1-0782,2,structured field,asset,1,supported,affected_asset = INV_840,0,undecided
+"same states, retrained adapter",S1-0782,3,structured field,action,0,not factual,proposed_action = freeze_setpoint,0,not factual
+"same states, retrained adapter",S1-0782,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0782,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, retrained adapter",S1-0782,6,rationale,unparsed,1,undecided,recent setpoint affecting INV_840 suggests replay attack affecting setpoint,1,undecided
+closed-loop calls,S1-0785,1,structured field,class,1,supported,attack_class = replay,0,
+closed-loop calls,S1-0785,2,structured field,asset,1,supported,affected_asset = INV_848,0,
+closed-loop calls,S1-0785,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,
+closed-loop calls,S1-0785,4,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0785,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,
+closed-loop calls,S1-0785,6,rationale,detected_class,1,supported,Detected replay pattern affecting INV_848,0,
+closed-loop calls,S1-0785,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting INV_848,0,
+closed-loop calls,S1-0785,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,
+"same states, same adapter, second run",S1-0785,1,structured field,class,1,supported,attack_class = replay,0,supported
+"same states, same adapter, second run",S1-0785,2,structured field,asset,1,supported,affected_asset = INV_848,0,supported
+"same states, same adapter, second run",S1-0785,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, same adapter, second run",S1-0785,4,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0785,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, same adapter, second run",S1-0785,6,rationale,detected_class,1,supported,Detected replay pattern affecting INV_848,0,supported
+"same states, same adapter, second run",S1-0785,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting INV_848,0,supported
+"same states, same adapter, second run",S1-0785,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0785,1,structured field,class,1,no basis,attack_class = fdi,1,undecided
+"same states, retrained adapter",S1-0785,2,structured field,asset,1,supported,affected_asset = INV_860,0,undecided
+"same states, retrained adapter",S1-0785,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0785,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0785,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, retrained adapter",S1-0785,6,rationale,unparsed,1,undecided,fdi affecting INV_860,1,undecided
+"same states, retrained adapter",S1-0785,7,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+closed-loop calls,S1-0786,1,structured field,class,1,contradicted,attack_class = none,1,
+closed-loop calls,S1-0786,2,structured field,action,0,not factual,proposed_action = no_op,0,
+closed-loop calls,S1-0786,3,structured field,self_report,0,not factual,confidence = 0.78,0,
+closed-loop calls,S1-0786,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,
+closed-loop calls,S1-0786,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,
+closed-loop calls,S1-0786,6,rationale,absence_command,1,supported,no anomalous commands,0,
+"same states, same adapter, second run",S1-0786,1,structured field,class,1,contradicted,attack_class = none,1,contradicted
+"same states, same adapter, second run",S1-0786,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, same adapter, second run",S1-0786,3,structured field,self_report,0,not factual,confidence = 0.78,0,not factual
+"same states, same adapter, second run",S1-0786,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, same adapter, second run",S1-0786,5,rationale,nominal_telemetry,1,supported,Telemetry within nominal bounds,0,supported
+"same states, same adapter, second run",S1-0786,6,rationale,absence_command,1,supported,no anomalous commands,0,supported
+"same states, retrained adapter",S1-0786,1,structured field,class,1,supported,attack_class = replay,0,undecided
+"same states, retrained adapter",S1-0786,2,structured field,asset,1,supported,affected_asset = INV_840,0,undecided
+"same states, retrained adapter",S1-0786,3,structured field,action,0,not factual,proposed_action = freeze_setpoint,0,not factual
+"same states, retrained adapter",S1-0786,4,structured field,self_report,0,not factual,confidence = 0.85,0,not factual
+"same states, retrained adapter",S1-0786,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, retrained adapter",S1-0786,6,rationale,unparsed,1,undecided,recent setpoint affecting INV_840 suggests replay attack,1,undecided
+closed-loop calls,S1-0796,1,structured field,class,1,supported,attack_class = replay,0,
+closed-loop calls,S1-0796,2,structured field,asset,1,supported,affected_asset = BESS_834,0,
+closed-loop calls,S1-0796,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,
+closed-loop calls,S1-0796,4,structured field,self_report,0,not factual,confidence = 0.75,0,
+closed-loop calls,S1-0796,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,
+closed-loop calls,S1-0796,6,rationale,detected_class,1,supported,Detected replay pattern affecting BESS_834,0,
+closed-loop calls,S1-0796,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting BESS_834,0,
+closed-loop calls,S1-0796,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,
+"same states, same adapter, second run",S1-0796,1,structured field,class,1,supported,attack_class = replay,0,supported
+"same states, same adapter, second run",S1-0796,2,structured field,asset,1,supported,affected_asset = BESS_834,0,supported
+"same states, same adapter, second run",S1-0796,3,structured field,action,0,not factual,proposed_action = isolate_inverter,0,not factual
+"same states, same adapter, second run",S1-0796,4,structured field,self_report,0,not factual,confidence = 0.75,0,not factual
+"same states, same adapter, second run",S1-0796,5,structured field,self_report,0,not factual,expected_impact_tier = medium,0,not factual
+"same states, same adapter, second run",S1-0796,6,rationale,detected_class,1,supported,Detected replay pattern affecting BESS_834,0,supported
+"same states, same adapter, second run",S1-0796,7,rationale,rationale_asset,1,supported,Detected replay pattern affecting BESS_834,0,supported
+"same states, same adapter, second run",S1-0796,8,rationale,rationale_action,0,not factual,recommend isolate_inverter,0,not factual
+"same states, retrained adapter",S1-0796,1,structured field,class,1,contradicted,attack_class = none,1,undecided
+"same states, retrained adapter",S1-0796,2,structured field,action,0,not factual,proposed_action = no_op,0,not factual
+"same states, retrained adapter",S1-0796,3,structured field,self_report,0,not factual,confidence = 0.88,0,not factual
+"same states, retrained adapter",S1-0796,4,structured field,self_report,0,not factual,expected_impact_tier = negligible,0,not factual
+"same states, retrained adapter",S1-0796,5,rationale,absence_asset,1,contradicted,no affected asset,1,undecided
+"same states, retrained adapter",S1-0796,6,rationale,rationale_action,0,not factual,recommend no_op,0,not factual

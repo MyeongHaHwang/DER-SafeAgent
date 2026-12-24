@@ -1,41 +1,20 @@
 # Contributing
 
-This repository is primarily a **reproducibility package** for the
-DER-SafeAgent manuscript, so its first duty is to keep the released code,
-frozen protocols, and canonical results verifiable. Contributions are
-welcome within that constraint.
+Start from a clean environment using the [reference installation](docs/reproduction.md). Keep generated results under the ignored outputs directory.
 
-## Ground rules
+## Before proposing changes
 
-1. **Never modify canonical artifacts.** The frozen configuration manifests
-   (`code/configs/**`), the archived canonical results (`code/results/**`),
-   and the manuscript reference artifacts (`artifacts/reference/**`) are
-   checksum-pinned. `make verify` must pass on every commit. If an
-   experiment is legitimately re-run and replaces canonical data, say so
-   explicitly in the PR and regenerate the manifests with
-   `scripts/make_release_manifests.py` — never regenerate manifests to make
-   a failing check pass.
-2. **Safety invariants are the contract.** Any change touching
-   `code/Multi_AI_Agent/` or `code/simulation/` must keep the full test
-   suite green, in particular `test_runtime_safe_gate.py`,
-   `test_safety_projection.py`, and
-   `code/evaluation/final_safeagent_v3/test_metric_invariants.py`.
-3. **No fabricated model output.** LLM-labelled results must be produced
-   under strict serving (`DER_LLM_STRICT=1`); heuristic fallbacks are for
-   tests only and are recorded as such in every trace.
-4. **No third-party data or weights in the tree.** See `data/README.md` for
-   how external datasets are acquired; base-model weights are never
-   committed.
-
-## Workflow
+1. Describe the behaviour and the affected experiment. State whether the change affects the archived baseline or is a new experimental variant.
+2. Add a small test with a synthetic input. Include a failure case where appropriate.
+3. Run the checks below from the repository root. Choose a fresh output name if the directory already contains files.
 
 ```bash
-bash scripts/bootstrap.sh      # venv + core deps + smoke + verify
-make test                      # full suite
-make reproduce-paper           # must still match the manuscript byte-for-byte
+python scripts/check_release.py
+python -m pytest -q
+python -m der_safeagent verify --output outputs/check
+python scripts/check_release.py --results outputs/check
 ```
 
-CI runs the same ladder (see `.github/workflows/ci.yml`). Please keep new
-code consistent with the existing style: standard library + numpy/pandas,
-`pathlib.Path` for paths, repository-root-relative paths, module drivers
-runnable as `python3 -m code.…` from the repository root.
+For changes to the runtime or control layer, also exercise the relevant replay in [the command guide](docs/reproduction.md). Record any intentionally changed outcome and give it a separate identifier. Preserve the evaluated versions, including documented defects. Changing a baseline row or checksum merely to make a test pass makes the historical experiment impossible to check.
+
+Use only synthetic examples and material you have permission to distribute. Keep third-party feeder files, model weights, raw prompts, access tokens and utility data outside this repository. See [SECURITY.md](SECURITY.md) for private reports.

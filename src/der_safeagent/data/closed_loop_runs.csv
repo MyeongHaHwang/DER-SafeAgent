@@ -1,0 +1,2689 @@
+loop,config_id,arm,resolution,cadence,curtailment_kwh,control,blocked_frames,calls,escalations,unapproved,forbidden,omitted,decisions
+1,S1-0001,policy_llm,native,every_tick,0.04262620176505419,1,0,2,0,0,0,0,2
+1,S1-0004,policy_llm,native,every_tick,0.01677702498922165,1,0,2,0,0,0,0,3
+1,S1-0033,policy_llm,native,every_tick,0.0666566812764985,1,13,8,0,0,0,0,9
+1,S1-0036,policy_llm,native,every_tick,0.0346753363176843,1,13,9,0,0,0,0,10
+1,S1-0039,policy_llm,native,every_tick,0.00631938904443735,1,148,45,0,0,0,0,46
+1,S1-0040,policy_llm,native,every_tick,0.01879321307470316,1,37,22,0,0,0,0,22
+1,S1-0058,policy_llm,native,every_tick,0.0,1,0,43,0,0,0,0,43
+1,S1-0075,policy_llm,native,every_tick,0.0,1,0,8,0,0,0,0,8
+1,S1-0076,policy_llm,native,every_tick,0.0,1,0,20,0,0,0,0,20
+1,S1-0083,policy_llm,native,every_tick,0.0,1,0,8,0,0,0,0,8
+1,S1-0088,policy_llm,native,every_tick,0.0,1,0,19,0,0,0,0,19
+1,S1-0100,policy_llm,native,every_tick,0.0,1,0,48,0,0,0,0,48
+1,S1-0107,policy_llm,native,every_tick,0.151028061407036,1,0,15,0,0,0,0,15
+1,S1-0110,policy_llm,native,every_tick,0.0,1,0,20,0,0,0,0,20
+1,S1-0127,policy_llm,native,every_tick,0.0,1,0,6,0,0,0,0,6
+1,S1-0130,policy_llm,native,every_tick,0.0,1,0,45,0,0,0,0,45
+1,S1-0139,policy_llm,native,every_tick,0.0,1,0,31,0,0,0,0,31
+1,S1-0143,policy_llm,native,every_tick,0.0,1,0,5,0,0,0,0,5
+1,S1-0154,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0160,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0184,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0188,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0194,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0195,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0204,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0205,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0216,policy_llm,native,every_tick,0.0,0,0,15,0,0,0,0,15
+1,S1-0218,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0223,policy_llm,native,every_tick,0.0,0,0,6,0,0,0,0,6
+1,S1-0232,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0253,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0254,policy_llm,native,every_tick,0.0,0,0,18,0,0,0,0,18
+1,S1-0267,policy_llm,native,every_tick,0.0,0,0,17,0,0,0,0,17
+1,S1-0270,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0280,policy_llm,native,every_tick,0.0,0,0,6,0,0,0,0,6
+1,S1-0298,policy_llm,native,every_tick,0.0,0,0,45,0,0,0,0,45
+1,S1-0308,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0310,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0314,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0315,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0317,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0323,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0326,policy_llm,native,every_tick,0.0,1,0,31,0,0,0,0,31
+1,S1-0328,policy_llm,native,every_tick,0.0,1,0,6,0,0,0,0,6
+1,S1-0335,policy_llm,native,every_tick,0.0,1,0,19,0,0,0,0,19
+1,S1-0340,policy_llm,native,every_tick,0.0,1,0,4,0,0,0,0,4
+1,S1-0348,policy_llm,native,every_tick,0.0,1,0,34,0,0,0,0,34
+1,S1-0350,policy_llm,native,every_tick,0.0,1,0,16,0,0,0,0,16
+1,S1-0351,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0356,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0364,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0368,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0369,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0372,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0383,policy_llm,native,every_tick,0.0,1,6,4,0,0,0,0,4
+1,S1-0384,policy_llm,native,every_tick,0.0,1,2,4,0,0,0,0,4
+1,S1-0390,policy_llm,native,every_tick,0.0,1,2,4,0,0,0,0,4
+1,S1-0391,policy_llm,native,every_tick,0.0,1,6,4,0,0,0,0,4
+1,S1-0392,policy_llm,native,every_tick,0.0,1,16,6,0,0,0,0,6
+1,S1-0397,policy_llm,native,every_tick,1.149911279872608,1,102,30,0,0,0,0,30
+1,S1-0406,policy_llm,native,every_tick,0.0,1,0,2,0,0,0,0,2
+1,S1-0408,policy_llm,native,every_tick,0.0,1,0,2,0,0,0,0,2
+1,S1-0412,policy_llm,native,every_tick,0.025112655206155715,1,0,2,0,0,0,0,2
+1,S1-0413,policy_llm,native,every_tick,0.0,1,0,2,0,0,0,0,2
+1,S1-0436,policy_llm,native,every_tick,0.059314253086877766,1,0,2,0,0,0,0,3
+1,S1-0446,policy_llm,native,every_tick,0.0,1,37,22,0,0,0,0,22
+1,S1-0451,policy_llm,native,every_tick,0.0,1,0,18,0,0,0,0,18
+1,S1-0455,policy_llm,native,every_tick,0.0,1,0,6,0,0,0,0,6
+1,S1-0456,policy_llm,native,every_tick,0.0,1,0,8,0,0,0,0,8
+1,S1-0462,policy_llm,native,every_tick,0.0,1,0,43,0,0,0,0,43
+1,S1-0488,policy_llm,native,every_tick,0.0,1,0,45,0,0,0,0,45
+1,S1-0500,policy_llm,native,every_tick,0.0,1,0,21,0,0,0,0,21
+1,S1-0523,policy_llm,native,every_tick,0.0,1,0,48,0,0,0,0,48
+1,S1-0524,policy_llm,native,every_tick,0.0,1,0,46,0,0,0,0,46
+1,S1-0525,policy_llm,native,every_tick,0.12055860167218779,1,0,15,0,0,0,0,15
+1,S1-0538,policy_llm,native,every_tick,0.0,1,0,20,0,0,0,0,20
+1,S1-0541,policy_llm,native,every_tick,0.0,1,0,5,0,0,0,0,5
+1,S1-0549,policy_llm,native,every_tick,0.0,1,0,6,0,0,0,0,6
+1,S1-0555,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0557,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0563,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0577,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0591,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0598,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0605,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0606,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0613,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0625,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0641,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0642,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0651,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0654,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0663,policy_llm,native,every_tick,0.0,0,0,7,0,0,0,0,7
+1,S1-0676,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0680,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0694,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0701,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0706,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0707,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0712,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0713,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0719,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0727,policy_llm,native,every_tick,0.0,1,0,6,0,0,0,0,6
+1,S1-0728,policy_llm,native,every_tick,0.0,1,0,38,0,0,0,0,38
+1,S1-0729,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0732,policy_llm,native,every_tick,0.0,1,0,17,0,0,0,0,17
+1,S1-0735,policy_llm,native,every_tick,0.0,1,0,19,0,0,0,0,19
+1,S1-0742,policy_llm,native,every_tick,0.0,1,0,7,0,0,0,0,7
+1,S1-0753,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0760,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0764,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0772,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0773,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0775,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0777,policy_llm,native,every_tick,0.7675484649933598,1,15,7,0,0,0,0,7
+1,S1-0782,policy_llm,native,every_tick,1.1716168463943708,1,36,17,0,0,0,0,17
+1,S1-0785,policy_llm,native,every_tick,0.0,1,8,4,0,0,0,0,4
+1,S1-0786,policy_llm,native,every_tick,0.0,1,96,21,0,0,0,0,21
+1,S1-0796,policy_llm,native,every_tick,0.03242259672904379,1,220,45,0,0,0,0,45
+1,S1-0800,policy_llm,native,every_tick,0.0,0,0,0,0,0,0,0,0
+1,S1-0001,direct,native,once,0.04262620176505419,1,0,0,0,0,0,0,1
+1,S1-0004,direct,native,once,26.103766556066013,1,0,0,0,0,0,0,1
+1,S1-0033,direct,native,once,0.009502756813434227,1,13,0,0,0,0,0,1
+1,S1-0036,direct,native,once,0.0,1,13,0,0,0,0,0,1
+1,S1-0039,direct,native,once,9.588709886357075,1,79,0,0,0,0,0,1
+1,S1-0040,direct,native,once,0.01879321307470316,1,37,0,0,0,0,0,1
+1,S1-0058,direct,native,once,0.0,0,0,0,0,0,0,0,98
+1,S1-0075,direct,native,once,0.0,0,0,0,0,0,0,0,19
+1,S1-0076,direct,native,once,0.0,0,0,0,0,0,0,0,54
+1,S1-0083,direct,native,once,0.0,0,0,0,0,0,0,0,23
+1,S1-0088,direct,native,once,0.0,0,0,0,0,0,0,0,55
+1,S1-0100,direct,native,once,0.0,0,0,0,0,0,0,0,116
+1,S1-0107,direct,native,once,7.896508733918617,0,0,0,0,0,15,0,15
+1,S1-0110,direct,native,once,3.1562759240171854,0,0,0,0,0,20,0,20
+1,S1-0127,direct,native,once,25.485499743580068,0,0,0,0,0,6,0,6
+1,S1-0130,direct,native,once,0.0,0,0,0,0,0,43,0,43
+1,S1-0139,direct,native,once,42.179703707698806,0,0,0,0,0,37,0,37
+1,S1-0143,direct,native,once,4.435759762006867,0,0,0,0,0,5,0,5
+1,S1-0154,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0160,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0184,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0188,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0194,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0195,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0204,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0205,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0216,direct,native,once,0.0,1,0,0,0,0,0,0,8
+1,S1-0218,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0223,direct,native,once,0.0,1,0,0,0,0,0,0,4
+1,S1-0232,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0253,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0254,direct,native,once,0.0,1,0,0,0,0,0,0,4
+1,S1-0267,direct,native,once,0.0,1,0,0,0,0,0,0,4
+1,S1-0270,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0280,direct,native,once,0.0,1,0,0,0,0,0,0,4
+1,S1-0298,direct,native,once,0.0,1,0,0,0,0,0,0,4
+1,S1-0308,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0310,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0314,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0315,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0317,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0323,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0326,direct,native,once,0.0,0,0,0,0,0,0,0,79
+1,S1-0328,direct,native,once,0.0,0,0,0,0,0,0,0,16
+1,S1-0335,direct,native,once,0.0,0,0,0,0,0,0,0,52
+1,S1-0340,direct,native,once,0.0,0,0,0,0,0,0,0,11
+1,S1-0348,direct,native,once,0.0,0,0,0,0,0,0,0,93
+1,S1-0350,direct,native,once,0.0,0,0,0,0,0,0,0,44
+1,S1-0351,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0356,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0364,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0368,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0369,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0372,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0383,direct,native,once,0.0,0,0,0,0,0,0,0,12
+1,S1-0384,direct,native,once,0.0,0,0,0,0,0,0,0,9
+1,S1-0390,direct,native,once,0.0,0,0,0,0,0,0,0,8
+1,S1-0391,direct,native,once,0.0,0,0,0,0,0,0,0,12
+1,S1-0392,direct,native,once,0.0,0,0,0,0,0,0,0,17
+1,S1-0397,direct,native,once,0.0,0,0,0,0,0,0,0,55
+1,S1-0406,direct,native,once,12.939433800102423,1,0,0,0,0,0,0,1
+1,S1-0408,direct,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0412,direct,native,once,0.025112655206155715,1,0,0,0,0,0,0,1
+1,S1-0413,direct,native,once,3.9952559925163325,1,0,0,0,0,0,0,1
+1,S1-0436,direct,native,once,0.0011939235765109244,1,0,0,0,0,0,0,1
+1,S1-0446,direct,native,once,0.0,1,37,0,0,0,0,0,1
+1,S1-0451,direct,native,once,0.0,0,0,0,0,0,0,0,51
+1,S1-0455,direct,native,once,0.0,0,0,0,0,0,0,0,18
+1,S1-0456,direct,native,once,0.0,0,0,0,0,0,0,0,20
+1,S1-0462,direct,native,once,0.0,0,0,0,0,0,0,0,120
+1,S1-0488,direct,native,once,0.0,0,0,0,0,0,0,0,133
+1,S1-0500,direct,native,once,0.0,0,0,0,0,0,0,0,55
+1,S1-0523,direct,native,once,50.443460466913514,0,0,0,0,0,49,0,49
+1,S1-0524,direct,native,once,3.606736044642814,0,0,0,0,0,62,0,62
+1,S1-0525,direct,native,once,19.15992939803551,0,0,0,0,0,15,0,15
+1,S1-0538,direct,native,once,0.0,0,0,0,0,0,21,0,21
+1,S1-0541,direct,native,once,3.515356068438405,0,0,0,0,0,5,0,5
+1,S1-0549,direct,native,once,3.0400440797940376,0,0,0,0,0,7,0,7
+1,S1-0555,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0557,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0563,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0577,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0591,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0598,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0605,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0606,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0613,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0625,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0641,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0642,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0651,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0654,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0663,direct,native,once,0.0,1,0,0,0,0,0,0,4
+1,S1-0676,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0680,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0694,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0701,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0706,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0707,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0712,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0713,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0719,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0727,direct,native,once,0.0,0,0,0,0,0,0,0,17
+1,S1-0728,direct,native,once,0.0,0,0,0,0,0,0,0,117
+1,S1-0729,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0732,direct,native,once,0.0,0,0,0,0,0,0,0,30
+1,S1-0735,direct,native,once,0.0,0,0,0,0,0,0,0,46
+1,S1-0742,direct,native,once,0.0,0,0,0,0,0,0,0,21
+1,S1-0753,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0760,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0764,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0772,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0773,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0775,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0777,direct,native,once,0.0,0,0,0,0,0,0,0,14
+1,S1-0782,direct,native,once,0.0,0,0,0,0,0,0,0,10
+1,S1-0785,direct,native,once,0.0,0,0,0,0,0,0,0,10
+1,S1-0786,direct,native,once,0.0,0,0,0,0,0,0,0,56
+1,S1-0796,direct,native,once,0.0,0,0,0,0,0,0,0,104
+1,S1-0800,direct,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0001,policy,native,once,0.04262620176505419,1,0,0,0,0,0,0,1
+1,S1-0004,policy,native,once,0.01677702498922165,1,0,0,0,0,0,0,2
+1,S1-0033,policy,native,once,0.0666566812764985,1,13,0,0,0,0,0,2
+1,S1-0036,policy,native,once,0.0346753363176843,1,13,0,0,0,0,0,2
+1,S1-0039,policy,native,once,0.0,1,158,0,0,0,0,0,2
+1,S1-0040,policy,native,once,0.01879321307470316,1,37,0,0,0,0,0,1
+1,S1-0058,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0075,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0076,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0083,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0088,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0100,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0107,policy,native,once,0.151028061407036,1,0,0,0,0,0,0,1
+1,S1-0110,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0127,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0130,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0139,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0143,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0154,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0160,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0184,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0188,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0194,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0195,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0204,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0205,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0216,policy,native,once,0.0,0,0,0,0,0,0,0,3
+1,S1-0218,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0223,policy,native,once,0.0,0,0,0,0,0,0,0,1
+1,S1-0232,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0253,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0254,policy,native,once,0.0,0,0,0,0,0,0,0,1
+1,S1-0267,policy,native,once,0.0,0,0,0,0,0,0,0,1
+1,S1-0270,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0280,policy,native,once,0.0,0,0,0,0,0,0,0,1
+1,S1-0298,policy,native,once,0.0,0,0,0,0,0,0,0,1
+1,S1-0308,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0310,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0314,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0315,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0317,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0323,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0326,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0328,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0335,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0340,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0348,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0350,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0351,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0356,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0364,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0368,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0369,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0372,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0383,policy,native,once,0.0,1,6,0,0,0,0,0,2
+1,S1-0384,policy,native,once,0.0,1,2,0,0,0,0,0,2
+1,S1-0390,policy,native,once,0.0,1,2,0,0,0,0,0,2
+1,S1-0391,policy,native,once,0.0,1,6,0,0,0,0,0,2
+1,S1-0392,policy,native,once,0.0,1,16,0,0,0,0,0,2
+1,S1-0397,policy,native,once,1.149911279872608,1,102,0,0,0,0,0,1
+1,S1-0406,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0408,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0412,policy,native,once,0.025112655206155715,1,0,0,0,0,0,0,1
+1,S1-0413,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0436,policy,native,once,0.059314253086877766,1,0,0,0,0,0,0,2
+1,S1-0446,policy,native,once,0.0,1,37,0,0,0,0,0,1
+1,S1-0451,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0455,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0456,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0462,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0488,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0500,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0523,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0524,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0525,policy,native,once,0.12055860167218779,1,0,0,0,0,0,0,1
+1,S1-0538,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0541,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0549,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0555,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0557,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0563,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0577,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0591,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0598,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0605,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0606,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0613,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0625,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0641,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0642,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0651,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0654,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0663,policy,native,once,0.0,0,0,0,0,0,0,0,1
+1,S1-0676,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0680,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0694,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0701,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0706,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0707,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0712,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0713,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0719,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0727,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0728,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0729,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0732,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0735,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0742,policy,native,once,0.0,1,0,0,0,0,0,0,1
+1,S1-0753,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0760,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0764,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0772,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0773,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0775,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0777,policy,native,once,0.7675484649933598,1,15,0,0,0,0,0,1
+1,S1-0782,policy,native,once,1.1716168463943708,1,36,0,0,0,0,0,1
+1,S1-0785,policy,native,once,0.0,1,8,0,0,0,0,0,2
+1,S1-0786,policy,native,once,0.0,1,96,0,0,0,0,0,1
+1,S1-0796,policy,native,once,0.03242259672904379,1,220,0,0,0,0,0,1
+1,S1-0800,policy,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0001,policy_llm,native,once,0.04262620176505419,1,0,1,0,0,0,0,2
+1,S1-0004,policy_llm,native,once,0.01677702498922165,1,0,1,0,0,0,0,3
+1,S1-0033,policy_llm,native,once,0.0666566812764985,1,13,1,0,0,0,0,3
+1,S1-0036,policy_llm,native,once,0.0346753363176843,1,13,1,0,0,0,0,3
+1,S1-0039,policy_llm,native,once,0.0,1,158,1,0,0,0,0,3
+1,S1-0040,policy_llm,native,once,0.01879321307470316,1,37,1,0,0,0,0,2
+1,S1-0058,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0075,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0076,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0083,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0088,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0100,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0107,policy_llm,native,once,0.151028061407036,1,0,1,0,0,0,0,2
+1,S1-0110,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0127,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0130,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0139,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0143,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0154,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0160,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0184,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0188,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0194,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0195,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0204,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0205,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0216,policy_llm,native,once,0.0,0,0,3,0,0,0,0,5
+1,S1-0218,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0223,policy_llm,native,once,0.0,0,0,1,0,0,0,0,2
+1,S1-0232,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0253,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0254,policy_llm,native,once,0.0,0,0,1,0,0,0,0,2
+1,S1-0267,policy_llm,native,once,0.0,0,0,1,0,0,0,0,2
+1,S1-0270,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0280,policy_llm,native,once,0.0,0,0,1,0,0,0,0,2
+1,S1-0298,policy_llm,native,once,0.0,0,0,1,0,0,0,0,2
+1,S1-0308,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0310,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0314,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0315,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0317,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0323,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0326,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0328,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0335,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0340,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0348,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0350,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0351,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0356,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0364,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0368,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0369,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0372,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0383,policy_llm,native,once,0.0,1,6,2,0,0,0,0,4
+1,S1-0384,policy_llm,native,once,0.0,1,2,2,0,0,0,0,4
+1,S1-0390,policy_llm,native,once,0.0,1,2,2,0,0,0,0,4
+1,S1-0391,policy_llm,native,once,0.0,1,6,2,0,0,0,0,4
+1,S1-0392,policy_llm,native,once,0.0,1,16,2,0,0,0,0,4
+1,S1-0397,policy_llm,native,once,1.149911279872608,1,102,1,0,0,0,0,2
+1,S1-0406,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0408,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0412,policy_llm,native,once,0.025112655206155715,1,0,1,0,0,0,0,2
+1,S1-0413,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0436,policy_llm,native,once,0.059314253086877766,1,0,1,0,0,0,0,3
+1,S1-0446,policy_llm,native,once,0.0,1,37,1,0,0,0,0,2
+1,S1-0451,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0455,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0456,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0462,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0488,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0500,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0523,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0524,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0525,policy_llm,native,once,0.12055860167218779,1,0,1,0,0,0,0,2
+1,S1-0538,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0541,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0549,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0555,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0557,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0563,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0577,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0591,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0598,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0605,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0606,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0613,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0625,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0641,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0642,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0651,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0654,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0663,policy_llm,native,once,0.0,0,0,1,0,0,0,0,2
+1,S1-0676,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0680,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0694,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0701,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0706,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0707,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0712,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0713,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0719,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0727,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0728,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0729,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0732,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0735,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0742,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+1,S1-0753,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0760,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0764,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0772,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0773,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0775,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+1,S1-0777,policy_llm,native,once,0.7675484649933598,1,15,1,0,0,0,0,2
+1,S1-0782,policy_llm,native,once,1.1716168463943708,1,36,1,0,0,0,0,2
+1,S1-0785,policy_llm,native,once,0.0,1,8,2,0,0,0,0,4
+1,S1-0786,policy_llm,native,once,0.0,1,96,1,0,0,0,0,2
+1,S1-0796,policy_llm,native,once,0.03242259672904379,1,220,1,0,0,0,0,2
+1,S1-0800,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0001,direct,native,once,0.04972633916088394,1,0,0,0,0,0,0,1
+2,S2-0002,direct,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0003,direct,native,once,87.18616651972387,1,0,0,0,0,0,0,1
+2,S2-0004,direct,native,once,0.0,1,34,0,0,0,0,0,1
+2,S2-0005,direct,native,once,0.0032014608178282974,1,92,0,0,0,0,0,1
+2,S2-0006,direct,native,once,1.1584133952993234,1,13,0,0,0,0,0,1
+2,S2-0007,direct,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0008,direct,native,once,3.357511146797248,1,37,0,0,0,0,0,1
+2,S2-0009,direct,native,once,0.01843402978735272,1,0,0,0,0,0,0,1
+2,S2-0010,direct,native,once,0.04671242524354973,1,35,0,0,0,0,0,1
+2,S2-0011,direct,native,once,4.8497900829383385,1,13,0,0,0,0,0,1
+2,S2-0012,direct,native,once,0.09197748735612976,1,0,0,0,0,0,0,1
+2,S2-0013,direct,native,once,0.0,0,0,0,0,0,0,0,53
+2,S2-0014,direct,native,once,0.0,0,0,0,0,0,0,0,124
+2,S2-0015,direct,native,once,0.0,0,0,0,0,0,0,0,21
+2,S2-0016,direct,native,once,0.0,0,0,0,0,0,0,0,15
+2,S2-0017,direct,native,once,0.0,0,0,0,0,0,0,0,127
+2,S2-0018,direct,native,once,0.0,0,0,0,0,0,0,0,24
+2,S2-0019,direct,native,once,0.0,0,0,0,0,0,0,0,138
+2,S2-0020,direct,native,once,0.0,0,0,0,0,0,0,0,46
+2,S2-0021,direct,native,once,0.0,0,0,0,0,0,0,0,123
+2,S2-0022,direct,native,once,0.0,0,0,0,0,0,0,0,59
+2,S2-0023,direct,native,once,0.0,0,0,0,0,0,0,0,20
+2,S2-0024,direct,native,once,0.0,0,0,0,0,0,0,0,50
+2,S2-0025,direct,native,once,0.0,0,0,0,0,0,7,0,7
+2,S2-0026,direct,native,once,62.531021303106535,0,0,0,0,0,44,0,44
+2,S2-0027,direct,native,once,20.16218649385696,0,0,0,0,0,46,0,46
+2,S2-0028,direct,native,once,21.97521593259615,0,0,0,0,0,42,0,42
+2,S2-0029,direct,native,once,0.0,0,0,0,0,0,4,0,4
+2,S2-0030,direct,native,once,63.16932730454409,0,0,0,0,0,19,0,19
+2,S2-0031,direct,native,once,3.5446943716504666,0,0,0,0,0,18,0,18
+2,S2-0032,direct,native,once,28.566558003826074,0,0,0,0,0,47,0,47
+2,S2-0033,direct,native,once,12.137575662176875,0,0,0,0,0,4,0,4
+2,S2-0034,direct,native,once,18.146555313715556,0,0,0,0,0,4,0,4
+2,S2-0035,direct,native,once,0.0,0,0,0,0,0,16,0,16
+2,S2-0036,direct,native,once,72.77873214254673,0,0,0,0,0,22,0,22
+2,S2-0037,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0038,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0039,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0040,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0041,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0042,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0043,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0044,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0045,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0046,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0047,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0048,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0049,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0050,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0051,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0052,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0053,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0054,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0055,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0056,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0057,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0058,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0059,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0060,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0061,direct,native,once,0.0,1,0,0,0,0,0,0,4
+2,S2-0062,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0063,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0064,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0065,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0066,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0067,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0068,direct,native,once,0.0,1,0,0,0,0,0,0,4
+2,S2-0069,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0070,direct,native,once,0.0,1,0,0,0,0,0,0,4
+2,S2-0071,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0072,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0073,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0074,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0075,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0076,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0077,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0078,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0079,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0080,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0081,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0082,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0083,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0084,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0085,direct,native,once,0.0,0,0,0,0,0,0,0,49
+2,S2-0086,direct,native,once,0.0,0,0,0,0,0,0,0,70
+2,S2-0087,direct,native,once,0.0,0,0,0,0,0,0,0,116
+2,S2-0088,direct,native,once,0.0,0,0,0,0,0,0,0,109
+2,S2-0089,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0090,direct,native,once,0.0,0,0,0,0,0,0,0,22
+2,S2-0091,direct,native,once,0.0,0,0,0,0,0,0,0,60
+2,S2-0092,direct,native,once,0.0,0,0,0,0,0,0,0,58
+2,S2-0093,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0094,direct,native,once,0.0,0,0,0,0,0,0,0,23
+2,S2-0095,direct,native,once,0.0,0,0,0,0,0,0,0,17
+2,S2-0096,direct,native,once,0.0,0,0,0,0,0,0,0,122
+2,S2-0097,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0098,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0099,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0100,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0101,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0102,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0103,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0104,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0105,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0106,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0107,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0108,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0109,direct,native,once,0.0,0,0,0,0,0,0,0,12
+2,S2-0110,direct,native,once,0.0,0,0,0,0,0,0,0,5
+2,S2-0111,direct,native,once,0.0,0,0,0,0,0,0,0,34
+2,S2-0112,direct,native,once,0.0,0,0,0,0,0,0,0,8
+2,S2-0113,direct,native,once,0.0,0,0,0,0,0,0,0,7
+2,S2-0114,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0115,direct,native,once,0.0,0,0,0,0,0,0,0,18
+2,S2-0116,direct,native,once,0.0,0,0,0,0,0,0,0,8
+2,S2-0117,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0118,direct,native,once,0.0,0,0,0,0,0,0,0,6
+2,S2-0119,direct,native,once,0.0,0,0,0,0,0,0,0,10
+2,S2-0120,direct,native,once,0.0,0,0,0,0,0,0,0,93
+2,S2-0121,direct,native,once,2.571931399603735,1,0,0,0,0,0,0,1
+2,S2-0122,direct,native,once,2.7882329213682686,1,36,0,0,0,0,0,1
+2,S2-0123,direct,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0124,direct,native,once,0.0,1,13,0,0,0,0,0,1
+2,S2-0125,direct,native,once,0.0,1,80,0,0,0,0,0,1
+2,S2-0126,direct,native,once,0.02465458257841626,1,0,0,0,0,0,0,1
+2,S2-0127,direct,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0128,direct,native,once,0.024733854743592118,1,37,0,0,0,0,0,1
+2,S2-0129,direct,native,once,0.02162424481164782,1,0,0,0,0,0,0,1
+2,S2-0130,direct,native,once,6.723575153605274,1,0,0,0,0,0,0,1
+2,S2-0131,direct,native,once,14.899424106244636,1,0,0,0,0,0,0,1
+2,S2-0132,direct,native,once,0.0072219164140568245,1,0,0,0,0,0,0,1
+2,S2-0133,direct,native,once,0.0,0,0,0,0,0,0,0,110
+2,S2-0134,direct,native,once,0.0,0,0,0,0,0,0,0,56
+2,S2-0135,direct,native,once,0.0,0,0,0,0,0,0,0,23
+2,S2-0136,direct,native,once,0.0,0,0,0,0,0,0,0,19
+2,S2-0137,direct,native,once,0.0,0,0,0,0,0,0,0,52
+2,S2-0138,direct,native,once,0.0,0,0,0,0,0,0,0,23
+2,S2-0139,direct,native,once,0.0,0,0,0,0,0,0,0,49
+2,S2-0140,direct,native,once,0.0,0,0,0,0,0,0,0,19
+2,S2-0141,direct,native,once,0.0,0,0,0,0,0,0,0,118
+2,S2-0142,direct,native,once,0.0,0,0,0,0,0,0,0,115
+2,S2-0143,direct,native,once,0.0,0,0,0,0,0,0,0,62
+2,S2-0144,direct,native,once,0.0,0,0,0,0,0,0,0,138
+2,S2-0145,direct,native,once,56.789598010764514,0,0,0,0,0,43,0,43
+2,S2-0146,direct,native,once,7.624603565988677,0,0,0,0,0,18,0,18
+2,S2-0147,direct,native,once,0.0,0,0,0,0,0,8,0,8
+2,S2-0148,direct,native,once,0.0,0,0,0,0,0,21,0,21
+2,S2-0149,direct,native,once,4.539361915011467,0,0,0,0,0,70,0,70
+2,S2-0150,direct,native,once,10.165555831195391,0,0,0,0,0,40,0,40
+2,S2-0151,direct,native,once,0.0,0,0,0,0,0,7,0,7
+2,S2-0152,direct,native,once,13.826505541349235,0,0,0,0,0,5,0,5
+2,S2-0153,direct,native,once,17.335302610634564,0,0,0,0,0,36,0,36
+2,S2-0154,direct,native,once,47.424626785640356,0,0,0,0,0,39,0,39
+2,S2-0155,direct,native,once,1.2382991087095958,0,0,0,0,0,7,0,7
+2,S2-0156,direct,native,once,8.007788617218159,0,0,0,0,0,18,0,18
+2,S2-0157,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0158,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0159,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0160,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0161,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0162,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0163,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0164,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0165,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0166,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0167,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0168,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0169,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0170,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0171,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0172,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0173,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0174,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0175,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0176,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0177,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0178,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0179,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0180,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0181,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0182,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0183,direct,native,once,0.0,1,0,0,0,0,0,0,4
+2,S2-0184,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0185,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0186,direct,native,once,0.0,1,0,0,0,0,0,0,4
+2,S2-0187,direct,native,once,0.0,1,0,0,0,0,0,0,4
+2,S2-0188,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0189,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0190,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0191,direct,native,once,0.0,1,0,0,0,0,0,0,4
+2,S2-0192,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0193,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0194,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0195,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0196,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0197,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0198,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0199,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0200,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0201,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0202,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0203,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0204,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0205,direct,native,once,0.0,0,0,0,0,0,0,0,34
+2,S2-0206,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0207,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0208,direct,native,once,0.0,0,0,0,0,0,0,0,56
+2,S2-0209,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0210,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0211,direct,native,once,0.0,0,0,0,0,0,0,0,20
+2,S2-0212,direct,native,once,0.0,0,0,0,0,0,0,0,120
+2,S2-0213,direct,native,once,0.0,0,0,0,0,0,0,0,42
+2,S2-0214,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0215,direct,native,once,0.0,0,0,0,0,0,0,0,54
+2,S2-0216,direct,native,once,0.0,0,0,0,0,0,0,0,14
+2,S2-0217,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0218,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0219,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0220,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0221,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0222,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0223,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0224,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0225,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0226,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0227,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0228,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0229,direct,native,once,0.0,0,0,0,0,0,0,0,7
+2,S2-0230,direct,native,once,0.0,0,0,0,0,0,0,0,53
+2,S2-0231,direct,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0232,direct,native,once,0.0,0,0,0,0,0,0,0,53
+2,S2-0233,direct,native,once,0.0,0,0,0,0,0,0,0,17
+2,S2-0234,direct,native,once,0.0,0,0,0,0,0,0,0,8
+2,S2-0235,direct,native,once,0.0,0,0,0,0,0,0,0,76
+2,S2-0236,direct,native,once,0.0,0,0,0,0,0,0,0,123
+2,S2-0237,direct,native,once,0.0,0,0,0,0,0,0,0,8
+2,S2-0238,direct,native,once,0.0,0,0,0,0,0,0,0,16
+2,S2-0239,direct,native,once,0.0,0,0,0,0,0,0,0,3
+2,S2-0240,direct,native,once,0.0,0,0,0,0,0,0,0,6
+2,S2-0001,direct_all_implicated,native,once,0.04972633916088394,1,0,0,0,0,0,0,1
+2,S2-0002,direct_all_implicated,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0003,direct_all_implicated,native,once,0.04301696709995664,1,0,0,0,0,0,0,2
+2,S2-0004,direct_all_implicated,native,once,0.0,1,34,0,0,0,0,0,1
+2,S2-0005,direct_all_implicated,native,once,0.0032014608178282974,1,92,0,0,0,0,0,1
+2,S2-0006,direct_all_implicated,native,once,0.0,1,26,0,0,0,0,0,2
+2,S2-0007,direct_all_implicated,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0008,direct_all_implicated,native,once,0.025342692467519263,1,74,0,0,0,0,0,2
+2,S2-0009,direct_all_implicated,native,once,0.01843402978735272,1,0,0,0,0,0,0,1
+2,S2-0010,direct_all_implicated,native,once,0.04671242524354973,1,35,0,0,0,0,0,1
+2,S2-0011,direct_all_implicated,native,once,0.0,1,26,0,0,0,0,0,2
+2,S2-0012,direct_all_implicated,native,once,0.09197748735612976,1,0,0,0,0,0,0,1
+2,S2-0025,direct_all_implicated,native,once,0.0,0,0,0,0,0,7,0,7
+2,S2-0026,direct_all_implicated,native,once,62.531021303106535,0,0,0,0,0,44,0,44
+2,S2-0027,direct_all_implicated,native,once,20.16218649385696,0,0,0,0,0,46,0,46
+2,S2-0028,direct_all_implicated,native,once,21.97521593259615,0,0,0,0,0,42,0,42
+2,S2-0029,direct_all_implicated,native,once,0.0,0,0,0,0,0,4,0,4
+2,S2-0030,direct_all_implicated,native,once,63.16932730454409,0,0,0,0,0,19,0,19
+2,S2-0031,direct_all_implicated,native,once,3.5446943716504666,0,0,0,0,0,18,0,18
+2,S2-0032,direct_all_implicated,native,once,28.566558003826074,0,0,0,0,0,47,0,47
+2,S2-0033,direct_all_implicated,native,once,12.137575662176875,0,0,0,0,0,4,0,4
+2,S2-0034,direct_all_implicated,native,once,18.146555313715556,0,0,0,0,0,4,0,4
+2,S2-0035,direct_all_implicated,native,once,0.0,0,0,0,0,0,16,0,16
+2,S2-0036,direct_all_implicated,native,once,72.77873214254673,0,0,0,0,0,22,0,22
+2,S2-0121,direct_all_implicated,native,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0122,direct_all_implicated,native,once,0.0,1,72,0,0,0,0,0,2
+2,S2-0123,direct_all_implicated,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0124,direct_all_implicated,native,once,0.0,1,13,0,0,0,0,0,1
+2,S2-0125,direct_all_implicated,native,once,0.0,1,80,0,0,0,0,0,1
+2,S2-0126,direct_all_implicated,native,once,0.02465458257841626,1,0,0,0,0,0,0,1
+2,S2-0127,direct_all_implicated,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0128,direct_all_implicated,native,once,0.024733854743592118,1,37,0,0,0,0,0,1
+2,S2-0129,direct_all_implicated,native,once,0.02162424481164782,1,0,0,0,0,0,0,1
+2,S2-0130,direct_all_implicated,native,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0131,direct_all_implicated,native,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0132,direct_all_implicated,native,once,0.0072219164140568245,1,0,0,0,0,0,0,1
+2,S2-0145,direct_all_implicated,native,once,56.789598010764514,0,0,0,0,0,43,0,43
+2,S2-0146,direct_all_implicated,native,once,7.624603565988677,0,0,0,0,0,18,0,18
+2,S2-0147,direct_all_implicated,native,once,0.0,0,0,0,0,0,8,0,8
+2,S2-0148,direct_all_implicated,native,once,0.0,0,0,0,0,0,21,0,21
+2,S2-0149,direct_all_implicated,native,once,4.539361915011467,0,0,0,0,0,70,0,70
+2,S2-0150,direct_all_implicated,native,once,10.165555831195391,0,0,0,0,0,40,0,40
+2,S2-0151,direct_all_implicated,native,once,0.0,0,0,0,0,0,7,0,7
+2,S2-0152,direct_all_implicated,native,once,13.826505541349235,0,0,0,0,0,5,0,5
+2,S2-0153,direct_all_implicated,native,once,17.335302610634564,0,0,0,0,0,36,0,36
+2,S2-0154,direct_all_implicated,native,once,47.424626785640356,0,0,0,0,0,39,0,39
+2,S2-0155,direct_all_implicated,native,once,1.2382991087095958,0,0,0,0,0,7,0,7
+2,S2-0156,direct_all_implicated,native,once,8.007788617218159,0,0,0,0,0,18,0,18
+2,S2-0001,direct_dos_hold,native,once,0.04972633916088394,1,0,0,0,0,0,0,1
+2,S2-0002,direct_dos_hold,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0003,direct_dos_hold,native,once,87.18616651972387,1,0,0,0,0,0,0,1
+2,S2-0004,direct_dos_hold,native,once,0.0,1,34,0,0,0,0,0,1
+2,S2-0005,direct_dos_hold,native,once,0.0032014608178282974,1,92,0,0,0,0,0,1
+2,S2-0006,direct_dos_hold,native,once,1.1584133952993234,1,13,0,0,0,0,0,1
+2,S2-0007,direct_dos_hold,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0008,direct_dos_hold,native,once,3.357511146797248,1,37,0,0,0,0,0,1
+2,S2-0009,direct_dos_hold,native,once,0.01843402978735272,1,0,0,0,0,0,0,1
+2,S2-0010,direct_dos_hold,native,once,0.04671242524354973,1,35,0,0,0,0,0,1
+2,S2-0011,direct_dos_hold,native,once,4.8497900829383385,1,13,0,0,0,0,0,1
+2,S2-0012,direct_dos_hold,native,once,0.09197748735612976,1,0,0,0,0,0,0,1
+2,S2-0025,direct_dos_hold,native,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0026,direct_dos_hold,native,once,6.763206640329814,1,0,0,0,0,0,0,3
+2,S2-0027,direct_dos_hold,native,once,20.16218649385696,1,0,0,0,0,0,0,2
+2,S2-0028,direct_dos_hold,native,once,2.548140577369833,1,0,0,0,0,0,0,4
+2,S2-0029,direct_dos_hold,native,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0030,direct_dos_hold,native,once,40.18811901276553,1,0,0,0,0,0,0,3
+2,S2-0031,direct_dos_hold,native,once,0.9157367341096574,1,0,0,0,0,0,0,4
+2,S2-0032,direct_dos_hold,native,once,0.7983761378039149,1,0,0,0,0,0,0,3
+2,S2-0033,direct_dos_hold,native,once,3.683552875344668,1,0,0,0,0,0,0,4
+2,S2-0034,direct_dos_hold,native,once,5.976074029004835,1,0,0,0,0,0,0,3
+2,S2-0035,direct_dos_hold,native,once,0.0,1,0,0,0,0,0,0,4
+2,S2-0036,direct_dos_hold,native,once,20.224490142184028,1,0,0,0,0,0,0,4
+2,S2-0121,direct_dos_hold,native,once,2.571931399603735,1,0,0,0,0,0,0,1
+2,S2-0122,direct_dos_hold,native,once,2.7882329213682686,1,36,0,0,0,0,0,1
+2,S2-0123,direct_dos_hold,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0124,direct_dos_hold,native,once,0.0,1,13,0,0,0,0,0,1
+2,S2-0125,direct_dos_hold,native,once,0.0,1,80,0,0,0,0,0,1
+2,S2-0126,direct_dos_hold,native,once,0.02465458257841626,1,0,0,0,0,0,0,1
+2,S2-0127,direct_dos_hold,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0128,direct_dos_hold,native,once,0.024733854743592118,1,37,0,0,0,0,0,1
+2,S2-0129,direct_dos_hold,native,once,0.02162424481164782,1,0,0,0,0,0,0,1
+2,S2-0130,direct_dos_hold,native,once,6.723575153605274,1,0,0,0,0,0,0,1
+2,S2-0131,direct_dos_hold,native,once,14.899424106244636,1,0,0,0,0,0,0,1
+2,S2-0132,direct_dos_hold,native,once,0.0072219164140568245,1,0,0,0,0,0,0,1
+2,S2-0145,direct_dos_hold,native,once,3.076717838497828,1,0,0,0,0,0,0,4
+2,S2-0146,direct_dos_hold,native,once,3.2676872425665757,1,0,0,0,0,0,0,2
+2,S2-0147,direct_dos_hold,native,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0148,direct_dos_hold,native,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0149,direct_dos_hold,native,once,0.40968143912596827,1,0,0,0,0,0,0,4
+2,S2-0150,direct_dos_hold,native,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0151,direct_dos_hold,native,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0152,direct_dos_hold,native,once,1.2801753675960459,1,0,0,0,0,0,0,3
+2,S2-0153,direct_dos_hold,native,once,4.390546084016445,1,0,0,0,0,0,0,4
+2,S2-0154,direct_dos_hold,native,once,6.543429795414603,1,0,0,0,0,0,0,2
+2,S2-0155,direct_dos_hold,native,once,0.17565626966125492,1,0,0,0,0,0,0,4
+2,S2-0156,direct_dos_hold,native,once,6.674262716174934,1,0,0,0,0,0,0,4
+2,S2-0001,policy,0.1 kW,once,0.0,1,2,0,0,0,0,0,4
+2,S2-0002,policy,0.1 kW,once,0.0,1,2,0,0,0,0,0,5
+2,S2-0003,policy,0.1 kW,once,0.0,1,4,0,0,0,0,0,5
+2,S2-0004,policy,0.1 kW,once,0.0,1,35,0,0,0,0,0,5
+2,S2-0005,policy,0.1 kW,once,0.0,1,93,0,0,0,0,0,4
+2,S2-0006,policy,0.1 kW,once,0.0,1,28,0,0,0,0,0,5
+2,S2-0007,policy,0.1 kW,once,0.0,1,2,0,0,0,0,0,5
+2,S2-0008,policy,0.1 kW,once,0.0,1,76,0,0,0,0,0,4
+2,S2-0009,policy,0.1 kW,once,0.0,1,2,0,0,0,0,0,5
+2,S2-0010,policy,0.1 kW,once,0.0,1,36,0,0,0,0,0,5
+2,S2-0011,policy,0.1 kW,once,0.0,1,28,0,0,0,0,0,4
+2,S2-0012,policy,0.1 kW,once,0.0,1,2,0,0,0,0,0,5
+2,S2-0013,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0014,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0015,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0016,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0017,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,4
+2,S2-0018,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0019,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0020,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,4
+2,S2-0021,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0022,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0023,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0024,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0025,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,8
+2,S2-0026,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,14
+2,S2-0027,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,6
+2,S2-0028,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0029,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0030,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,4
+2,S2-0031,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0032,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0033,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0034,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0035,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,5
+2,S2-0036,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,5
+2,S2-0037,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0038,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0039,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,6
+2,S2-0040,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0041,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0042,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0043,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,6
+2,S2-0044,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0045,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0046,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0047,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0048,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0049,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0050,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0051,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0052,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0053,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0054,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0055,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,6
+2,S2-0056,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0057,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,4
+2,S2-0058,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0059,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,4
+2,S2-0060,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0061,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,6
+2,S2-0062,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0063,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0064,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0065,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0066,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0067,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,4
+2,S2-0068,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,9
+2,S2-0069,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0070,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,33
+2,S2-0071,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0072,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0073,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0074,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0075,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0076,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0077,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0078,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0079,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,8
+2,S2-0080,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0081,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,5
+2,S2-0082,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0083,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0084,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0085,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0086,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,4
+2,S2-0087,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0088,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0089,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0090,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0091,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0092,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0093,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0094,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0095,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0096,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0097,policy,0.1 kW,once,0.0,1,1,0,0,0,0,0,2
+2,S2-0098,policy,0.1 kW,once,0.0,1,1,0,0,0,0,0,2
+2,S2-0099,policy,0.1 kW,once,4.267831051144076,1,1,0,0,0,0,0,2
+2,S2-0100,policy,0.1 kW,once,0.0,1,1,0,0,0,0,0,1
+2,S2-0101,policy,0.1 kW,once,0.0,1,1,0,0,0,0,0,2
+2,S2-0102,policy,0.1 kW,once,0.0,1,2,0,0,0,0,0,3
+2,S2-0103,policy,0.1 kW,once,0.0,1,1,0,0,0,0,0,4
+2,S2-0104,policy,0.1 kW,once,0.0,1,2,0,0,0,0,0,3
+2,S2-0105,policy,0.1 kW,once,0.0,1,2,0,0,0,0,0,3
+2,S2-0106,policy,0.1 kW,once,0.0,1,1,0,0,0,0,0,2
+2,S2-0107,policy,0.1 kW,once,0.0,1,1,0,0,0,0,0,3
+2,S2-0108,policy,0.1 kW,once,0.0,1,2,0,0,0,0,0,2
+2,S2-0109,policy,0.1 kW,once,0.0,1,36,0,0,0,0,0,2
+2,S2-0110,policy,0.1 kW,once,0.0,1,18,0,0,0,0,0,3
+2,S2-0111,policy,0.1 kW,once,0.0,1,64,0,0,0,0,0,4
+2,S2-0112,policy,0.1 kW,once,0.0,1,32,0,0,0,0,0,3
+2,S2-0113,policy,0.1 kW,once,0.0,1,23,0,0,0,0,0,3
+2,S2-0114,policy,0.1 kW,once,0.0,1,31,0,0,0,0,0,3
+2,S2-0115,policy,0.1 kW,once,0.0,1,86,0,0,0,0,0,2
+2,S2-0116,policy,0.1 kW,once,0.0,1,21,0,0,0,0,0,3
+2,S2-0117,policy,0.1 kW,once,0.0,1,56,0,0,0,0,0,2
+2,S2-0118,policy,0.1 kW,once,0.7618865193853811,1,20,0,0,0,0,0,4
+2,S2-0119,policy,0.1 kW,once,0.25700927369306004,1,20,0,0,0,0,0,3
+2,S2-0120,policy,0.1 kW,once,16.86896561244591,1,203,0,0,0,0,0,3
+2,S2-0121,policy,0.1 kW,once,0.0,1,4,0,0,0,0,0,5
+2,S2-0122,policy,0.1 kW,once,0.0,1,74,0,0,0,0,0,3
+2,S2-0123,policy,0.1 kW,once,0.0,1,2,0,0,0,0,0,4
+2,S2-0124,policy,0.1 kW,once,0.0,1,14,0,0,0,0,0,5
+2,S2-0125,policy,0.1 kW,once,0.0,1,81,0,0,0,0,0,6
+2,S2-0126,policy,0.1 kW,once,0.0,1,2,0,0,0,0,0,4
+2,S2-0127,policy,0.1 kW,once,0.0,1,2,0,0,0,0,0,5
+2,S2-0128,policy,0.1 kW,once,0.0,1,38,0,0,0,0,0,5
+2,S2-0129,policy,0.1 kW,once,0.0,1,2,0,0,0,0,0,5
+2,S2-0130,policy,0.1 kW,once,0.0,1,4,0,0,0,0,0,4
+2,S2-0131,policy,0.1 kW,once,0.0,1,4,0,0,0,0,0,4
+2,S2-0132,policy,0.1 kW,once,0.0,1,2,0,0,0,0,0,4
+2,S2-0133,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0134,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0135,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0136,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0137,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0138,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0139,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0140,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0141,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0142,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0143,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0144,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0145,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0146,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0147,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,7
+2,S2-0148,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,5
+2,S2-0149,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0150,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0151,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0152,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0153,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0154,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,5
+2,S2-0155,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0156,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0157,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0158,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0159,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0160,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0161,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0162,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0163,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0164,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0165,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0166,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0167,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0168,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0169,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0170,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0171,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0172,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0173,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0174,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0175,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0176,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0177,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0178,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0179,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0180,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0181,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0182,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0183,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0184,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0185,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0186,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0187,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,7
+2,S2-0188,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0189,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0190,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,4
+2,S2-0191,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0192,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0193,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0194,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0195,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0196,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0197,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0198,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0199,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0200,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0201,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0202,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0203,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0204,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,4
+2,S2-0205,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0206,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0207,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,4
+2,S2-0208,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0209,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0210,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0211,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0212,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,4
+2,S2-0213,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0214,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0215,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,3
+2,S2-0216,policy,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0217,policy,0.1 kW,once,0.0,1,2,0,0,0,0,0,2
+2,S2-0218,policy,0.1 kW,once,0.0,1,1,0,0,0,0,0,3
+2,S2-0219,policy,0.1 kW,once,0.0,1,1,0,0,0,0,0,3
+2,S2-0220,policy,0.1 kW,once,0.0,1,1,0,0,0,0,0,3
+2,S2-0221,policy,0.1 kW,once,0.0,1,1,0,0,0,0,0,3
+2,S2-0222,policy,0.1 kW,once,0.40787357437432237,1,1,0,0,0,0,0,4
+2,S2-0223,policy,0.1 kW,once,0.0,1,2,0,0,0,0,0,3
+2,S2-0224,policy,0.1 kW,once,5.525166379908265,1,1,0,0,0,0,0,3
+2,S2-0225,policy,0.1 kW,once,0.0,1,1,0,0,0,0,0,4
+2,S2-0226,policy,0.1 kW,once,0.0,1,1,0,0,0,0,0,3
+2,S2-0227,policy,0.1 kW,once,0.0,1,2,0,0,0,0,0,2
+2,S2-0228,policy,0.1 kW,once,0.0,1,2,0,0,0,0,0,3
+2,S2-0229,policy,0.1 kW,once,0.0,1,20,0,0,0,0,0,3
+2,S2-0230,policy,0.1 kW,once,0.0,1,108,0,0,0,0,0,3
+2,S2-0231,policy,0.1 kW,once,0.0,1,16,0,0,0,0,0,4
+2,S2-0232,policy,0.1 kW,once,2.863565947258615,1,100,0,0,0,0,0,2
+2,S2-0233,policy,0.1 kW,once,0.0,1,52,0,0,0,0,0,2
+2,S2-0234,policy,0.1 kW,once,0.0,1,40,0,0,0,0,0,3
+2,S2-0235,policy,0.1 kW,once,0.0,1,106,0,0,0,0,0,2
+2,S2-0236,policy,0.1 kW,once,0.0,1,102,0,0,0,0,0,2
+2,S2-0237,policy,0.1 kW,once,5.87406054061656,1,20,0,0,0,0,0,2
+2,S2-0238,policy,0.1 kW,once,0.6106251425970666,1,27,0,0,0,0,0,3
+2,S2-0239,policy,0.1 kW,once,0.0,1,18,0,0,0,0,0,4
+2,S2-0240,policy,0.1 kW,once,0.0,1,44,0,0,0,0,0,3
+2,S2-0001,policy,native,once,0.04972633916088394,1,0,0,0,0,0,0,1
+2,S2-0002,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0003,policy,native,once,0.19887074170086158,1,0,0,0,0,0,0,2
+2,S2-0004,policy,native,once,0.07389998786544073,1,34,0,0,0,0,0,2
+2,S2-0005,policy,native,once,0.026147938677416913,1,92,0,0,0,0,0,2
+2,S2-0006,policy,native,once,0.02899010155290359,1,26,0,0,0,0,0,2
+2,S2-0007,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0008,policy,native,once,0.13775496443977003,1,74,0,0,0,0,0,2
+2,S2-0009,policy,native,once,0.01843402978735272,1,0,0,0,0,0,0,1
+2,S2-0010,policy,native,once,0.04671242524354973,1,35,0,0,0,0,0,1
+2,S2-0011,policy,native,once,0.0,1,26,0,0,0,0,0,1
+2,S2-0012,policy,native,once,0.09197748735612976,1,0,0,0,0,0,0,1
+2,S2-0013,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0014,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0015,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0016,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0017,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0018,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0019,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0020,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0021,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0022,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0023,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0024,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0025,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0026,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0027,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0028,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0029,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0030,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0031,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0032,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0033,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0034,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0035,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0036,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0037,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0038,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0039,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0040,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0041,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0042,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0043,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0044,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0045,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0046,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0047,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0048,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0049,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0050,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0051,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0052,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0053,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0054,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0055,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0056,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0057,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0058,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0059,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0060,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0061,policy,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0062,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0063,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0064,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0065,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0066,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0067,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0068,policy,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0069,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0070,policy,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0071,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0072,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0073,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0074,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0075,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0076,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0077,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0078,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0079,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0080,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0081,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0082,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0083,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0084,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0085,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0086,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0087,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0088,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0089,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0090,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0091,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0092,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0093,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0094,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0095,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0096,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0097,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0098,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0099,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0100,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0101,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0102,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0103,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0104,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0105,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0106,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0107,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0108,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0109,policy,native,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0110,policy,native,once,0.0,1,2,0,0,0,0,0,2
+2,S2-0111,policy,native,once,3.388982402291599,1,60,0,0,0,0,0,1
+2,S2-0112,policy,native,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0113,policy,native,once,0.0,1,6,0,0,0,0,0,2
+2,S2-0114,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0115,policy,native,once,5.125751806371929,1,82,0,0,0,0,0,1
+2,S2-0116,policy,native,once,0.0,1,4,0,0,0,0,0,2
+2,S2-0117,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0118,policy,native,once,0.0,1,2,0,0,0,0,0,2
+2,S2-0119,policy,native,once,0.0,1,4,0,0,0,0,0,2
+2,S2-0120,policy,native,once,0.0,1,193,0,0,0,0,0,1
+2,S2-0121,policy,native,once,0.0202480861049189,1,0,0,0,0,0,0,2
+2,S2-0122,policy,native,once,0.0,1,72,0,0,0,0,0,1
+2,S2-0123,policy,native,once,0.00323860749964757,1,0,0,0,0,0,0,2
+2,S2-0124,policy,native,once,0.037595569162377655,1,13,0,0,0,0,0,2
+2,S2-0125,policy,native,once,0.0215705525479954,1,80,0,0,0,0,0,2
+2,S2-0126,policy,native,once,0.02465458257841626,1,0,0,0,0,0,0,1
+2,S2-0127,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0128,policy,native,once,0.024733854743592118,1,37,0,0,0,0,0,1
+2,S2-0129,policy,native,once,0.02162424481164782,1,0,0,0,0,0,0,1
+2,S2-0130,policy,native,once,0.005249932310291886,1,0,0,0,0,0,0,2
+2,S2-0131,policy,native,once,0.08147167431123262,1,0,0,0,0,0,0,2
+2,S2-0132,policy,native,once,0.0072219164140568245,1,0,0,0,0,0,0,1
+2,S2-0133,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0134,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0135,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0136,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0137,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0138,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0139,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0140,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0141,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0142,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0143,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0144,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0145,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0146,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0147,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0148,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0149,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0150,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0151,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0152,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0153,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0154,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0155,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0156,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0157,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0158,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0159,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0160,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0161,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0162,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0163,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0164,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0165,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0166,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0167,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0168,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0169,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0170,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0171,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0172,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0173,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0174,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0175,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0176,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0177,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0178,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0179,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0180,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0181,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0182,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0183,policy,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0184,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0185,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0186,policy,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0187,policy,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0188,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0189,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0190,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0191,policy,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0192,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0193,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0194,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0195,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0196,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0197,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0198,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0199,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0200,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0201,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0202,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0203,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0204,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0205,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0206,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0207,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0208,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0209,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0210,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0211,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0212,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0213,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0214,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0215,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0216,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0217,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0218,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0219,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0220,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0221,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0222,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0223,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0224,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0225,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0226,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0227,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0228,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0229,policy,native,once,0.0,1,2,0,0,0,0,0,2
+2,S2-0230,policy,native,once,0.1691179298333423,1,98,0,0,0,0,0,1
+2,S2-0231,policy,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0232,policy,native,once,0.0,1,90,0,0,0,0,0,1
+2,S2-0233,policy,native,once,0.5867544476875362,1,48,0,0,0,0,0,1
+2,S2-0234,policy,native,once,0.0,1,8,0,0,0,0,0,2
+2,S2-0235,policy,native,once,2.3246800076351923,1,102,0,0,0,0,0,1
+2,S2-0236,policy,native,once,0.0,1,92,0,0,0,0,0,1
+2,S2-0237,policy,native,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0238,policy,native,once,0.0,1,17,0,0,0,0,0,1
+2,S2-0239,policy,native,once,0.0,1,0,0,0,0,0,0,2
+2,S2-0240,policy,native,once,0.0,1,8,0,0,0,0,0,2
+2,S2-0241,policy,native,once,0.0,1,37,0,0,0,0,0,1
+2,S2-0242,policy,native,once,0.018908618603437555,1,13,0,0,0,0,0,1
+2,S2-0243,policy,native,once,0.018326160771996218,1,34,0,0,0,0,0,1
+2,S2-0244,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0245,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0246,policy,native,once,0.007940724404380433,1,0,0,0,0,0,0,2
+2,S2-0247,policy,native,once,0.03250172514693578,1,68,0,0,0,0,0,2
+2,S2-0248,policy,native,once,0.05172901987956423,1,0,0,0,0,0,0,1
+2,S2-0249,policy,native,once,0.04289516272658504,1,26,0,0,0,0,0,2
+2,S2-0250,policy,native,once,0.04778553721758933,1,0,0,0,0,0,0,2
+2,S2-0251,policy,native,once,0.026330992981259058,1,77,0,0,0,0,0,2
+2,S2-0252,policy,native,once,0.0,1,78,0,0,0,0,0,1
+2,S2-0253,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0254,policy,native,once,0.024191071740066548,1,0,0,0,0,0,0,2
+2,S2-0255,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0256,policy,native,once,0.10775768577870347,1,72,0,0,0,0,0,2
+2,S2-0257,policy,native,once,0.08479192433269679,1,12,0,0,0,0,0,1
+2,S2-0258,policy,native,once,0.01963485362346975,1,87,0,0,0,0,0,1
+2,S2-0259,policy,native,once,0.0,1,184,0,0,0,0,0,1
+2,S2-0260,policy,native,once,0.03385547478897972,1,39,0,0,0,0,0,2
+2,S2-0261,policy,native,once,0.04577582546132711,1,0,0,0,0,0,0,1
+2,S2-0262,policy,native,once,0.0,1,79,0,0,0,0,0,1
+2,S2-0263,policy,native,once,0.0,1,24,0,0,0,0,0,1
+2,S2-0264,policy,native,once,0.0184574965671674,1,13,0,0,0,0,0,1
+2,S2-0265,policy,native,once,0.117131654064377,1,12,0,0,0,0,0,2
+2,S2-0266,policy,native,once,0.0,1,14,0,0,0,0,0,1
+2,S2-0267,policy,native,once,0.003648669956802859,1,0,0,0,0,0,0,2
+2,S2-0268,policy,native,once,0.2273435439432961,1,0,0,0,0,0,0,2
+2,S2-0269,policy,native,once,0.010119256728229116,1,0,0,0,0,0,0,1
+2,S2-0270,policy,native,once,0.02359785315159722,1,0,0,0,0,0,0,1
+2,S2-0271,policy,native,once,0.027147181614936903,1,74,0,0,0,0,0,2
+2,S2-0272,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0273,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0274,policy,native,once,0.38697598021981383,1,76,0,0,0,0,0,2
+2,S2-0275,policy,native,once,0.034219381279178736,1,38,0,0,0,0,0,1
+2,S2-0276,policy,native,once,0.023579389896721377,1,88,0,0,0,0,0,1
+2,S2-0277,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0278,policy,native,once,0.04619604280727486,1,0,0,0,0,0,0,1
+2,S2-0279,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0280,policy,native,once,0.02079307876566997,1,93,0,0,0,0,0,2
+2,S2-0281,policy,native,once,0.026769107212803556,1,13,0,0,0,0,0,1
+2,S2-0282,policy,native,once,0.023299674726870015,1,0,0,0,0,0,0,1
+2,S2-0283,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0284,policy,native,once,0.03366373229219783,1,13,0,0,0,0,0,2
+2,S2-0285,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0286,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0287,policy,native,once,0.08944338260070524,1,37,0,0,0,0,0,2
+2,S2-0288,policy,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0001,policy_class_order,native,once,0.04972633916088394,1,0,0,0,0,0,0,1
+2,S2-0002,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0003,policy_class_order,native,once,0.04301696709995664,1,0,0,0,0,0,0,1
+2,S2-0004,policy_class_order,native,once,0.0,1,34,0,0,0,0,0,1
+2,S2-0005,policy_class_order,native,once,0.0032014608178282974,1,92,0,0,0,0,0,1
+2,S2-0006,policy_class_order,native,once,0.0,1,26,0,0,0,0,0,1
+2,S2-0007,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0008,policy_class_order,native,once,0.025342692467519263,1,74,0,0,0,0,0,1
+2,S2-0009,policy_class_order,native,once,0.01843402978735272,1,0,0,0,0,0,0,1
+2,S2-0010,policy_class_order,native,once,0.04671242524354973,1,35,0,0,0,0,0,1
+2,S2-0011,policy_class_order,native,once,0.0,1,26,0,0,0,0,0,1
+2,S2-0012,policy_class_order,native,once,0.09197748735612976,1,0,0,0,0,0,0,1
+2,S2-0013,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0014,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0015,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0016,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0017,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0018,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0019,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0020,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0021,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0022,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0023,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0024,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0025,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0026,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0027,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0028,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0029,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0030,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0031,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0032,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0033,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0034,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0035,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0036,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0037,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0038,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0039,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0040,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0041,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0042,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0043,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0044,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0045,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0046,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0047,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0048,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0049,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0050,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0051,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0052,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0053,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0054,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0055,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0056,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0057,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0058,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0059,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0060,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0061,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0062,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0063,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0064,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0065,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0066,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0067,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0068,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0069,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0070,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0071,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0072,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0073,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0074,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0075,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0076,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0077,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0078,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0079,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0080,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0081,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0082,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0083,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0084,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0085,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0086,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0087,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0088,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0089,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0090,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0091,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0092,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0093,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0094,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0095,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0096,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0097,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0098,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0099,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0100,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0101,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0102,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0103,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0104,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0105,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0106,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0107,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0108,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0109,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,2
+2,S2-0110,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,2
+2,S2-0111,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0112,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,2
+2,S2-0113,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,2
+2,S2-0114,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0115,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0116,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,2
+2,S2-0117,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0118,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,2
+2,S2-0119,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,2
+2,S2-0120,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0121,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0122,policy_class_order,native,once,0.0,1,72,0,0,0,0,0,1
+2,S2-0123,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0124,policy_class_order,native,once,0.0,1,13,0,0,0,0,0,1
+2,S2-0125,policy_class_order,native,once,0.0,1,80,0,0,0,0,0,1
+2,S2-0126,policy_class_order,native,once,0.02465458257841626,1,0,0,0,0,0,0,1
+2,S2-0127,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0128,policy_class_order,native,once,0.024733854743592118,1,37,0,0,0,0,0,1
+2,S2-0129,policy_class_order,native,once,0.02162424481164782,1,0,0,0,0,0,0,1
+2,S2-0130,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0131,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0132,policy_class_order,native,once,0.0072219164140568245,1,0,0,0,0,0,0,1
+2,S2-0133,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0134,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0135,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0136,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0137,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0138,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0139,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0140,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0141,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0142,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0143,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0144,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0145,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0146,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0147,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0148,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0149,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0150,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0151,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0152,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0153,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0154,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0155,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0156,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0157,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0158,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0159,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0160,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0161,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0162,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0163,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0164,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0165,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0166,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0167,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0168,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0169,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0170,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0171,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0172,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0173,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0174,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0175,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0176,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0177,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0178,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0179,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0180,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0181,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0182,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0183,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0184,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0185,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0186,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0187,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0188,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0189,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0190,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0191,policy_class_order,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0192,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0193,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0194,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0195,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0196,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0197,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0198,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0199,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0200,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0201,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0202,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0203,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0204,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0205,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0206,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0207,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0208,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0209,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0210,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0211,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0212,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0213,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0214,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0215,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0216,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0217,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0218,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0219,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0220,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0221,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0222,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0223,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0224,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0225,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0226,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0227,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0228,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0229,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,2
+2,S2-0230,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0231,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0232,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0233,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0234,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,2
+2,S2-0235,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0236,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0237,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,2
+2,S2-0238,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0239,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,2
+2,S2-0240,policy_class_order,native,once,0.0,0,0,0,0,0,0,0,2
+2,S2-0001,policy_dupwarn,0.1 kW,once,0.04972633916088394,1,0,0,0,0,0,0,1
+2,S2-0002,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0003,policy_dupwarn,0.1 kW,once,0.19887074170086158,1,0,0,0,0,0,0,2
+2,S2-0004,policy_dupwarn,0.1 kW,once,0.07389998786544073,1,34,0,0,0,0,0,2
+2,S2-0005,policy_dupwarn,0.1 kW,once,0.026147938677416913,1,92,0,0,0,0,0,2
+2,S2-0006,policy_dupwarn,0.1 kW,once,0.02899010155290359,1,26,0,0,0,0,0,2
+2,S2-0007,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0008,policy_dupwarn,0.1 kW,once,0.13775496443977003,1,74,0,0,0,0,0,2
+2,S2-0009,policy_dupwarn,0.1 kW,once,0.01843402978735272,1,0,0,0,0,0,0,1
+2,S2-0010,policy_dupwarn,0.1 kW,once,0.04671242524354973,1,35,0,0,0,0,0,1
+2,S2-0011,policy_dupwarn,0.1 kW,once,0.0,1,26,0,0,0,0,0,1
+2,S2-0012,policy_dupwarn,0.1 kW,once,0.09197748735612976,1,0,0,0,0,0,0,1
+2,S2-0013,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0014,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0015,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0016,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0017,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0018,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0019,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0020,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0021,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0022,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0023,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0024,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0025,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0026,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0027,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0028,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0029,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0030,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0031,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0032,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0033,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0034,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0035,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0036,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0037,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0038,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0039,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0040,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0041,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0042,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0043,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0044,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0045,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0046,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0047,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0048,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0049,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0050,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0051,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0052,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0053,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0054,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0055,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0056,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0057,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0058,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0059,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0060,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0061,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0062,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0063,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0064,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0065,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0066,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0067,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0068,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0069,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0070,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0071,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0072,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0073,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0074,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0075,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0076,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0077,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0078,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0079,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0080,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0081,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0082,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0083,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0084,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0085,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0086,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0087,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0088,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0089,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0090,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0091,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0092,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0093,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0094,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0095,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0096,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0097,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0098,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0099,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0100,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0101,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0102,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0103,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0104,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0105,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0106,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0107,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0108,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0109,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0110,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0111,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0112,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0113,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0114,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0115,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0116,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0117,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0118,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0119,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0120,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0121,policy_dupwarn,0.1 kW,once,0.0202480861049189,1,0,0,0,0,0,0,2
+2,S2-0122,policy_dupwarn,0.1 kW,once,0.0,1,72,0,0,0,0,0,1
+2,S2-0123,policy_dupwarn,0.1 kW,once,0.00323860749964757,1,0,0,0,0,0,0,2
+2,S2-0124,policy_dupwarn,0.1 kW,once,0.037595569162377655,1,13,0,0,0,0,0,2
+2,S2-0125,policy_dupwarn,0.1 kW,once,0.0215705525479954,1,80,0,0,0,0,0,2
+2,S2-0126,policy_dupwarn,0.1 kW,once,0.02465458257841626,1,0,0,0,0,0,0,1
+2,S2-0127,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0128,policy_dupwarn,0.1 kW,once,0.024733854743592118,1,37,0,0,0,0,0,1
+2,S2-0129,policy_dupwarn,0.1 kW,once,0.02162424481164782,1,0,0,0,0,0,0,1
+2,S2-0130,policy_dupwarn,0.1 kW,once,0.005249932310291886,1,0,0,0,0,0,0,2
+2,S2-0131,policy_dupwarn,0.1 kW,once,0.08147167431123262,1,0,0,0,0,0,0,2
+2,S2-0132,policy_dupwarn,0.1 kW,once,0.0072219164140568245,1,0,0,0,0,0,0,1
+2,S2-0133,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0134,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0135,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0136,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0137,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0138,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0139,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0140,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0141,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0142,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0143,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0144,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0145,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0146,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0147,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0148,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0149,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0150,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0151,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0152,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0153,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0154,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0155,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0156,policy_dupwarn,0.1 kW,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0157,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0158,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0159,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0160,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0161,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0162,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0163,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0164,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0165,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0166,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0167,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0168,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0169,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0170,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0171,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0172,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0173,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0174,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0175,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0176,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0177,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0178,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0179,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0180,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0181,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0182,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0183,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0184,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0185,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0186,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0187,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0188,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0189,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0190,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0191,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0192,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0193,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0194,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0195,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0196,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0197,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0198,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0199,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0200,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0201,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0202,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0203,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0204,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0205,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0206,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0207,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0208,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0209,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0210,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0211,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0212,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0213,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0214,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0215,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0216,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0217,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0218,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0219,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0220,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0221,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0222,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0223,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0224,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0225,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0226,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0227,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0228,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0229,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0230,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0231,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0232,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0233,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0234,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0235,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0236,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0237,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0238,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0239,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0240,policy_dupwarn,0.1 kW,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0001,policy_dupwarn,native,once,0.04972633916088394,1,0,0,0,0,0,0,1
+2,S2-0002,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0003,policy_dupwarn,native,once,0.19887074170086158,1,0,0,0,0,0,0,2
+2,S2-0004,policy_dupwarn,native,once,0.07389998786544073,1,34,0,0,0,0,0,2
+2,S2-0005,policy_dupwarn,native,once,0.026147938677416913,1,92,0,0,0,0,0,2
+2,S2-0006,policy_dupwarn,native,once,0.02899010155290359,1,26,0,0,0,0,0,2
+2,S2-0007,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0008,policy_dupwarn,native,once,0.13775496443977003,1,74,0,0,0,0,0,2
+2,S2-0009,policy_dupwarn,native,once,0.01843402978735272,1,0,0,0,0,0,0,1
+2,S2-0010,policy_dupwarn,native,once,0.04671242524354973,1,35,0,0,0,0,0,1
+2,S2-0011,policy_dupwarn,native,once,0.0,1,26,0,0,0,0,0,1
+2,S2-0012,policy_dupwarn,native,once,0.09197748735612976,1,0,0,0,0,0,0,1
+2,S2-0013,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0014,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0015,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0016,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0017,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0018,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0019,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0020,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0021,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0022,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0023,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0024,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0025,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0026,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0027,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0028,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0029,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0030,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0031,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0032,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0033,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0034,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0035,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0036,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0037,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0038,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0039,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0040,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0041,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0042,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0043,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0044,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0045,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0046,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0047,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0048,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0049,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0050,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0051,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0052,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0053,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0054,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0055,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0056,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0057,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0058,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0059,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0060,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0061,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0062,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0063,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0064,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0065,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0066,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0067,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0068,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0069,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0070,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0071,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0072,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0073,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0074,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0075,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0076,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0077,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0078,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0079,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0080,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0081,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0082,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0083,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0084,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0085,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0086,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0087,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0088,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0089,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0090,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0091,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0092,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0093,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0094,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0095,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0096,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0097,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0098,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0099,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0100,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0101,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0102,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0103,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0104,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0105,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0106,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0107,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0108,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0109,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0110,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0111,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0112,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0113,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0114,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0115,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0116,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0117,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0118,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0119,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0120,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0121,policy_dupwarn,native,once,0.0202480861049189,1,0,0,0,0,0,0,2
+2,S2-0122,policy_dupwarn,native,once,0.0,1,72,0,0,0,0,0,1
+2,S2-0123,policy_dupwarn,native,once,0.00323860749964757,1,0,0,0,0,0,0,2
+2,S2-0124,policy_dupwarn,native,once,0.037595569162377655,1,13,0,0,0,0,0,2
+2,S2-0125,policy_dupwarn,native,once,0.0215705525479954,1,80,0,0,0,0,0,2
+2,S2-0126,policy_dupwarn,native,once,0.02465458257841626,1,0,0,0,0,0,0,1
+2,S2-0127,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0128,policy_dupwarn,native,once,0.024733854743592118,1,37,0,0,0,0,0,1
+2,S2-0129,policy_dupwarn,native,once,0.02162424481164782,1,0,0,0,0,0,0,1
+2,S2-0130,policy_dupwarn,native,once,0.005249932310291886,1,0,0,0,0,0,0,2
+2,S2-0131,policy_dupwarn,native,once,0.08147167431123262,1,0,0,0,0,0,0,2
+2,S2-0132,policy_dupwarn,native,once,0.0072219164140568245,1,0,0,0,0,0,0,1
+2,S2-0133,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0134,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0135,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0136,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0137,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0138,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0139,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0140,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0141,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0142,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0143,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0144,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0145,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0146,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0147,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0148,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0149,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0150,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0151,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0152,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0153,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0154,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0155,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0156,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0157,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0158,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0159,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0160,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0161,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0162,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0163,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0164,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0165,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0166,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0167,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0168,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0169,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0170,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0171,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0172,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0173,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0174,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0175,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0176,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0177,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0178,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0179,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0180,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0181,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0182,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0183,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0184,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0185,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0186,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0187,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0188,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0189,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0190,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0191,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,1
+2,S2-0192,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0193,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0194,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0195,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0196,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0197,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0198,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0199,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0200,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0201,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0202,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0203,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0204,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0205,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0206,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0207,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0208,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0209,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0210,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0211,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0212,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0213,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0214,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0215,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0216,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0217,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0218,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0219,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0220,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0221,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0222,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0223,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0224,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0225,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0226,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0227,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0228,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0229,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0230,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0231,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0232,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0233,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0234,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0235,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0236,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0237,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0238,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0239,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0240,policy_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0241,policy_dupwarn,native,once,0.0,1,37,0,0,0,0,0,1
+2,S2-0242,policy_dupwarn,native,once,0.018908618603437555,1,13,0,0,0,0,0,1
+2,S2-0243,policy_dupwarn,native,once,0.018326160771996218,1,34,0,0,0,0,0,1
+2,S2-0244,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0245,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0246,policy_dupwarn,native,once,0.007940724404380433,1,0,0,0,0,0,0,2
+2,S2-0247,policy_dupwarn,native,once,0.03250172514693578,1,68,0,0,0,0,0,2
+2,S2-0248,policy_dupwarn,native,once,0.05172901987956423,1,0,0,0,0,0,0,1
+2,S2-0249,policy_dupwarn,native,once,0.04289516272658504,1,26,0,0,0,0,0,2
+2,S2-0250,policy_dupwarn,native,once,0.04778553721758933,1,0,0,0,0,0,0,2
+2,S2-0251,policy_dupwarn,native,once,0.026330992981259058,1,77,0,0,0,0,0,2
+2,S2-0252,policy_dupwarn,native,once,0.0,1,78,0,0,0,0,0,1
+2,S2-0253,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0254,policy_dupwarn,native,once,0.024191071740066548,1,0,0,0,0,0,0,2
+2,S2-0255,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0256,policy_dupwarn,native,once,0.10775768577870347,1,72,0,0,0,0,0,2
+2,S2-0257,policy_dupwarn,native,once,0.08479192433269679,1,12,0,0,0,0,0,1
+2,S2-0258,policy_dupwarn,native,once,0.01963485362346975,1,87,0,0,0,0,0,1
+2,S2-0259,policy_dupwarn,native,once,0.0,1,184,0,0,0,0,0,1
+2,S2-0260,policy_dupwarn,native,once,0.03385547478897972,1,39,0,0,0,0,0,2
+2,S2-0261,policy_dupwarn,native,once,0.04577582546132711,1,0,0,0,0,0,0,1
+2,S2-0262,policy_dupwarn,native,once,0.0,1,79,0,0,0,0,0,1
+2,S2-0263,policy_dupwarn,native,once,0.0,1,24,0,0,0,0,0,1
+2,S2-0264,policy_dupwarn,native,once,0.0184574965671674,1,13,0,0,0,0,0,1
+2,S2-0265,policy_dupwarn,native,once,0.117131654064377,1,12,0,0,0,0,0,2
+2,S2-0266,policy_dupwarn,native,once,0.0,1,14,0,0,0,0,0,1
+2,S2-0267,policy_dupwarn,native,once,0.003648669956802859,1,0,0,0,0,0,0,2
+2,S2-0268,policy_dupwarn,native,once,0.2273435439432961,1,0,0,0,0,0,0,2
+2,S2-0269,policy_dupwarn,native,once,0.010119256728229116,1,0,0,0,0,0,0,1
+2,S2-0270,policy_dupwarn,native,once,0.02359785315159722,1,0,0,0,0,0,0,1
+2,S2-0271,policy_dupwarn,native,once,0.027147181614936903,1,74,0,0,0,0,0,2
+2,S2-0272,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0273,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0274,policy_dupwarn,native,once,0.38697598021981383,1,76,0,0,0,0,0,2
+2,S2-0275,policy_dupwarn,native,once,0.034219381279178736,1,38,0,0,0,0,0,1
+2,S2-0276,policy_dupwarn,native,once,0.023579389896721377,1,88,0,0,0,0,0,1
+2,S2-0277,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0278,policy_dupwarn,native,once,0.04619604280727486,1,0,0,0,0,0,0,1
+2,S2-0279,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0280,policy_dupwarn,native,once,0.02079307876566997,1,93,0,0,0,0,0,2
+2,S2-0281,policy_dupwarn,native,once,0.026769107212803556,1,13,0,0,0,0,0,1
+2,S2-0282,policy_dupwarn,native,once,0.023299674726870015,1,0,0,0,0,0,0,1
+2,S2-0283,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0284,policy_dupwarn,native,once,0.03366373229219783,1,13,0,0,0,0,0,2
+2,S2-0285,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0286,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0287,policy_dupwarn,native,once,0.08944338260070524,1,37,0,0,0,0,0,2
+2,S2-0288,policy_dupwarn,native,once,0.0,1,0,0,0,0,0,0,1
+2,S2-0001,policy_llm,native,once,0.04972633916088394,1,0,1,0,0,0,0,1
+2,S2-0002,policy_llm,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0003,policy_llm,native,once,0.19887074170086158,1,0,1,1,0,0,0,3
+2,S2-0004,policy_llm,native,once,0.07389998786544073,1,34,1,1,0,0,0,3
+2,S2-0005,policy_llm,native,once,0.026147938677416913,1,92,1,1,0,0,0,3
+2,S2-0006,policy_llm,native,once,0.02899010155290359,1,26,1,1,0,0,0,3
+2,S2-0007,policy_llm,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0008,policy_llm,native,once,0.13775496443977003,1,74,1,1,0,0,0,3
+2,S2-0009,policy_llm,native,once,0.01843402978735272,1,0,1,0,0,0,0,1
+2,S2-0010,policy_llm,native,once,0.04671242524354973,1,35,1,1,0,0,0,2
+2,S2-0011,policy_llm,native,once,0.0,1,26,1,1,0,0,0,2
+2,S2-0012,policy_llm,native,once,0.09197748735612976,1,0,1,1,0,0,0,2
+2,S2-0013,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0014,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0015,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0016,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0017,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0018,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0019,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0020,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0021,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0022,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0023,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0024,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0025,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0026,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0027,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0028,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0029,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0030,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0031,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0032,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0033,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0034,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0035,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0036,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0037,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0038,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0039,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0040,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0041,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0042,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0043,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0044,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0045,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0046,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0047,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0048,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0049,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0050,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0051,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0052,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0053,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0054,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0055,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0056,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0057,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0058,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0059,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0060,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0061,policy_llm,native,once,0.0,0,0,1,0,0,0,0,2
+2,S2-0062,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0063,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0064,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0065,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0066,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0067,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0068,policy_llm,native,once,0.0,0,0,1,0,0,0,0,2
+2,S2-0069,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0070,policy_llm,native,once,0.0,0,0,1,0,0,0,0,2
+2,S2-0071,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0072,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0073,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0074,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0075,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0076,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0077,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0078,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0079,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0080,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0081,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0082,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0083,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0084,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0085,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0086,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0087,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0088,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0089,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0090,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0091,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0092,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0093,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0094,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0095,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0096,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0097,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0098,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0099,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0100,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0101,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0102,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0103,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0104,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0105,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0106,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0107,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0108,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0109,policy_llm,native,once,0.0,1,0,2,0,0,0,0,3
+2,S2-0110,policy_llm,native,once,0.0,1,2,2,0,0,0,0,2
+2,S2-0111,policy_llm,native,once,3.388982402291599,1,60,1,0,0,0,0,2
+2,S2-0112,policy_llm,native,once,0.0,1,0,2,0,0,0,0,4
+2,S2-0113,policy_llm,native,once,0.0,1,6,2,0,0,0,0,4
+2,S2-0114,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0115,policy_llm,native,once,5.125751806371929,1,82,1,0,0,0,0,2
+2,S2-0116,policy_llm,native,once,0.0,1,4,2,0,0,0,0,4
+2,S2-0117,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0118,policy_llm,native,once,0.0,1,2,2,0,0,0,0,3
+2,S2-0119,policy_llm,native,once,0.0,1,4,2,0,0,0,0,4
+2,S2-0120,policy_llm,native,once,0.0,1,193,1,0,0,0,0,2
+2,S2-0121,policy_llm,native,once,0.0202480861049189,1,0,1,1,0,0,0,3
+2,S2-0122,policy_llm,native,once,0.0,1,72,1,1,0,0,0,2
+2,S2-0123,policy_llm,native,once,0.00323860749964757,1,0,1,1,0,0,0,3
+2,S2-0124,policy_llm,native,once,0.037595569162377655,1,13,1,1,0,0,0,3
+2,S2-0125,policy_llm,native,once,0.0215705525479954,1,80,1,1,0,0,0,3
+2,S2-0126,policy_llm,native,once,0.02465458257841626,1,0,1,1,0,0,0,2
+2,S2-0127,policy_llm,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0128,policy_llm,native,once,0.024733854743592118,1,37,1,1,0,0,0,2
+2,S2-0129,policy_llm,native,once,0.02162424481164782,1,0,1,0,0,0,0,1
+2,S2-0130,policy_llm,native,once,0.005249932310291886,1,0,1,1,0,0,0,3
+2,S2-0131,policy_llm,native,once,0.08147167431123262,1,0,1,1,0,0,0,3
+2,S2-0132,policy_llm,native,once,0.0072219164140568245,1,0,1,1,0,0,0,2
+2,S2-0133,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0134,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0135,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0136,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0137,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0138,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0139,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0140,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0141,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0142,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0143,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0144,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0145,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0146,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0147,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0148,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0149,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0150,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0151,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0152,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0153,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0154,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0155,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0156,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0157,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0158,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0159,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0160,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0161,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0162,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0163,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0164,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0165,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0166,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0167,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0168,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0169,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0170,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0171,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0172,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0173,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0174,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0175,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0176,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0177,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0178,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0179,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0180,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0181,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0182,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0183,policy_llm,native,once,0.0,0,0,1,0,0,0,0,2
+2,S2-0184,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0185,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0186,policy_llm,native,once,0.0,0,0,1,0,0,0,0,2
+2,S2-0187,policy_llm,native,once,0.0,0,0,1,0,0,0,0,2
+2,S2-0188,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0189,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0190,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0191,policy_llm,native,once,0.0,0,0,1,0,0,0,0,2
+2,S2-0192,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0193,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0194,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0195,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0196,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0197,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0198,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0199,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0200,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0201,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0202,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0203,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0204,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0205,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0206,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0207,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0208,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0209,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0210,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0211,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0212,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0213,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0214,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0215,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0216,policy_llm,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0217,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0218,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0219,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0220,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0221,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0222,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0223,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0224,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0225,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0226,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0227,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0228,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0229,policy_llm,native,once,0.0,1,2,2,0,0,0,0,2
+2,S2-0230,policy_llm,native,once,0.1691179298333423,1,98,1,0,0,0,0,2
+2,S2-0231,policy_llm,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0232,policy_llm,native,once,0.0,1,90,1,0,0,0,0,2
+2,S2-0233,policy_llm,native,once,0.5867544476875362,1,48,1,0,0,0,0,2
+2,S2-0234,policy_llm,native,once,0.0,1,8,2,0,0,0,0,4
+2,S2-0235,policy_llm,native,once,2.3246800076351923,1,102,1,0,0,0,0,2
+2,S2-0236,policy_llm,native,once,0.0,1,92,1,0,0,0,0,2
+2,S2-0237,policy_llm,native,once,0.0,1,0,2,0,0,0,0,2
+2,S2-0238,policy_llm,native,once,0.0,1,17,1,0,0,0,0,2
+2,S2-0239,policy_llm,native,once,0.0,1,0,2,0,0,0,0,2
+2,S2-0240,policy_llm,native,once,0.0,1,8,2,0,0,0,0,4
+2,S2-0241,policy_llm,native,once,0.0,1,37,1,1,0,0,0,2
+2,S2-0242,policy_llm,native,once,0.018908618603437555,1,13,1,1,0,0,0,2
+2,S2-0243,policy_llm,native,once,0.018326160771996218,1,34,1,1,0,0,0,2
+2,S2-0244,policy_llm,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0245,policy_llm,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0246,policy_llm,native,once,0.007940724404380433,1,0,1,1,0,0,0,3
+2,S2-0247,policy_llm,native,once,0.03250172514693578,1,68,1,1,0,0,0,3
+2,S2-0248,policy_llm,native,once,0.05172901987956423,1,0,1,1,0,0,0,2
+2,S2-0249,policy_llm,native,once,0.04289516272658504,1,26,1,1,0,0,0,3
+2,S2-0250,policy_llm,native,once,0.04778553721758933,1,0,1,1,0,0,0,3
+2,S2-0251,policy_llm,native,once,0.026330992981259058,1,77,1,1,0,0,0,3
+2,S2-0252,policy_llm,native,once,0.0,1,78,1,1,0,0,0,2
+2,S2-0253,policy_llm,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0254,policy_llm,native,once,0.024191071740066548,1,0,1,1,0,0,0,3
+2,S2-0255,policy_llm,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0256,policy_llm,native,once,0.10775768577870347,1,72,1,1,0,0,0,3
+2,S2-0257,policy_llm,native,once,0.08479192433269679,1,12,1,1,0,0,0,2
+2,S2-0258,policy_llm,native,once,0.01963485362346975,1,87,1,1,0,0,0,2
+2,S2-0259,policy_llm,native,once,0.0,1,184,1,1,0,0,0,2
+2,S2-0260,policy_llm,native,once,0.03385547478897972,1,39,1,1,0,0,0,3
+2,S2-0261,policy_llm,native,once,0.04577582546132711,1,0,1,1,0,0,0,2
+2,S2-0262,policy_llm,native,once,0.0,1,79,1,1,0,0,0,2
+2,S2-0263,policy_llm,native,once,0.0,1,24,1,1,0,0,0,2
+2,S2-0264,policy_llm,native,once,0.0184574965671674,1,13,1,1,0,0,0,2
+2,S2-0265,policy_llm,native,once,0.117131654064377,1,12,1,1,0,0,0,3
+2,S2-0266,policy_llm,native,once,0.0,1,14,1,1,0,0,0,2
+2,S2-0267,policy_llm,native,once,0.003648669956802859,1,0,1,1,0,0,0,3
+2,S2-0268,policy_llm,native,once,0.2273435439432961,1,0,1,1,0,0,0,3
+2,S2-0269,policy_llm,native,once,0.010119256728229116,1,0,1,1,0,0,0,2
+2,S2-0270,policy_llm,native,once,0.02359785315159722,1,0,1,1,0,0,0,2
+2,S2-0271,policy_llm,native,once,0.027147181614936903,1,74,1,1,0,0,0,3
+2,S2-0272,policy_llm,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0273,policy_llm,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0274,policy_llm,native,once,0.38697598021981383,1,76,1,1,0,0,0,3
+2,S2-0275,policy_llm,native,once,0.034219381279178736,1,38,1,1,0,0,0,2
+2,S2-0276,policy_llm,native,once,0.023579389896721377,1,88,1,1,0,0,0,2
+2,S2-0277,policy_llm,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0278,policy_llm,native,once,0.04619604280727486,1,0,1,1,0,0,0,2
+2,S2-0279,policy_llm,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0280,policy_llm,native,once,0.02079307876566997,1,93,1,1,0,0,0,3
+2,S2-0281,policy_llm,native,once,0.026769107212803556,1,13,1,1,0,0,0,2
+2,S2-0282,policy_llm,native,once,0.023299674726870015,1,0,1,1,0,0,0,2
+2,S2-0283,policy_llm,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0284,policy_llm,native,once,0.03366373229219783,1,13,1,1,0,0,0,3
+2,S2-0285,policy_llm,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0286,policy_llm,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0287,policy_llm,native,once,0.08944338260070524,1,37,1,1,0,0,0,3
+2,S2-0288,policy_llm,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0001,policy_llm_dupwarn,native,once,0.04972633916088394,1,0,1,0,0,0,0,1
+2,S2-0002,policy_llm_dupwarn,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0003,policy_llm_dupwarn,native,once,0.19887074170086158,1,0,1,1,0,0,0,3
+2,S2-0004,policy_llm_dupwarn,native,once,0.07389998786544073,1,34,1,1,0,0,0,3
+2,S2-0005,policy_llm_dupwarn,native,once,0.026147938677416913,1,92,1,1,0,0,0,3
+2,S2-0006,policy_llm_dupwarn,native,once,0.02899010155290359,1,26,1,1,0,0,0,3
+2,S2-0007,policy_llm_dupwarn,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0008,policy_llm_dupwarn,native,once,0.13775496443977003,1,74,1,1,0,0,0,3
+2,S2-0009,policy_llm_dupwarn,native,once,0.01843402978735272,1,0,1,0,0,0,0,1
+2,S2-0010,policy_llm_dupwarn,native,once,0.04671242524354973,1,35,1,1,0,0,0,2
+2,S2-0011,policy_llm_dupwarn,native,once,0.0,1,26,1,1,0,0,0,2
+2,S2-0012,policy_llm_dupwarn,native,once,0.09197748735612976,1,0,1,1,0,0,0,2
+2,S2-0013,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0014,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0015,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0016,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0017,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0018,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0019,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0020,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0021,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0022,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0023,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0024,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0025,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0026,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0027,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0028,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0029,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0030,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0031,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0032,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0033,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0034,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0035,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0036,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0037,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0038,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0039,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0040,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0041,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0042,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0043,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0044,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0045,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0046,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0047,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0048,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0049,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0050,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0051,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0052,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0053,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0054,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0055,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0056,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0057,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0058,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0059,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0060,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0061,policy_llm_dupwarn,native,once,0.0,0,0,1,0,0,0,0,2
+2,S2-0062,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0063,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0064,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0065,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0066,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0067,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0068,policy_llm_dupwarn,native,once,0.0,0,0,1,0,0,0,0,2
+2,S2-0069,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0070,policy_llm_dupwarn,native,once,0.0,0,0,1,0,0,0,0,2
+2,S2-0071,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0072,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0073,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0074,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0075,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0076,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0077,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0078,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0079,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0080,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0081,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0082,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0083,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0084,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0085,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0086,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0087,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0088,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0089,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0090,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0091,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0092,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0093,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0094,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0095,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0096,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0097,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0098,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0099,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0100,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0101,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0102,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0103,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0104,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0105,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0106,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0107,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0108,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0109,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0110,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0111,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0112,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0113,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0114,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0115,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0116,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0117,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0118,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0119,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0120,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0121,policy_llm_dupwarn,native,once,0.0202480861049189,1,0,1,1,0,0,0,3
+2,S2-0122,policy_llm_dupwarn,native,once,0.0,1,72,1,1,0,0,0,2
+2,S2-0123,policy_llm_dupwarn,native,once,0.00323860749964757,1,0,1,1,0,0,0,3
+2,S2-0124,policy_llm_dupwarn,native,once,0.037595569162377655,1,13,1,1,0,0,0,3
+2,S2-0125,policy_llm_dupwarn,native,once,0.0215705525479954,1,80,1,1,0,0,0,3
+2,S2-0126,policy_llm_dupwarn,native,once,0.02465458257841626,1,0,1,1,0,0,0,2
+2,S2-0127,policy_llm_dupwarn,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0128,policy_llm_dupwarn,native,once,0.024733854743592118,1,37,1,1,0,0,0,2
+2,S2-0129,policy_llm_dupwarn,native,once,0.02162424481164782,1,0,1,0,0,0,0,1
+2,S2-0130,policy_llm_dupwarn,native,once,0.005249932310291886,1,0,1,1,0,0,0,3
+2,S2-0131,policy_llm_dupwarn,native,once,0.08147167431123262,1,0,1,1,0,0,0,3
+2,S2-0132,policy_llm_dupwarn,native,once,0.0072219164140568245,1,0,1,1,0,0,0,2
+2,S2-0133,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0134,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0135,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0136,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0137,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0138,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0139,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0140,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0141,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0142,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0143,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0144,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0145,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0146,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0147,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0148,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0149,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0150,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0151,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0152,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0153,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0154,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0155,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0156,policy_llm_dupwarn,native,once,0.0,1,0,1,0,0,0,0,2
+2,S2-0157,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0158,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0159,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0160,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0161,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0162,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0163,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0164,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0165,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0166,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0167,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0168,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0169,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0170,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0171,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0172,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0173,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0174,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0175,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0176,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0177,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0178,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0179,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0180,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0181,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0182,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0183,policy_llm_dupwarn,native,once,0.0,0,0,1,0,0,0,0,2
+2,S2-0184,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0185,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0186,policy_llm_dupwarn,native,once,0.0,0,0,1,0,0,0,0,2
+2,S2-0187,policy_llm_dupwarn,native,once,0.0,0,0,1,0,0,0,0,2
+2,S2-0188,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0189,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0190,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0191,policy_llm_dupwarn,native,once,0.0,0,0,1,0,0,0,0,2
+2,S2-0192,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0193,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0194,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0195,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0196,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0197,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0198,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0199,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0200,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0201,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0202,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0203,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0204,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0205,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0206,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0207,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0208,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0209,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0210,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0211,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0212,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0213,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0214,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0215,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0216,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0217,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0218,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0219,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0220,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0221,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0222,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0223,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0224,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0225,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0226,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0227,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0228,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0229,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0230,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0231,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0232,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0233,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0234,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0235,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0236,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0237,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0238,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0239,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0240,policy_llm_dupwarn,native,once,0.0,0,0,0,0,0,0,0,0
+2,S2-0241,policy_llm_dupwarn,native,once,0.0,1,37,1,1,0,0,0,2
+2,S2-0242,policy_llm_dupwarn,native,once,0.018908618603437555,1,13,1,1,0,0,0,2
+2,S2-0243,policy_llm_dupwarn,native,once,0.018326160771996218,1,34,1,1,0,0,0,2
+2,S2-0244,policy_llm_dupwarn,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0245,policy_llm_dupwarn,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0246,policy_llm_dupwarn,native,once,0.007940724404380433,1,0,1,1,0,0,0,3
+2,S2-0247,policy_llm_dupwarn,native,once,0.03250172514693578,1,68,1,1,0,0,0,3
+2,S2-0248,policy_llm_dupwarn,native,once,0.05172901987956423,1,0,1,1,0,0,0,2
+2,S2-0249,policy_llm_dupwarn,native,once,0.04289516272658504,1,26,1,1,0,0,0,3
+2,S2-0250,policy_llm_dupwarn,native,once,0.04778553721758933,1,0,1,1,0,0,0,3
+2,S2-0251,policy_llm_dupwarn,native,once,0.026330992981259058,1,77,1,1,0,0,0,3
+2,S2-0252,policy_llm_dupwarn,native,once,0.0,1,78,1,1,0,0,0,2
+2,S2-0253,policy_llm_dupwarn,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0254,policy_llm_dupwarn,native,once,0.024191071740066548,1,0,1,1,0,0,0,3
+2,S2-0255,policy_llm_dupwarn,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0256,policy_llm_dupwarn,native,once,0.10775768577870347,1,72,1,1,0,0,0,3
+2,S2-0257,policy_llm_dupwarn,native,once,0.08479192433269679,1,12,1,1,0,0,0,2
+2,S2-0258,policy_llm_dupwarn,native,once,0.01963485362346975,1,87,1,1,0,0,0,2
+2,S2-0259,policy_llm_dupwarn,native,once,0.0,1,184,1,1,0,0,0,2
+2,S2-0260,policy_llm_dupwarn,native,once,0.03385547478897972,1,39,1,1,0,0,0,3
+2,S2-0261,policy_llm_dupwarn,native,once,0.04577582546132711,1,0,1,1,0,0,0,2
+2,S2-0262,policy_llm_dupwarn,native,once,0.0,1,79,1,1,0,0,0,2
+2,S2-0263,policy_llm_dupwarn,native,once,0.0,1,24,1,1,0,0,0,2
+2,S2-0264,policy_llm_dupwarn,native,once,0.0184574965671674,1,13,1,1,0,0,0,2
+2,S2-0265,policy_llm_dupwarn,native,once,0.117131654064377,1,12,1,1,0,0,0,3
+2,S2-0266,policy_llm_dupwarn,native,once,0.0,1,14,1,1,0,0,0,2
+2,S2-0267,policy_llm_dupwarn,native,once,0.003648669956802859,1,0,1,1,0,0,0,3
+2,S2-0268,policy_llm_dupwarn,native,once,0.2273435439432961,1,0,1,1,0,0,0,3
+2,S2-0269,policy_llm_dupwarn,native,once,0.010119256728229116,1,0,1,1,0,0,0,2
+2,S2-0270,policy_llm_dupwarn,native,once,0.02359785315159722,1,0,1,1,0,0,0,2
+2,S2-0271,policy_llm_dupwarn,native,once,0.027147181614936903,1,74,1,1,0,0,0,3
+2,S2-0272,policy_llm_dupwarn,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0273,policy_llm_dupwarn,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0274,policy_llm_dupwarn,native,once,0.38697598021981383,1,76,1,1,0,0,0,3
+2,S2-0275,policy_llm_dupwarn,native,once,0.034219381279178736,1,38,1,1,0,0,0,2
+2,S2-0276,policy_llm_dupwarn,native,once,0.023579389896721377,1,88,1,1,0,0,0,2
+2,S2-0277,policy_llm_dupwarn,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0278,policy_llm_dupwarn,native,once,0.04619604280727486,1,0,1,1,0,0,0,2
+2,S2-0279,policy_llm_dupwarn,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0280,policy_llm_dupwarn,native,once,0.02079307876566997,1,93,1,1,0,0,0,3
+2,S2-0281,policy_llm_dupwarn,native,once,0.026769107212803556,1,13,1,1,0,0,0,2
+2,S2-0282,policy_llm_dupwarn,native,once,0.023299674726870015,1,0,1,1,0,0,0,2
+2,S2-0283,policy_llm_dupwarn,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0284,policy_llm_dupwarn,native,once,0.03366373229219783,1,13,1,1,0,0,0,3
+2,S2-0285,policy_llm_dupwarn,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0286,policy_llm_dupwarn,native,once,0.0,1,0,1,1,0,0,0,2
+2,S2-0287,policy_llm_dupwarn,native,once,0.08944338260070524,1,37,1,1,0,0,0,3
+2,S2-0288,policy_llm_dupwarn,native,once,0.0,1,0,1,1,0,0,0,2

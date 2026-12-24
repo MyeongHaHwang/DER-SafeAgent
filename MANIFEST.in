@@ -1,0 +1,9 @@
+include README.md LICENSE CITATION.cff THIRD_PARTY_NOTICES.md CHANGELOG.md CONTRIBUTING.md SECURITY.md
+include requirements-lock.txt requirements-optional.txt
+include data/README.md
+recursive-include configs *.json
+recursive-include examples *.json *.py
+recursive-include docs *.md *.txt *.csv
+recursive-include scripts *.py
+recursive-include tests *.py
+recursive-include src/der_safeagent/data *.gz *.csv *.json *.sha256

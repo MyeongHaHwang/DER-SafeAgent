@@ -1,0 +1,19 @@
+{
+  "kind": "closed_loop",
+  "note": "A configuration that is not part of the released samples: change any field and run it again.",
+  "configuration": {
+    "config_id": "MY-0001",
+    "feeder": "IEEE 13",
+    "condition": "fdi_high",
+    "path": "inverter measurement",
+    "asset": "inverter",
+    "load_level": "normal",
+    "penetration": "medium",
+    "window": "short",
+    "seed": 7
+  },
+  "arms": [
+    "direct",
+    "policy"
+  ]
+}

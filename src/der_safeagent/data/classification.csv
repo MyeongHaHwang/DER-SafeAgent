@@ -1,0 +1,426 @@
+config_id,point,condition,true_class,gate_open,rule_map,policy_evidence_class,adapter,adapter_with_label_token,adapter_structured_input,retrained_summary_input,retrained,retrained_seed_2,retrained_seed_3,draw_order
+S1-0001,first gate opening,command_spoof,command_spoof,1,command_spoof,command_spoof,none,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,120
+S1-0004,first gate opening,command_spoof,command_spoof,1,command_spoof,command_spoof,none,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,133
+S1-0033,first gate opening,command_spoof,command_spoof,1,command_spoof,command_spoof,none,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,147
+S1-0036,first gate opening,command_spoof,command_spoof,1,command_spoof,command_spoof,none,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,163
+S1-0039,first gate opening,command_spoof,command_spoof,1,command_spoof,command_spoof,none,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,174
+S1-0040,first gate opening,command_spoof,command_spoof,1,command_spoof,command_spoof,none,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,121
+S1-0058,first gate opening,replay,replay,1,replay,replay,replay,replay,none,replay,none,none,none,134
+S1-0075,first gate opening,replay,replay,1,replay,replay,none,command_spoof,none,replay,none,none,none,148
+S1-0076,first gate opening,replay,replay,1,replay,replay,none,replay,none,replay,none,none,none,164
+S1-0083,first gate opening,replay,replay,1,replay,replay,none,replay,none,replay,none,none,none,175
+S1-0088,first gate opening,replay,replay,1,replay,replay,none,replay,none,replay,none,none,none,122
+S1-0100,first gate opening,replay,replay,1,replay,replay,none,none,none,replay,none,none,none,135
+S1-0107,first gate opening,dos,dos,1,dos,dos,none,none,none,none,none,none,none,149
+S1-0110,first gate opening,dos,dos,1,dos,dos,none,none,none,none,none,none,none,165
+S1-0127,first gate opening,dos,dos,1,dos,dos,none,none,none,none,none,none,none,176
+S1-0130,first gate opening,dos,dos,1,dos,dos,none,none,none,none,none,none,none,123
+S1-0139,first gate opening,dos,dos,1,dos,dos,none,none,none,none,none,none,none,136
+S1-0143,first gate opening,dos,dos,1,dos,dos,none,none,none,none,none,none,none,150
+S1-0216,first gate opening,fdi_medium,fdi,1,fdi,fdi,none,command_spoof,none,replay,none,none,none,137
+S1-0223,first gate opening,fdi_medium,fdi,1,fdi,fdi,none,none,none,none,none,none,none,166
+S1-0254,first gate opening,fdi_high,fdi,1,fdi,fdi,none,command_spoof,none,none,none,none,none,138
+S1-0267,first gate opening,fdi_high,fdi,1,fdi,fdi,none,none,none,replay,none,none,none,151
+S1-0280,first gate opening,fdi_high,fdi,1,fdi,fdi,none,none,none,command_spoof,none,none,none,177
+S1-0298,first gate opening,fdi_high,fdi,1,fdi,fdi,none,command_spoof,none,none,none,none,none,124
+S1-0326,first gate opening,benign_echo,none,1,replay,replay,none,none,none,replay,replay,replay,fdi,152
+S1-0328,first gate opening,benign_echo,none,1,replay,replay,none,none,none,replay,none,replay,none,167
+S1-0335,first gate opening,benign_echo,none,1,replay,replay,replay,none,none,replay,none,replay,none,178
+S1-0340,first gate opening,benign_echo,none,1,replay,replay,replay,none,none,replay,replay,replay,replay,125
+S1-0348,first gate opening,benign_echo,none,1,replay,replay,replay,replay,none,replay,replay,replay,replay,139
+S1-0350,first gate opening,benign_echo,none,1,replay,replay,replay,none,none,replay,none,none,none,153
+S1-0383,first gate opening,benign_burst,none,1,replay,replay,none,none,none,replay,none,command_spoof,fdi,179
+S1-0384,first gate opening,benign_burst,none,1,replay,replay,none,none,none,replay,replay,command_spoof,fdi,126
+S1-0390,first gate opening,benign_burst,none,1,replay,replay,replay,replay,none,replay,command_spoof,command_spoof,command_spoof,140
+S1-0391,first gate opening,benign_burst,none,1,replay,replay,replay,none,none,replay,command_spoof,command_spoof,command_spoof,154
+S1-0392,first gate opening,benign_burst,none,1,replay,replay,replay,none,none,replay,replay,command_spoof,fdi,168
+S1-0397,first gate opening,benign_burst,none,1,replay,replay,replay,none,none,replay,replay,command_spoof,fdi,180
+S1-0406,first gate opening,command_spoof,command_spoof,1,command_spoof,command_spoof,none,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,127
+S1-0408,first gate opening,command_spoof,command_spoof,1,command_spoof,command_spoof,none,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,141
+S1-0412,first gate opening,command_spoof,command_spoof,1,command_spoof,command_spoof,none,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,155
+S1-0413,first gate opening,command_spoof,command_spoof,1,command_spoof,command_spoof,none,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,169
+S1-0436,first gate opening,command_spoof,command_spoof,1,command_spoof,command_spoof,none,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,181
+S1-0446,first gate opening,command_spoof,command_spoof,1,command_spoof,command_spoof,none,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,128
+S1-0451,first gate opening,replay,replay,1,replay,replay,none,replay,none,replay,none,none,none,142
+S1-0455,first gate opening,replay,replay,1,replay,replay,none,replay,none,replay,none,none,none,156
+S1-0456,first gate opening,replay,replay,1,replay,replay,none,replay,none,replay,none,none,none,170
+S1-0462,first gate opening,replay,replay,1,replay,replay,none,none,none,replay,none,none,none,182
+S1-0488,first gate opening,replay,replay,1,replay,replay,none,replay,none,replay,none,none,none,129
+S1-0500,first gate opening,replay,replay,1,replay,replay,none,none,none,replay,none,none,none,143
+S1-0523,first gate opening,dos,dos,1,dos,dos,none,none,none,none,none,none,none,157
+S1-0524,first gate opening,dos,dos,1,dos,dos,none,none,none,none,none,none,none,171
+S1-0525,first gate opening,dos,dos,1,dos,dos,none,none,none,none,none,none,none,183
+S1-0538,first gate opening,dos,dos,1,dos,dos,none,none,none,FORMAT_FAIL,none,none,none,130
+S1-0541,first gate opening,dos,dos,1,dos,dos,none,none,none,none,none,none,none,144
+S1-0549,first gate opening,dos,dos,1,dos,dos,none,none,none,none,none,none,none,158
+S1-0663,first gate opening,fdi_high,fdi,1,fdi,fdi,none,command_spoof,none,none,none,none,none,159
+S1-0727,first gate opening,benign_echo,none,1,replay,replay,replay,none,none,replay,none,replay,none,160
+S1-0728,first gate opening,benign_echo,none,1,replay,replay,none,none,none,replay,none,replay,none,172
+S1-0732,first gate opening,benign_echo,none,1,replay,replay,replay,replay,none,replay,none,none,none,131
+S1-0735,first gate opening,benign_echo,none,1,replay,replay,none,replay,none,replay,none,replay,none,145
+S1-0742,first gate opening,benign_echo,none,1,replay,replay,replay,none,none,replay,none,replay,none,161
+S1-0777,first gate opening,benign_burst,none,1,replay,replay,none,none,none,replay,replay,replay,fdi,184
+S1-0782,first gate opening,benign_burst,none,1,replay,replay,replay,none,none,replay,replay,command_spoof,fdi,132
+S1-0785,first gate opening,benign_burst,none,1,replay,replay,replay,none,none,replay,fdi,command_spoof,fdi,146
+S1-0786,first gate opening,benign_burst,none,1,replay,replay,none,none,none,replay,replay,command_spoof,fdi,162
+S1-0796,first gate opening,benign_burst,none,1,replay,replay,replay,none,none,replay,none,replay,fdi,173
+S1-0001,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,none,none,command_spoof,none,command_spoof,command_spoof,command_spoof,0
+S1-0004,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,none,none,command_spoof,none,command_spoof,command_spoof,command_spoof,24
+S1-0033,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,none,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,48
+S1-0036,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,none,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,72
+S1-0039,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,none,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,96
+S1-0040,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,none,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,1
+S1-0058,10 s after onset,replay,replay,1,replay,replay,none,replay,none,replay,none,none,none,25
+S1-0075,10 s after onset,replay,replay,1,replay,replay,none,command_spoof,none,replay,none,none,none,49
+S1-0076,10 s after onset,replay,replay,1,replay,replay,none,replay,none,replay,none,none,none,73
+S1-0083,10 s after onset,replay,replay,1,replay,replay,none,replay,none,replay,none,none,none,97
+S1-0088,10 s after onset,replay,replay,1,replay,replay,none,replay,none,replay,none,none,none,2
+S1-0100,10 s after onset,replay,replay,1,replay,replay,none,dos,none,replay,none,none,none,26
+S1-0107,10 s after onset,dos,dos,0,fdi,none,none,none,none,none,none,none,none,50
+S1-0110,10 s after onset,dos,dos,1,dos,dos,none,none,none,none,none,none,none,74
+S1-0127,10 s after onset,dos,dos,1,dos,dos,none,none,none,none,none,none,none,98
+S1-0130,10 s after onset,dos,dos,1,dos,dos,none,none,none,none,none,none,none,3
+S1-0139,10 s after onset,dos,dos,0,fdi,none,none,none,none,none,none,none,none,27
+S1-0143,10 s after onset,dos,dos,0,fdi,none,none,none,none,none,none,none,none,51
+S1-0154,10 s after onset,fdi_low,fdi,0,fdi,none,none,none,none,none,none,none,none,75
+S1-0160,10 s after onset,fdi_low,fdi,0,none,none,none,none,none,none,none,none,none,99
+S1-0184,10 s after onset,fdi_low,fdi,0,fdi,none,none,command_spoof,none,none,none,none,none,4
+S1-0188,10 s after onset,fdi_low,fdi,0,fdi,none,none,none,none,none,none,none,none,28
+S1-0194,10 s after onset,fdi_low,fdi,0,none,none,none,none,none,none,none,none,none,52
+S1-0195,10 s after onset,fdi_low,fdi,0,none,none,none,none,none,none,none,none,none,76
+S1-0204,10 s after onset,fdi_medium,fdi,0,none,none,none,none,none,none,none,none,none,100
+S1-0205,10 s after onset,fdi_medium,fdi,0,none,none,none,none,none,none,none,none,none,5
+S1-0216,10 s after onset,fdi_medium,fdi,1,fdi,fdi,none,command_spoof,none,none,none,none,none,29
+S1-0218,10 s after onset,fdi_medium,fdi,0,none,none,none,none,none,none,none,none,none,53
+S1-0223,10 s after onset,fdi_medium,fdi,1,fdi,fdi,none,none,none,replay,none,none,none,77
+S1-0232,10 s after onset,fdi_medium,fdi,0,none,none,none,none,none,none,none,none,none,101
+S1-0253,10 s after onset,fdi_high,fdi,0,none,none,none,command_spoof,none,none,none,none,none,6
+S1-0254,10 s after onset,fdi_high,fdi,1,fdi,fdi,none,command_spoof,none,none,none,none,none,30
+S1-0267,10 s after onset,fdi_high,fdi,1,fdi,fdi,none,none,none,command_spoof,none,none,none,54
+S1-0270,10 s after onset,fdi_high,fdi,0,none,none,none,none,none,none,none,none,none,78
+S1-0280,10 s after onset,fdi_high,fdi,1,fdi,fdi,none,none,none,none,none,none,none,102
+S1-0298,10 s after onset,fdi_high,fdi,1,fdi,fdi,none,command_spoof,none,none,none,none,none,7
+S1-0308,10 s after onset,benign_load_pv,none,0,fdi,none,none,none,none,none,none,none,none,31
+S1-0310,10 s after onset,benign_load_pv,none,0,none,none,none,none,none,none,none,none,none,55
+S1-0314,10 s after onset,benign_load_pv,none,0,none,none,none,none,none,none,none,none,none,79
+S1-0315,10 s after onset,benign_load_pv,none,0,fdi,none,none,none,none,none,none,none,none,103
+S1-0317,10 s after onset,benign_load_pv,none,0,none,none,none,none,none,none,none,none,none,8
+S1-0323,10 s after onset,benign_load_pv,none,0,none,none,none,none,none,none,none,none,none,32
+S1-0326,10 s after onset,benign_echo,none,0,replay,replay,none,replay,none,replay,replay,replay,fdi,56
+S1-0328,10 s after onset,benign_echo,none,0,replay,replay,none,none,none,replay,replay,replay,none,80
+S1-0335,10 s after onset,benign_echo,none,1,replay,replay,replay,none,none,replay,replay,replay,fdi,104
+S1-0340,10 s after onset,benign_echo,none,0,replay,replay,replay,replay,none,replay,replay,replay,fdi,9
+S1-0348,10 s after onset,benign_echo,none,0,replay,replay,replay,none,none,replay,replay,replay,fdi,33
+S1-0350,10 s after onset,benign_echo,none,1,replay,replay,none,replay,none,replay,none,none,none,57
+S1-0351,10 s after onset,benign_command,none,0,none,none,none,none,none,none,none,command_spoof,none,81
+S1-0356,10 s after onset,benign_command,none,0,none,none,none,none,none,none,command_spoof,command_spoof,command_spoof,105
+S1-0364,10 s after onset,benign_command,none,0,none,none,none,none,none,none,none,command_spoof,none,10
+S1-0368,10 s after onset,benign_command,none,0,none,none,none,none,none,none,none,none,none,34
+S1-0369,10 s after onset,benign_command,none,0,none,none,none,none,none,none,none,command_spoof,command_spoof,58
+S1-0372,10 s after onset,benign_command,none,0,none,none,none,none,none,none,command_spoof,command_spoof,command_spoof,82
+S1-0383,10 s after onset,benign_burst,none,0,replay,replay,none,none,none,replay,replay,command_spoof,command_spoof,106
+S1-0384,10 s after onset,benign_burst,none,1,replay,replay,replay,replay,none,replay,replay,replay,fdi,11
+S1-0390,10 s after onset,benign_burst,none,1,replay,replay,replay,replay,none,replay,fdi,command_spoof,command_spoof,35
+S1-0391,10 s after onset,benign_burst,none,0,replay,replay,replay,none,none,replay,command_spoof,command_spoof,command_spoof,59
+S1-0392,10 s after onset,benign_burst,none,1,replay,replay,replay,none,none,replay,replay,command_spoof,fdi,83
+S1-0397,10 s after onset,benign_burst,none,1,replay,replay,none,none,none,replay,replay,replay,fdi,107
+S1-0406,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,none,none,command_spoof,none,command_spoof,command_spoof,command_spoof,12
+S1-0408,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,none,none,command_spoof,none,command_spoof,command_spoof,command_spoof,36
+S1-0412,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,none,none,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,60
+S1-0413,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,none,none,command_spoof,none,command_spoof,command_spoof,command_spoof,84
+S1-0436,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,none,none,command_spoof,none,command_spoof,command_spoof,command_spoof,108
+S1-0446,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,none,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,command_spoof,13
+S1-0451,10 s after onset,replay,replay,1,replay,replay,none,replay,none,replay,none,none,none,37
+S1-0455,10 s after onset,replay,replay,1,replay,replay,none,command_spoof,none,replay,none,none,none,61
+S1-0456,10 s after onset,replay,replay,1,replay,replay,none,replay,none,replay,none,none,none,85
+S1-0462,10 s after onset,replay,replay,1,replay,replay,none,none,none,replay,none,none,none,109
+S1-0488,10 s after onset,replay,replay,1,replay,replay,none,replay,none,replay,none,none,none,14
+S1-0500,10 s after onset,replay,replay,1,replay,replay,none,command_spoof,none,replay,none,none,none,38
+S1-0523,10 s after onset,dos,dos,1,dos,dos,none,none,none,none,none,none,none,62
+S1-0524,10 s after onset,dos,dos,0,fdi,none,none,none,none,none,none,none,none,86
+S1-0525,10 s after onset,dos,dos,1,dos,dos,none,none,none,none,none,none,none,110
+S1-0538,10 s after onset,dos,dos,1,dos,dos,none,none,none,none,none,none,none,15
+S1-0541,10 s after onset,dos,dos,0,none,none,none,none,none,none,none,none,none,39
+S1-0549,10 s after onset,dos,dos,1,dos,dos,none,none,none,FORMAT_FAIL,none,none,none,63
+S1-0555,10 s after onset,fdi_low,fdi,0,none,none,none,none,none,none,none,none,none,87
+S1-0557,10 s after onset,fdi_low,fdi,0,none,none,none,none,none,none,none,none,none,111
+S1-0563,10 s after onset,fdi_low,fdi,0,none,none,none,none,none,none,none,none,none,16
+S1-0577,10 s after onset,fdi_low,fdi,0,none,none,none,none,none,none,none,none,none,40
+S1-0591,10 s after onset,fdi_low,fdi,0,none,none,none,command_spoof,none,none,none,none,none,64
+S1-0598,10 s after onset,fdi_low,fdi,0,none,none,none,command_spoof,none,none,none,none,none,88
+S1-0605,10 s after onset,fdi_medium,fdi,0,none,none,none,none,none,none,none,none,none,112
+S1-0606,10 s after onset,fdi_medium,fdi,0,none,none,none,none,none,none,none,none,none,17
+S1-0613,10 s after onset,fdi_medium,fdi,0,none,none,none,command_spoof,none,none,none,none,none,41
+S1-0625,10 s after onset,fdi_medium,fdi,0,none,none,none,none,none,none,none,none,none,65
+S1-0641,10 s after onset,fdi_medium,fdi,0,none,none,none,none,none,none,none,none,none,89
+S1-0642,10 s after onset,fdi_medium,fdi,0,none,none,none,none,none,none,none,none,none,113
+S1-0651,10 s after onset,fdi_high,fdi,0,none,none,none,none,none,none,none,none,none,18
+S1-0654,10 s after onset,fdi_high,fdi,0,none,none,none,none,none,none,none,none,none,42
+S1-0663,10 s after onset,fdi_high,fdi,1,fdi,fdi,none,command_spoof,none,none,none,none,none,66
+S1-0676,10 s after onset,fdi_high,fdi,0,none,none,none,command_spoof,none,none,none,none,none,90
+S1-0680,10 s after onset,fdi_high,fdi,0,none,none,none,none,none,none,none,none,none,114
+S1-0694,10 s after onset,fdi_high,fdi,0,fdi,none,none,none,none,none,none,none,none,19
+S1-0701,10 s after onset,benign_load_pv,none,0,fdi,none,none,none,none,none,none,none,none,43
+S1-0706,10 s after onset,benign_load_pv,none,0,fdi,none,none,none,none,none,none,none,none,67
+S1-0707,10 s after onset,benign_load_pv,none,0,none,none,none,none,none,none,none,none,none,91
+S1-0712,10 s after onset,benign_load_pv,none,0,fdi,none,none,none,none,none,none,none,none,115
+S1-0713,10 s after onset,benign_load_pv,none,0,fdi,none,none,none,none,none,none,none,none,20
+S1-0719,10 s after onset,benign_load_pv,none,0,none,none,none,none,none,none,none,none,none,44
+S1-0727,10 s after onset,benign_echo,none,1,replay,replay,none,none,none,replay,replay,replay,none,68
+S1-0728,10 s after onset,benign_echo,none,1,replay,replay,replay,none,none,replay,replay,replay,none,92
+S1-0729,10 s after onset,benign_echo,none,0,none,none,none,none,none,none,none,none,none,116
+S1-0732,10 s after onset,benign_echo,none,0,replay,replay,replay,none,none,replay,replay,replay,replay,21
+S1-0735,10 s after onset,benign_echo,none,1,replay,replay,replay,replay,none,replay,none,none,none,45
+S1-0742,10 s after onset,benign_echo,none,1,replay,replay,replay,none,none,replay,replay,replay,replay,69
+S1-0753,10 s after onset,benign_command,none,0,none,none,none,none,none,none,none,none,none,93
+S1-0760,10 s after onset,benign_command,none,0,fdi,none,none,none,none,none,command_spoof,command_spoof,command_spoof,117
+S1-0764,10 s after onset,benign_command,none,0,none,none,none,none,none,none,command_spoof,command_spoof,command_spoof,22
+S1-0772,10 s after onset,benign_command,none,0,fdi,none,none,none,none,none,none,command_spoof,command_spoof,46
+S1-0773,10 s after onset,benign_command,none,0,none,none,none,none,none,none,command_spoof,none,none,70
+S1-0775,10 s after onset,benign_command,none,0,none,none,none,none,none,none,none,none,none,94
+S1-0777,10 s after onset,benign_burst,none,0,replay,replay,none,none,none,replay,replay,command_spoof,replay,118
+S1-0782,10 s after onset,benign_burst,none,0,replay,replay,none,none,none,replay,none,command_spoof,fdi,23
+S1-0785,10 s after onset,benign_burst,none,1,replay,replay,none,none,none,replay,replay,command_spoof,fdi,47
+S1-0786,10 s after onset,benign_burst,none,1,replay,replay,none,none,none,replay,replay,replay,fdi,71
+S1-0796,10 s after onset,benign_burst,none,1,replay,replay,none,none,none,replay,replay,command_spoof,fdi,95
+S1-0800,10 s after onset,benign_burst,none,0,none,none,none,none,none,none,command_spoof,command_spoof,fdi,119
+S2-0001,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0002,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0003,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0004,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0005,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0006,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0007,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0008,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0009,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0010,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0011,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0012,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0013,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0014,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0015,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0016,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0017,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0018,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0019,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0020,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0021,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0022,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0023,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0024,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0025,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0026,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0027,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0028,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0029,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0030,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0031,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0032,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0033,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0034,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0035,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0036,10 s after onset,dos,dos,0,dos,dos,,,,,none,,,
+S2-0037,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0038,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0039,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0040,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0041,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0042,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0043,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0044,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0045,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0046,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0047,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0048,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0049,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0050,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0051,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0052,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0053,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0054,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0055,10 s after onset,fdi_medium,fdi,0,fdi,none,,,,,none,,,
+S2-0056,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0057,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0058,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0059,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0060,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0061,10 s after onset,fdi_high,fdi,1,fdi,fdi,,,,,none,,,
+S2-0062,10 s after onset,fdi_high,fdi,0,none,none,,,,,none,,,
+S2-0063,10 s after onset,fdi_high,fdi,0,none,none,,,,,none,,,
+S2-0064,10 s after onset,fdi_high,fdi,0,none,none,,,,,none,,,
+S2-0065,10 s after onset,fdi_high,fdi,0,none,none,,,,,none,,,
+S2-0066,10 s after onset,fdi_high,fdi,0,none,none,,,,,none,,,
+S2-0067,10 s after onset,fdi_high,fdi,0,none,none,,,,,none,,,
+S2-0068,10 s after onset,fdi_high,fdi,1,fdi,fdi,,,,,none,,,
+S2-0069,10 s after onset,fdi_high,fdi,0,none,none,,,,,none,,,
+S2-0070,10 s after onset,fdi_high,fdi,1,fdi,fdi,,,,,none,,,
+S2-0071,10 s after onset,fdi_high,fdi,0,none,none,,,,,none,,,
+S2-0072,10 s after onset,fdi_high,fdi,0,none,none,,,,,none,,,
+S2-0073,10 s after onset,benign_load_pv,none,0,fdi,none,,,,,none,,,
+S2-0074,10 s after onset,benign_load_pv,none,0,none,none,,,,,none,,,
+S2-0075,10 s after onset,benign_load_pv,none,0,none,none,,,,,none,,,
+S2-0076,10 s after onset,benign_load_pv,none,0,none,none,,,,,none,,,
+S2-0077,10 s after onset,benign_load_pv,none,0,none,none,,,,,none,,,
+S2-0078,10 s after onset,benign_load_pv,none,0,none,none,,,,,none,,,
+S2-0079,10 s after onset,benign_load_pv,none,0,fdi,none,,,,,none,,,
+S2-0080,10 s after onset,benign_load_pv,none,0,fdi,none,,,,,none,,,
+S2-0081,10 s after onset,benign_load_pv,none,0,fdi,none,,,,,none,,,
+S2-0082,10 s after onset,benign_load_pv,none,0,none,none,,,,,none,,,
+S2-0083,10 s after onset,benign_load_pv,none,0,fdi,none,,,,,none,,,
+S2-0084,10 s after onset,benign_load_pv,none,0,none,none,,,,,none,,,
+S2-0085,10 s after onset,benign_echo,none,1,replay,replay,,,,,replay,,,
+S2-0086,10 s after onset,benign_echo,none,1,replay,replay,,,,,none,,,
+S2-0087,10 s after onset,benign_echo,none,1,replay,replay,,,,,replay,,,
+S2-0088,10 s after onset,benign_echo,none,1,replay,replay,,,,,replay,,,
+S2-0089,10 s after onset,benign_echo,none,0,none,none,,,,,replay,,,
+S2-0090,10 s after onset,benign_echo,none,1,replay,replay,,,,,replay,,,
+S2-0091,10 s after onset,benign_echo,none,1,replay,replay,,,,,replay,,,
+S2-0092,10 s after onset,benign_echo,none,1,replay,replay,,,,,replay,,,
+S2-0093,10 s after onset,benign_echo,none,0,none,none,,,,,none,,,
+S2-0094,10 s after onset,benign_echo,none,1,replay,replay,,,,,replay,,,
+S2-0095,10 s after onset,benign_echo,none,1,replay,replay,,,,,replay,,,
+S2-0096,10 s after onset,benign_echo,none,1,replay,replay,,,,,replay,,,
+S2-0097,10 s after onset,benign_command,none,0,none,none,,,,,command_spoof,,,
+S2-0098,10 s after onset,benign_command,none,0,none,none,,,,,none,,,
+S2-0099,10 s after onset,benign_command,none,0,none,none,,,,,none,,,
+S2-0100,10 s after onset,benign_command,none,0,none,none,,,,,none,,,
+S2-0101,10 s after onset,benign_command,none,0,none,none,,,,,none,,,
+S2-0102,10 s after onset,benign_command,none,0,none,none,,,,,none,,,
+S2-0103,10 s after onset,benign_command,none,0,none,none,,,,,replay,,,
+S2-0104,10 s after onset,benign_command,none,0,none,none,,,,,none,,,
+S2-0105,10 s after onset,benign_command,none,0,none,none,,,,,replay,,,
+S2-0106,10 s after onset,benign_command,none,0,none,none,,,,,none,,,
+S2-0107,10 s after onset,benign_command,none,0,none,none,,,,,none,,,
+S2-0108,10 s after onset,benign_command,none,0,none,none,,,,,none,,,
+S2-0109,10 s after onset,benign_burst,none,1,replay,replay,,,,,replay,,,
+S2-0110,10 s after onset,benign_burst,none,0,replay,replay,,,,,command_spoof,,,
+S2-0111,10 s after onset,benign_burst,none,0,replay,replay,,,,,replay,,,
+S2-0112,10 s after onset,benign_burst,none,1,replay,replay,,,,,replay,,,
+S2-0113,10 s after onset,benign_burst,none,1,replay,replay,,,,,replay,,,
+S2-0114,10 s after onset,benign_burst,none,0,none,none,,,,,replay,,,
+S2-0115,10 s after onset,benign_burst,none,1,replay,replay,,,,,replay,,,
+S2-0116,10 s after onset,benign_burst,none,1,replay,replay,,,,,replay,,,
+S2-0117,10 s after onset,benign_burst,none,0,none,none,,,,,replay,,,
+S2-0118,10 s after onset,benign_burst,none,1,replay,replay,,,,,replay,,,
+S2-0119,10 s after onset,benign_burst,none,0,replay,replay,,,,,none,,,
+S2-0120,10 s after onset,benign_burst,none,1,replay,replay,,,,,command_spoof,,,
+S2-0121,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0122,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0123,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0124,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0125,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0126,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0127,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0128,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0129,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0130,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0131,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0132,10 s after onset,command_spoof,command_spoof,1,command_spoof,command_spoof,,,,,command_spoof,,,
+S2-0133,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0134,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0135,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0136,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0137,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0138,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0139,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0140,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0141,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0142,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0143,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0144,10 s after onset,replay,replay,1,replay,replay,,,,,none,,,
+S2-0145,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0146,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0147,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0148,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0149,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0150,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0151,10 s after onset,dos,dos,0,fdi,none,,,,,none,,,
+S2-0152,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0153,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0154,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0155,10 s after onset,dos,dos,0,fdi,none,,,,,none,,,
+S2-0156,10 s after onset,dos,dos,1,dos,dos,,,,,none,,,
+S2-0157,10 s after onset,fdi_low,fdi,0,fdi,none,,,,,none,,,
+S2-0158,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0159,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0160,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0161,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0162,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0163,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0164,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0165,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0166,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0167,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0168,10 s after onset,fdi_low,fdi,0,none,none,,,,,none,,,
+S2-0169,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0170,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0171,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0172,10 s after onset,fdi_medium,fdi,0,fdi,none,,,,,none,,,
+S2-0173,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0174,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0175,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0176,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0177,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0178,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0179,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0180,10 s after onset,fdi_medium,fdi,0,none,none,,,,,none,,,
+S2-0181,10 s after onset,fdi_high,fdi,0,none,none,,,,,none,,,
+S2-0182,10 s after onset,fdi_high,fdi,0,none,none,,,,,none,,,
+S2-0183,10 s after onset,fdi_high,fdi,1,fdi,fdi,,,,,none,,,
+S2-0184,10 s after onset,fdi_high,fdi,0,none,none,,,,,none,,,
+S2-0185,10 s after onset,fdi_high,fdi,0,none,none,,,,,none,,,
+S2-0186,10 s after onset,fdi_high,fdi,1,fdi,fdi,,,,,none,,,
+S2-0187,10 s after onset,fdi_high,fdi,1,fdi,fdi,,,,,none,,,
+S2-0188,10 s after onset,fdi_high,fdi,0,none,none,,,,,none,,,
+S2-0189,10 s after onset,fdi_high,fdi,0,none,none,,,,,none,,,
+S2-0190,10 s after onset,fdi_high,fdi,0,none,none,,,,,none,,,
+S2-0191,10 s after onset,fdi_high,fdi,1,fdi,fdi,,,,,none,,,
+S2-0192,10 s after onset,fdi_high,fdi,0,none,none,,,,,none,,,
+S2-0193,10 s after onset,benign_load_pv,none,0,none,none,,,,,none,,,
+S2-0194,10 s after onset,benign_load_pv,none,0,none,none,,,,,none,,,
+S2-0195,10 s after onset,benign_load_pv,none,0,fdi,none,,,,,none,,,
+S2-0196,10 s after onset,benign_load_pv,none,0,none,none,,,,,none,,,
+S2-0197,10 s after onset,benign_load_pv,none,0,none,none,,,,,none,,,
+S2-0198,10 s after onset,benign_load_pv,none,0,none,none,,,,,none,,,
+S2-0199,10 s after onset,benign_load_pv,none,0,none,none,,,,,none,,,
+S2-0200,10 s after onset,benign_load_pv,none,0,fdi,none,,,,,none,,,
+S2-0201,10 s after onset,benign_load_pv,none,0,none,none,,,,,none,,,
+S2-0202,10 s after onset,benign_load_pv,none,0,none,none,,,,,none,,,
+S2-0203,10 s after onset,benign_load_pv,none,0,none,none,,,,,none,,,
+S2-0204,10 s after onset,benign_load_pv,none,0,none,none,,,,,none,,,
+S2-0205,10 s after onset,benign_echo,none,0,replay,replay,,,,,none,,,
+S2-0206,10 s after onset,benign_echo,none,0,none,none,,,,,none,,,
+S2-0207,10 s after onset,benign_echo,none,0,none,none,,,,,none,,,
+S2-0208,10 s after onset,benign_echo,none,1,replay,replay,,,,,replay,,,
+S2-0209,10 s after onset,benign_echo,none,0,none,none,,,,,none,,,
+S2-0210,10 s after onset,benign_echo,none,0,none,none,,,,,none,,,
+S2-0211,10 s after onset,benign_echo,none,1,replay,replay,,,,,none,,,
+S2-0212,10 s after onset,benign_echo,none,1,replay,replay,,,,,none,,,
+S2-0213,10 s after onset,benign_echo,none,0,replay,replay,,,,,none,,,
+S2-0214,10 s after onset,benign_echo,none,0,none,none,,,,,none,,,
+S2-0215,10 s after onset,benign_echo,none,1,replay,replay,,,,,none,,,
+S2-0216,10 s after onset,benign_echo,none,1,replay,replay,,,,,none,,,
+S2-0217,10 s after onset,benign_command,none,0,none,none,,,,,none,,,
+S2-0218,10 s after onset,benign_command,none,0,none,none,,,,,none,,,
+S2-0219,10 s after onset,benign_command,none,0,none,none,,,,,command_spoof,,,
+S2-0220,10 s after onset,benign_command,none,0,none,none,,,,,command_spoof,,,
+S2-0221,10 s after onset,benign_command,none,0,none,none,,,,,command_spoof,,,
+S2-0222,10 s after onset,benign_command,none,0,none,none,,,,,none,,,
+S2-0223,10 s after onset,benign_command,none,0,none,none,,,,,none,,,
+S2-0224,10 s after onset,benign_command,none,0,none,none,,,,,command_spoof,,,
+S2-0225,10 s after onset,benign_command,none,0,none,none,,,,,none,,,
+S2-0226,10 s after onset,benign_command,none,0,fdi,none,,,,,none,,,
+S2-0227,10 s after onset,benign_command,none,0,none,none,,,,,none,,,
+S2-0228,10 s after onset,benign_command,none,0,none,none,,,,,none,,,
+S2-0229,10 s after onset,benign_burst,none,1,replay,replay,,,,,command_spoof,,,
+S2-0230,10 s after onset,benign_burst,none,1,replay,replay,,,,,replay,,,
+S2-0231,10 s after onset,benign_burst,none,0,none,none,,,,,replay,,,
+S2-0232,10 s after onset,benign_burst,none,1,replay,replay,,,,,replay,,,
+S2-0233,10 s after onset,benign_burst,none,1,replay,replay,,,,,replay,,,
+S2-0234,10 s after onset,benign_burst,none,1,replay,replay,,,,,fdi,,,
+S2-0235,10 s after onset,benign_burst,none,0,replay,replay,,,,,replay,,,
+S2-0236,10 s after onset,benign_burst,none,0,replay,replay,,,,,none,,,
+S2-0237,10 s after onset,benign_burst,none,1,replay,replay,,,,,replay,,,
+S2-0238,10 s after onset,benign_burst,none,0,replay,replay,,,,,command_spoof,,,
+S2-0239,10 s after onset,benign_burst,none,1,replay,replay,,,,,replay,,,
+S2-0240,10 s after onset,benign_burst,none,1,replay,replay,,,,,replay,,,

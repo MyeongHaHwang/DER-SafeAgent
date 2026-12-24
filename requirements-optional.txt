@@ -1,0 +1,6 @@
+# Optional extensions for the Python 3.12 Linux reference environment.
+# Run after requirements-lock.txt. Feeder models are obtained separately.
+matplotlib==3.10.9
+opendssdirect.py==0.9.4
+dss-python==0.15.7
+dss_python_backend==0.14.5

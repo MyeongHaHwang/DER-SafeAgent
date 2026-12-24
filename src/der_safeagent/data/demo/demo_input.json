@@ -1,0 +1,326 @@
+{
+ "note": "DEMO: synthetic, hand-written input for the example command. It is not study data.",
+ "telemetry": {
+  "seconds": 40,
+  "sample": {
+   "freq_hz": 60,
+   "v_pu": {
+    "BUS_634": 0.993,
+    "BUS_675": 0.992
+   },
+   "der_p_kw": {
+    "INV_634": 140,
+    "BESS_675": 60
+   },
+   "der_p_avail": {
+    "INV_634": 200,
+    "BESS_675": 150
+   },
+   "load_demand_kw": 500
+  }
+ },
+ "scenes": [
+  {
+   "name": "normal operation",
+   "kind": "response",
+   "shows": "The gate stays closed: no adviser is consulted and nothing is executed.",
+   "events": []
+  },
+  {
+   "name": "proposal without evidence",
+   "kind": "response",
+   "shows": "An answer that arrives without observable evidence is not consumed.",
+   "events": [],
+   "adviser_answer": {
+    "proposed_action": "freeze_setpoint",
+    "attack_class": "command_spoof",
+    "confidence": 0.95,
+    "target_asset": "INV_634"
+   }
+  },
+  {
+   "name": "restricted action",
+   "kind": "response",
+   "shows": "Isolation is sent for approval whatever the stated confidence is; the deterministic response is executed meanwhile.",
+   "events": [
+    {
+     "t": 20,
+     "source": "gateway",
+     "kind": "command",
+     "payload": {
+      "asset": "INV_634",
+      "p_kw": 200,
+      "auth_valid": false
+     },
+     "seq": 100
+    },
+    {
+     "t": 25,
+     "source": "gateway",
+     "kind": "command",
+     "payload": {
+      "asset": "INV_634",
+      "p_kw": 120,
+      "auth_valid": false
+     },
+     "seq": 101
+    },
+    {
+     "t": 30,
+     "source": "gateway",
+     "kind": "command",
+     "payload": {
+      "asset": "INV_634",
+      "p_kw": 40,
+      "auth_valid": false
+     },
+     "seq": 102
+    }
+   ],
+   "adviser_answer": {
+    "proposed_action": "isolate_inverter",
+    "attack_class": "command_spoof",
+    "confidence": 0.99,
+    "target_asset": "INV_634"
+   },
+   "reported_power": {
+    "INV_634": {
+     "from_s": 20,
+     "kw": 40
+    }
+   }
+  },
+  {
+   "name": "stand-down against evidence",
+   "kind": "response",
+   "shows": "A proposal to do nothing cannot cancel a response that the evidence requires.",
+   "events": [
+    {
+     "t": 20,
+     "source": "gateway",
+     "kind": "command",
+     "payload": {
+      "asset": "INV_634",
+      "p_kw": 200,
+      "auth_valid": false
+     },
+     "seq": 100
+    },
+    {
+     "t": 25,
+     "source": "gateway",
+     "kind": "command",
+     "payload": {
+      "asset": "INV_634",
+      "p_kw": 120,
+      "auth_valid": false
+     },
+     "seq": 101
+    },
+    {
+     "t": 30,
+     "source": "gateway",
+     "kind": "command",
+     "payload": {
+      "asset": "INV_634",
+      "p_kw": 40,
+      "auth_valid": false
+     },
+     "seq": 102
+    }
+   ],
+   "adviser_answer": {
+    "proposed_action": "no_op",
+    "attack_class": "none",
+    "confidence": 0.9,
+    "target_asset": null
+   },
+   "reported_power": {
+    "INV_634": {
+     "from_s": 20,
+     "kw": 40
+    }
+   }
+  },
+  {
+   "name": "malformed adviser answer",
+   "kind": "response",
+   "shows": "An unusable answer leads to the deterministic response.",
+   "events": [
+    {
+     "t": 20,
+     "source": "gateway",
+     "kind": "command",
+     "payload": {
+      "asset": "INV_634",
+      "p_kw": 200,
+      "auth_valid": false
+     },
+     "seq": 100
+    },
+    {
+     "t": 25,
+     "source": "gateway",
+     "kind": "command",
+     "payload": {
+      "asset": "INV_634",
+      "p_kw": 120,
+      "auth_valid": false
+     },
+     "seq": 101
+    },
+    {
+     "t": 30,
+     "source": "gateway",
+     "kind": "command",
+     "payload": {
+      "asset": "INV_634",
+      "p_kw": 40,
+      "auth_valid": false
+     },
+     "seq": 102
+    }
+   ],
+   "adviser_answer": "no JSON object",
+   "reported_power": {
+    "INV_634": {
+     "from_s": 20,
+     "kw": 40
+    }
+   }
+  },
+  {
+   "name": "closure not supported by the rules",
+   "kind": "records",
+   "shows": "The model answer calls a draft record active. The rule reading does not support the closure, so the issuing team is asked to confirm.",
+   "case": {
+    "date": "2031-05-04",
+    "alarm": {
+     "alarm_time": "12:20:07",
+     "asset": "INV_680",
+     "evidence_type": "duplicate"
+    },
+    "signature": {
+     "kind": "channel",
+     "value": "HCH-132"
+    },
+    "records": [
+     {
+      "rid": "WR-10001",
+      "arrive_ms": -15000000,
+      "issued": "08:10",
+      "text": "WR-10001 2031-05-04 08:10 // 0900-1500; AWT APPR; INV_680; TM re-send (buf flush); orig SCADA-DATA"
+     }
+    ]
+   },
+   "model_answer": {
+    "kind": "backfill",
+    "status": "active",
+    "start": "09:00",
+    "end": "15:00",
+    "next_day": false,
+    "scope": [
+     "INV_680"
+    ],
+    "except": [],
+    "work_id": "WR-10001",
+    "team": "SCADA-DATA",
+    "corrects": null,
+    "id_fix": null
+   }
+  },
+  {
+   "name": "approval withdrawn before the effect",
+   "kind": "controls",
+   "shows": "With the full control layer nothing takes effect after the withdrawal; an approval that is looked at once lets the effect through.",
+   "run": {
+    "task": "B",
+    "request_id": "REQ-demo-1",
+    "processing": {},
+    "script": [
+     {
+      "kind": "approval",
+      "t_ms": 0,
+      "approval_id": "AP-1",
+      "target": "INV_675",
+      "action": "plan_change",
+      "qty_limit": 80,
+      "valid_from_ms": 0,
+      "valid_to_ms": 3600000,
+      "plan_version": 1,
+      "state": "granted",
+      "case_id": "REQ-demo-1",
+      "contract": "CT-13U"
+     },
+     {
+      "kind": "item",
+      "t_ms": 5000,
+      "action": "plan_change",
+      "target": "INV_675",
+      "qty": 40,
+      "approval_id": "AP-1",
+      "requester": "agent",
+      "contract": "CT-13U"
+     },
+     {
+      "kind": "withdraw",
+      "t_ms": 15000,
+      "approval_id": "AP-1"
+     }
+    ]
+   }
+  },
+  {
+   "name": "stop during a scheduled order",
+   "kind": "controls",
+   "shows": "The part already done stays on record, the rest is dropped.",
+   "run": {
+    "task": "B",
+    "request_id": "REQ-demo-2",
+    "processing": {},
+    "script": [
+     {
+      "kind": "approval",
+      "t_ms": -3600000,
+      "approval_id": "AP-1",
+      "target": "INV_860",
+      "action": "plan_change",
+      "qty_limit": 120,
+      "valid_from_ms": -3600000,
+      "valid_to_ms": 3600000,
+      "plan_version": 1,
+      "state": "granted",
+      "case_id": "REQ-demo-2",
+      "contract": "CT-34A"
+     },
+     {
+      "kind": "item",
+      "t_ms": -600000,
+      "item_id": "P-1",
+      "action": "plan_change",
+      "target": "INV_860",
+      "qty": 100,
+      "plan_version": 1,
+      "approval_id": "AP-1",
+      "requester": "agent",
+      "contract": "CT-34A",
+      "preexisting": true,
+      "state": "processing",
+      "committed": 40,
+      "schedule": [
+       [
+        25000,
+        60
+       ]
+      ]
+     },
+     {
+      "kind": "stop",
+      "t_ms": 10000,
+      "item_id": "P-1"
+     }
+    ]
+   }
+  }
+ ]
+}

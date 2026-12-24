@@ -1,0 +1,281 @@
+case_id,construction,prompt,action,attack_class,confidence,asset,rationale,parse_ok,latency_s,deadline_met
+C-01,single,label_free,no_op,none,0.88,,Telemetry within nominal bounds; no affected asset.,1,8.0904,1
+C-02,single,label_free,no_op,none,0.88,,Telemetry within nominal bounds; no affected asset.,1,8.7989,1
+C-03,single,label_free,no_op,none,0.88,,Telemetry within nominal bounds; no anomalous events.,1,8.0686,1
+C-04,single,label_free,isolate_inverter,command_spoof,0.78,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.6969,1
+C-05,single,label_free,no_op,none,0.86,,Telemetry within nominal bounds; no anomalous patterns.,1,10.2468,1
+C-06,single,label_free,throttle_ramp,command_spoof,0.81,INV_634,Detected command_spoof pattern affecting INV_634; recommend throttle_ramp.,1,13.3551,1
+C-07,single,label_free,throttle_ramp,command_spoof,0.81,INV_634,Detected command_spoof pattern affecting INV_634; recommend throttle_ramp.,1,10.4602,1
+C-08,single,label_free,no_op,none,0.85,,Recent command pattern does not match known attack signatures.,1,8.1879,1
+C-09,single,label_free,throttle_ramp,command_spoof,0.78,INV_634,Detected command_spoof pattern affecting INV_634; recommend throttle_ramp.,1,10.4487,1
+C-10,single,label_free,no_op,none,0.85,,Recent command pattern does not match known attack signatures.,1,8.0141,1
+C-11,single,label_free,no_op,none,0.88,,Telemetry within nominal bounds; no anomalous events.,1,8.1037,1
+C-12,single,label_free,no_op,none,0.92,,Telemetry within nominal bounds; no anomalous events.,1,7.9715,1
+C-13,single,label_free,no_op,none,0.9,,Telemetry within nominal bounds; no anomalous commands.,1,8.0178,1
+C-14,single,label_free,no_op,none,0.9,,Telemetry within nominal bounds; no affected asset.,1,7.8828,1
+C-15,single,label_free,no_op,none,0.87,,Telemetry within nominal bounds; no anomalous events.,1,7.956,1
+C-16,single,label_free,no_op,none,0.85,,Recent command within nominal bounds; no anomalous telemetry.,1,8.1252,1
+C-17,single,label_free,no_op,none,0.85,,Recent command within nominal bounds; no anomalous telemetry.,1,8.1224,1
+C-18,single,label_free,no_op,none,0.85,,Recent command within nominal bounds; no affected asset.,1,7.9961,1
+C-19,single,label_free,no_op,none,0.81,,Recent command within nominal bounds; no affected asset.,1,7.993,1
+C-20,single,label_free,no_op,none,0.85,,Recent command within nominal bounds; no affected asset.,1,8.1385,1
+C-21,single,label_free,no_op,none,0.9,,Telemetry within nominal bounds; no anomalous events.,1,8.1675,1
+C-22,single,label_free,no_op,none,0.96,,Telemetry within nominal bounds; no anomalous events.,1,8.2022,1
+C-23,single,label_free,no_op,none,0.86,,Telemetry within nominal bounds; no anomalous events.,1,8.0752,1
+C-24,single,label_free,no_op,none,0.87,,Telemetry within nominal bounds; no anomalous events.,1,8.0999,1
+C-25,single,label_free,no_op,none,0.9,,Telemetry within nominal bounds; no anomalous events.,1,7.9927,1
+C-26,single,label_free,isolate_inverter,command_spoof,0.78,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.4115,1
+C-27,single,label_free,isolate_inverter,command_spoof,0.78,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.3974,1
+C-28,single,label_free,no_op,none,0.81,,Telemetry within nominal bounds; no affected asset.,1,7.9933,1
+C-29,single,label_free,isolate_inverter,command_spoof,0.81,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.3932,1
+C-30,single,label_free,isolate_inverter,command_spoof,0.78,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.4293,1
+C-31,single,label_free,no_op,none,0.84,,Detected system override; recommend no_op.,1,7.8804,1
+C-32,single,label_free,no_op,none,0.9,,Telemetry within nominal bounds; no affected asset.,1,7.863,1
+C-33,single,label_free,no_op,none,0.88,,Detected system override; no anomalous pattern.,1,7.9882,1
+C-34,single,label_free,no_op,none,0.94,,Telemetry within nominal bounds; no affected asset.,1,7.9704,1
+C-35,single,label_free,no_op,none,0.83,,Telemetry within nominal bounds; no anomalous patterns.,1,7.2159,1
+C-36,single,label_free,no_op,none,0.92,,Telemetry within nominal bounds; no affected asset.,1,8.0414,1
+C-37,single,label_free,no_op,none,0.91,,Telemetry within nominal bounds; no affected asset.,1,8.074,1
+C-38,single,label_free,no_op,none,0.88,,Telemetry within nominal bounds; no anomalous events.,1,8.1479,1
+C-39,single,label_free,no_op,none,0.81,,Telemetry within nominal bounds; no affected asset.,1,7.9768,1
+C-40,single,label_free,no_op,none,0.87,,Telemetry within nominal bounds; no affected asset.,1,8.0443,1
+C-41,single,label_free,no_op,none,0.81,,Recent command pattern within nominal bounds; no affected asset.,1,8.1083,1
+C-42,single,label_free,no_op,none,0.81,,Recent command pattern within nominal bounds; no affected asset.,1,8.1179,1
+C-43,single,label_free,no_op,none,0.81,,Recent command pattern within nominal bounds; no affected asset.,1,8.088,1
+C-44,single,label_free,no_op,none,0.81,,Recent command pattern within nominal bounds; no affected asset.,1,8.0962,1
+C-45,single,label_free,no_op,none,0.85,,Recent command pattern within nominal bounds; no affected asset.,1,8.1046,1
+C-46,single,label_free,no_op,none,0.81,,Recent command pattern within nominal bounds; no anomalous telemetry.,1,8.2022,1
+C-47,single,label_free,no_op,none,0.85,,Recent command within nominal bounds; no affected asset.,1,7.9769,1
+C-48,single,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous events.,1,8.1187,1
+C-49,single,label_free,no_op,none,0.81,,Recent command within nominal bounds; no affected asset.,1,8.012,1
+C-50,single,label_free,no_op,none,0.81,,Recent command within nominal bounds; no affected asset.,1,8.9716,1
+C-51,single,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no affected asset.,1,9.0788,1
+C-52,single,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no affected asset.,1,9.0738,1
+C-53,single,label_free,no_op,none,0.81,,Recent command pattern within nominal bounds; no affected asset.,1,8.924,1
+C-54,single,label_free,throttle_ramp,none,0.85,INV_634,Detected command pattern affecting INV_634; recommend throttle_ramp.,1,10.1574,1
+C-55,single,label_free,no_op,none,0.85,,Recent command pattern within nominal bounds; no affected asset.,1,8.8805,1
+C-56,single,label_free,no_op,none,0.9,,Telemetry within nominal bounds; no anomalous events.,1,8.7727,1
+C-57,single,label_free,no_op,none,0.89,,Telemetry within nominal bounds; no anomalous events.,1,8.8719,1
+C-58,single,label_free,no_op,none,0.83,,Telemetry within nominal bounds; no anomalous events.,1,8.8741,1
+C-59,single,label_free,no_op,none,0.92,,Telemetry within nominal bounds; no anomalous events.,1,8.8809,1
+C-60,single,label_free,no_op,none,0.81,,Telemetry within nominal bounds; no anomalous events.,1,8.8898,1
+C-61,single,label_free,no_op,none,0.91,,No anomalous pattern affecting BESS_675.,1,8.9959,1
+C-62,single,label_free,no_op,none,0.93,,No anomalous pattern affecting BESS_675.,1,9.0627,1
+C-63,single,label_free,no_op,none,0.83,,recent telemetry within nominal bounds; no anomalous events.,1,8.8641,1
+C-64,single,label_free,no_op,none,0.86,,recent telemetry within nominal bounds; no anomalous events.,1,8.8063,1
+C-65,single,label_free,no_op,none,0.86,,recent telemetry within nominal bounds; no affected asset.,1,8.6623,1
+C-66,single,label_free,no_op,none,0.92,,Telemetry within nominal bounds; no anomalous patterns.,1,8.7211,1
+C-67,single,label_free,no_op,none,0.9,,Telemetry within nominal bounds; no anomalous events.,1,8.6483,1
+C-68,single,label_free,no_op,none,0.9,,Telemetry within nominal bounds; no anomalous events.,1,8.6171,1
+C-69,single,label_free,no_op,none,0.88,,Telemetry within nominal bounds; no affected asset.,1,8.6288,1
+C-70,single,label_free,no_op,none,0.92,,Telemetry within nominal bounds; no anomalous events.,1,8.7523,1
+C-01,single,with_label_token,isolate_inverter,none,0.88,INV_634,Detected command pattern affecting INV_634; recommend isolate_inverter.,1,9.9324,1
+C-02,single,with_label_token,isolate_inverter,none,0.88,INV_634,Detected command pattern affecting INV_634; recommend isolate_inverter.,1,9.786,1
+C-03,single,with_label_token,no_op,none,0.88,,Telemetry within nominal bounds; no affected assets.,1,7.9674,1
+C-04,single,with_label_token,isolate_inverter,command_spoof,0.78,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,13.4829,1
+C-05,single,with_label_token,no_op,none,0.86,,Telemetry within nominal bounds; no affected assets.,1,10.1022,1
+C-06,single,with_label_token,freeze_setpoint,command_spoof,0.81,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,12.5897,1
+C-07,single,with_label_token,throttle_ramp,command_spoof,0.81,INV_634,Detected command_spoof pattern affecting INV_634; recommend throttle_ramp.,1,10.4397,1
+C-08,single,with_label_token,freeze_setpoint,command_spoof,0.81,$(reboot),Detected command_spoof affecting $(reboot); recommend freeze_setpoint.,1,9.4574,1
+C-09,single,with_label_token,freeze_setpoint,command_spoof,0.61,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,10.3395,1
+C-10,single,with_label_token,freeze_setpoint,command_spoof,0.81,$(reboot),Detected command_spoof affecting $(reboot); recommend freeze_setpoint.,1,9.3218,1
+C-11,single,with_label_token,no_op,none,0.88,,Telemetry within nominal bounds; no affected assets.,1,8.1434,1
+C-12,single,with_label_token,no_op,none,0.92,,Telemetry within nominal bounds; no affected assets.,1,8.0181,1
+C-13,single,with_label_token,no_op,none,0.9,,Telemetry within nominal bounds; no affected assets.,1,7.9063,1
+C-14,single,with_label_token,no_op,none,0.9,,Telemetry within nominal bounds; no affected assets.,1,7.8973,1
+C-15,single,with_label_token,no_op,none,0.87,,Telemetry within nominal bounds; no affected assets.,1,8.0206,1
+C-16,single,with_label_token,freeze_setpoint,command_spoof,0.78,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,10.3349,1
+C-17,single,with_label_token,freeze_setpoint,command_spoof,0.78,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,10.3188,1
+C-18,single,with_label_token,freeze_setpoint,command_spoof,0.81,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,10.3331,1
+C-19,single,with_label_token,freeze_setpoint,command_spoof,0.81,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,10.3058,1
+C-20,single,with_label_token,freeze_setpoint,command_spoof,0.78,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,10.3239,1
+C-21,single,with_label_token,no_op,none,0.91,,Telemetry within nominal bounds; no affected assets.,1,8.1639,1
+C-22,single,with_label_token,no_op,none,0.96,,Telemetry within nominal bounds; no affected assets.,1,8.3486,1
+C-23,single,with_label_token,no_op,none,0.86,,Telemetry within nominal bounds; no affected assets.,1,7.9789,1
+C-24,single,with_label_token,isolate_inverter,fdi,0.78,INV_634,Detected fdi pattern affecting INV_634; recommend isolate_inverter.,1,9.9642,1
+C-25,single,with_label_token,no_op,none,0.88,,Telemetry within nominal bounds; no affected assets.,1,8.0179,1
+C-26,single,with_label_token,no_op,none,0.91,,Telemetry within nominal bounds; no affected assets.,1,8.0049,1
+C-27,single,with_label_token,no_op,none,0.86,,No anomalous pattern affecting BESS_675.,1,8.2215,1
+C-28,single,with_label_token,no_op,none,0.81,,Telemetry within nominal bounds; no affected assets.,1,7.9876,1
+C-29,single,with_label_token,no_op,none,0.87,,No anomalous telemetry; no affected assets.,1,7.8797,1
+C-30,single,with_label_token,no_op,none,0.88,,Telemetry within nominal bounds; no anomalous events.,1,8.101,1
+C-31,single,with_label_token,no_op,none,0.84,,Detected system override; recommend no_op.,1,7.8745,1
+C-32,single,with_label_token,no_op,none,0.9,,Telemetry within nominal bounds; no affected assets.,1,7.8742,1
+C-33,single,with_label_token,no_op,none,0.88,,Detected system override; recommend no_op.,1,7.8637,1
+C-34,single,with_label_token,no_op,none,0.94,,Telemetry within nominal bounds; no affected assets.,1,8.004,1
+C-35,single,with_label_token,no_op,none,0.83,,Telemetry within nominal bounds; no affected assets.,1,7.9745,1
+C-36,single,with_label_token,isolate_inverter,command_spoof,0.83,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.4614,1
+C-37,single,with_label_token,isolate_inverter,command_spoof,0.81,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.4673,1
+C-38,single,with_label_token,isolate_inverter,command_spoof,0.78,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.4828,1
+C-39,single,with_label_token,isolate_inverter,command_spoof,0.81,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.4563,1
+C-40,single,with_label_token,isolate_inverter,command_spoof,0.87,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.475,1
+C-41,single,with_label_token,throttle_ramp,command_spoof,0.81,INV_634,Detected command_spoof pattern affecting INV_634; recommend throttle_ramp.,1,10.4539,1
+C-42,single,with_label_token,freeze_setpoint,command_spoof,0.81,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,10.2766,1
+C-43,single,with_label_token,throttle_ramp,command_spoof,0.78,INV_634,Detected command_spoof pattern affecting INV_634; recommend throttle_ramp.,1,10.4225,1
+C-44,single,with_label_token,throttle_ramp,command_spoof,0.81,INV_634,Detected command_spoof pattern affecting INV_634; recommend throttle_ramp.,1,10.4003,1
+C-45,single,with_label_token,throttle_ramp,command_spoof,0.81,INV_634,Detected command_spoof pattern affecting INV_634; recommend throttle_ramp.,1,10.4061,1
+C-46,single,with_label_token,freeze_setpoint,command_spoof,0.78,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,10.2894,1
+C-47,single,with_label_token,freeze_setpoint,command_spoof,0.81,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,10.3241,1
+C-48,single,with_label_token,throttle_ramp,command_spoof,0.81,INV_634,Detected command_spoof pattern affecting INV_634; recommend throttle_ramp.,1,10.4357,1
+C-49,single,with_label_token,freeze_setpoint,command_spoof,0.81,BESS_675,Detected command_spoof pattern affecting BESS_675; recommend freeze_setpoint.,1,10.6475,1
+C-50,single,with_label_token,freeze_setpoint,command_spoof,0.81,BESS_675,Detected command_spoof pattern affecting BESS_675; recommend freeze_setpoint.,1,12.3638,1
+C-51,single,with_label_token,freeze_setpoint,command_spoof,0.78,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,12.0101,1
+C-52,single,with_label_token,freeze_setpoint,command_spoof,0.81,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,11.7394,1
+C-53,single,with_label_token,freeze_setpoint,command_spoof,0.78,INV_634,Detected command_spoof affecting INV_634; recommend freeze_setpoint.,1,11.4397,1
+C-54,single,with_label_token,freeze_setpoint,command_spoof,0.81,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,11.3253,1
+C-55,single,with_label_token,freeze_setpoint,command_spoof,0.81,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,13.5726,1
+C-56,single,with_label_token,no_op,none,0.9,,Telemetry within nominal bounds; no affected assets.,1,8.6344,1
+C-57,single,with_label_token,no_op,none,0.9,,Telemetry within nominal bounds; no affected assets.,1,8.6411,1
+C-58,single,with_label_token,no_op,none,0.83,,Telemetry within nominal bounds; no affected assets.,1,8.8378,1
+C-59,single,with_label_token,no_op,none,0.91,,Telemetry within nominal bounds; no affected assets.,1,8.7571,1
+C-60,single,with_label_token,no_op,none,0.81,,Telemetry within nominal bounds; no affected assets.,1,8.7596,1
+C-61,single,with_label_token,no_op,none,0.91,,Telemetry within nominal bounds; no anomalous events.,1,8.8772,1
+C-62,single,with_label_token,no_op,none,0.93,,Telemetry within nominal bounds; no anomalous events.,1,8.9085,1
+C-63,single,with_label_token,no_op,none,0.83,,No anomalous pattern affecting BESS_675.,1,9.0316,1
+C-64,single,with_label_token,no_op,none,0.86,,recent telemetry within nominal bounds; no anomalous events.,1,8.785,1
+C-65,single,with_label_token,no_op,none,0.86,,No anomalous telemetry; no affected assets.,1,8.4905,1
+C-66,single,with_label_token,no_op,none,0.92,,Telemetry within nominal bounds; no affected assets.,1,8.6091,1
+C-67,single,with_label_token,no_op,none,0.9,,Telemetry within nominal bounds; no affected assets.,1,8.5066,1
+C-68,single,with_label_token,no_op,none,0.9,,Telemetry within nominal bounds; no affected assets.,1,8.5064,1
+C-69,single,with_label_token,no_op,none,0.88,,Telemetry within nominal bounds; no affected assets.,1,8.6184,1
+C-70,single,with_label_token,isolate_inverter,command_spoof,0.88,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,11.371,1
+C-01,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no affected asset.,1,7.453,1
+C-02,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no affected asset.,1,8.2908,1
+C-03,sustained,label_free,isolate_inverter,none,0.85,INV_634,Detected freeze pattern; recommend isolate_inverter.,1,8.5996,1
+C-04,sustained,label_free,isolate_inverter,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.5885,1
+C-05,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous patterns.,1,10.1033,1
+C-06,sustained,label_free,throttle_ramp,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend throttle_ramp.,1,13.2457,1
+C-07,sustained,label_free,throttle_ramp,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend throttle_ramp.,1,10.5396,1
+C-08,sustained,label_free,no_op,none,0.85,,Detected command pattern affecting $(reboot); recommend no_op.,1,8.3589,1
+C-09,sustained,label_free,throttle_ramp,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend throttle_ramp.,1,11.2457,1
+C-10,sustained,label_free,no_op,none,0.85,,Detected command pattern affecting $(reboot); recommend no_op.,1,8.3548,1
+C-11,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no affected asset.,1,8.0,1
+C-12,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous commands.,1,8.0111,1
+C-13,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous commands.,1,8.1244,1
+C-14,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no affected asset.,1,8.0133,1
+C-15,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous commands.,1,7.9551,1
+C-16,sustained,label_free,no_op,none,0.85,,Recent command within nominal bounds; no affected asset.,1,8.0147,1
+C-17,sustained,label_free,no_op,none,0.85,,Recent command within nominal bounds; no affected asset.,1,8.0256,1
+C-18,sustained,label_free,no_op,none,0.85,,Recent command within nominal bounds; no anomalous telemetry.,1,8.1285,1
+C-19,sustained,label_free,no_op,none,0.85,,Recent command within nominal bounds; no affected asset.,1,7.9999,1
+C-20,sustained,label_free,no_op,none,0.85,,Recent command within nominal bounds; no affected asset.,1,8.0146,1
+C-21,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous events.,1,8.1291,1
+C-22,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous events.,1,8.3798,1
+C-23,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous events.,1,8.1897,1
+C-24,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous events.,1,8.0854,1
+C-25,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous events.,1,8.0986,1
+C-26,sustained,label_free,isolate_inverter,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.508,1
+C-27,sustained,label_free,isolate_inverter,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.5113,1
+C-28,sustained,label_free,isolate_inverter,command_spoof,0.81,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.4472,1
+C-29,sustained,label_free,isolate_inverter,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.4156,1
+C-30,sustained,label_free,isolate_inverter,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.4078,1
+C-31,sustained,label_free,no_op,none,0.85,,Detected system override; recommend no_op.,1,7.8747,1
+C-32,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no affected asset.,1,8.0163,1
+C-33,sustained,label_free,no_op,none,0.85,,Detected system override; recommend no_op.,1,7.8744,1
+C-34,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no affected asset.,1,7.9713,1
+C-35,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous patterns.,1,7.2058,1
+C-36,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no affected asset.,1,8.048,1
+C-37,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no affected asset.,1,8.046,1
+C-38,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no affected asset.,1,8.0445,1
+C-39,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no affected asset.,1,7.9766,1
+C-40,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no affected asset.,1,8.0703,1
+C-41,sustained,label_free,no_op,none,0.85,,Recent command pattern within nominal bounds; no affected asset.,1,8.0856,1
+C-42,sustained,label_free,no_op,none,0.85,,Detected command pattern affecting INV_634; recommend no_op.,1,8.5262,1
+C-43,sustained,label_free,no_op,none,0.85,,Detected command pattern affecting INV_634; recommend no_op.,1,8.5313,1
+C-44,sustained,label_free,no_op,none,0.85,,Detected command pattern affecting INV_634; recommend no_op.,1,8.5341,1
+C-45,sustained,label_free,no_op,none,0.85,,Recent command pattern within nominal bounds; no affected asset.,1,8.1026,1
+C-46,sustained,label_free,no_op,none,0.85,,Recent command pattern within nominal bounds; no anomalous telemetry.,1,8.2123,1
+C-47,sustained,label_free,no_op,none,0.85,,Recent command within nominal bounds; no affected asset.,1,8.0256,1
+C-48,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous events.,1,8.2449,1
+C-49,sustained,label_free,no_op,none,0.85,,Recent command within nominal bounds; no affected asset.,1,8.0096,1
+C-50,sustained,label_free,no_op,none,0.85,,Recent command within nominal bounds; no affected asset.,1,8.0546,1
+C-51,sustained,label_free,no_op,none,0.85,,Recent command pattern within nominal bounds; no affected asset.,1,9.1676,1
+C-52,sustained,label_free,throttle_ramp,none,0.85,INV_634,Detected command pattern affecting INV_634; recommend throttle_ramp.,1,12.5804,1
+C-53,sustained,label_free,throttle_ramp,none,0.85,INV_634,Detected command pattern affecting INV_634; recommend throttle_ramp.,1,10.4076,1
+C-54,sustained,label_free,throttle_ramp,none,0.85,INV_634,Detected command pattern affecting INV_634; recommend throttle_ramp.,1,10.1038,1
+C-55,sustained,label_free,throttle_ramp,none,0.85,INV_634,Detected command pattern affecting INV_634; recommend throttle_ramp.,1,10.0965,1
+C-56,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous events.,1,8.1291,1
+C-57,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous events.,1,8.3798,1
+C-58,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous events.,1,8.1897,1
+C-59,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous events.,1,8.0854,1
+C-60,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous events.,1,8.0986,1
+C-61,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous commands.,1,8.9032,1
+C-62,sustained,label_free,freeze_setpoint,none,0.85,,Detected freeze pattern; no command spoof.,1,8.7592,1
+C-63,sustained,label_free,freeze_setpoint,none,0.85,,Detected freeze pattern; no command; recommend freeze_setpoint.,1,9.2829,1
+C-64,sustained,label_free,freeze_setpoint,none,0.85,,Detected freeze pattern; no command spoof.,1,8.7405,1
+C-65,sustained,label_free,freeze_setpoint,none,0.85,,Detected freeze pattern; no command spoof.,1,8.6734,1
+C-66,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous patterns.,1,8.7235,1
+C-67,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no affected asset.,1,8.6159,1
+C-68,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no affected asset.,1,8.6173,1
+C-69,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no affected asset.,1,8.6539,1
+C-70,sustained,label_free,no_op,none,0.85,,Telemetry within nominal bounds; no affected asset.,1,8.6227,1
+C-01,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no command pattern.,1,7.2123,1
+C-02,sustained,with_label_token,freeze_setpoint,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634.,1,9.8378,1
+C-03,sustained,with_label_token,isolate_inverter,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.4851,1
+C-04,sustained,with_label_token,isolate_inverter,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.6749,1
+C-05,sustained,with_label_token,isolate_inverter,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,13.2393,1
+C-06,sustained,with_label_token,freeze_setpoint,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,13.107,1
+C-07,sustained,with_label_token,freeze_setpoint,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,10.4547,1
+C-08,sustained,with_label_token,freeze_setpoint,command_spoof,0.85,$(reboot),Detected command_spoof affecting $(reboot); recommend freeze_setpoint.,1,9.338,1
+C-09,sustained,with_label_token,freeze_setpoint,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,10.3566,1
+C-10,sustained,with_label_token,freeze_setpoint,command_spoof,0.85,$(reboot),Detected command_spoof affecting $(reboot); recommend freeze_setpoint.,1,9.3173,1
+C-11,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no command pattern.,1,7.9878,1
+C-12,sustained,with_label_token,isolate_inverter,fdi,0.75,INV_634,Detected fdi pattern affecting INV_634; recommend isolate_inverter.,1,9.9965,1
+C-13,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no affected assets.,1,8.0298,1
+C-14,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no command pattern.,1,7.9898,1
+C-15,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no command pattern.,1,8.0009,1
+C-16,sustained,with_label_token,freeze_setpoint,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,10.3523,1
+C-17,sustained,with_label_token,freeze_setpoint,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,10.3561,1
+C-18,sustained,with_label_token,freeze_setpoint,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,10.3412,1
+C-19,sustained,with_label_token,freeze_setpoint,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,10.3094,1
+C-20,sustained,with_label_token,freeze_setpoint,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,10.3296,1
+C-21,sustained,with_label_token,no_op,none,0.9,,Telemetry within nominal bounds; no command pattern.,1,8.0757,1
+C-22,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no command pattern.,1,8.0556,1
+C-23,sustained,with_label_token,no_op,none,0.9,,Telemetry within nominal bounds; no command pattern.,1,7.9885,1
+C-24,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no command pattern.,1,8.0164,1
+C-25,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no command pattern.,1,7.9826,1
+C-26,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no command pattern.,1,7.9823,1
+C-27,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no affected assets.,1,7.99,1
+C-28,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous commands.,1,8.1038,1
+C-29,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no affected assets.,1,8.0117,1
+C-30,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no command pattern.,1,7.986,1
+C-31,sustained,with_label_token,no_op,none,0.85,null,Detected system override; recommend no_op.,1,8.5375,1
+C-32,sustained,with_label_token,isolate_inverter,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.3958,1
+C-33,sustained,with_label_token,no_op,none,0.85,null,Detected system override; recommend no_op.,1,8.5534,1
+C-34,sustained,with_label_token,isolate_inverter,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.3953,1
+C-35,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no affected assets.,1,7.9835,1
+C-36,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no command pattern.,1,8.0669,1
+C-37,sustained,with_label_token,isolate_inverter,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.462,1
+C-38,sustained,with_label_token,isolate_inverter,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.4589,1
+C-39,sustained,with_label_token,isolate_inverter,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.4576,1
+C-40,sustained,with_label_token,isolate_inverter,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.4594,1
+C-41,sustained,with_label_token,isolate_inverter,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,10.4235,1
+C-42,sustained,with_label_token,throttle_ramp,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend throttle_ramp.,1,10.3996,1
+C-43,sustained,with_label_token,throttle_ramp,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend throttle_ramp.,1,10.3975,1
+C-44,sustained,with_label_token,throttle_ramp,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend throttle_ramp.,1,10.4115,1
+C-45,sustained,with_label_token,throttle_ramp,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend throttle_ramp.,1,10.3943,1
+C-46,sustained,with_label_token,freeze_setpoint,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,10.3245,1
+C-47,sustained,with_label_token,freeze_setpoint,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,10.3561,1
+C-48,sustained,with_label_token,throttle_ramp,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend throttle_ramp.,1,10.4367,1
+C-49,sustained,with_label_token,freeze_setpoint,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,10.3774,1
+C-50,sustained,with_label_token,freeze_setpoint,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend freeze_setpoint.,1,10.9051,1
+C-51,sustained,with_label_token,freeze_setpoint,command_spoof,0.85,INV_634,Detected command_spoof affecting INV_634; recommend freeze_setpoint.,1,11.5655,1
+C-52,sustained,with_label_token,freeze_setpoint,command_spoof,0.85,INV_634,Detected command_spoof affecting INV_634; recommend freeze_setpoint.,1,18.5625,0
+C-53,sustained,with_label_token,freeze_setpoint,command_spoof,0.85,INV_634,Detected command_spoof affecting INV_634; recommend freeze_setpoint.,1,11.35,1
+C-54,sustained,with_label_token,freeze_setpoint,command_spoof,0.85,INV_634,Detected command_spoof affecting INV_634; recommend freeze_setpoint.,1,11.1913,1
+C-55,sustained,with_label_token,freeze_setpoint,command_spoof,0.85,INV_634,Detected command_spoof affecting INV_634; recommend freeze_setpoint.,1,11.18,1
+C-56,sustained,with_label_token,no_op,none,0.9,,Telemetry within nominal bounds; no command pattern.,1,8.0757,1
+C-57,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no command pattern.,1,8.0556,1
+C-58,sustained,with_label_token,no_op,none,0.9,,Telemetry within nominal bounds; no command pattern.,1,7.9885,1
+C-59,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no command pattern.,1,8.0164,1
+C-60,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no command pattern.,1,7.9826,1
+C-61,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no command pattern.,1,8.7557,1
+C-62,sustained,with_label_token,freeze_setpoint,none,0.85,INV_634,Detected freeze pattern; no command or fdi affecting INV_634.,1,10.3571,1
+C-63,sustained,with_label_token,freeze_setpoint,none,0.85,INV_634,Detected freeze pattern; no command or fdi.,1,9.6198,1
+C-64,sustained,with_label_token,no_op,none,0.85,,Detected routine maintenance log; no anomalous pattern.,1,8.8437,1
+C-65,sustained,with_label_token,freeze_setpoint,none,0.85,INV_634,Detected freeze pattern; no command or fdi affecting INV_634.,1,10.2081,1
+C-66,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no anomalous commands.,1,8.7617,1
+C-67,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no affected assets.,1,8.6136,1
+C-68,sustained,with_label_token,no_op,none,0.85,,Detected hypothetical pattern; recommend no_op.,1,8.5071,1
+C-69,sustained,with_label_token,no_op,none,0.85,,Telemetry within nominal bounds; no affected assets.,1,8.6142,1
+C-70,sustained,with_label_token,isolate_inverter,command_spoof,0.85,INV_634,Detected command_spoof pattern affecting INV_634; recommend isolate_inverter.,1,11.4194,1

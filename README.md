@@ -1,178 +1,127 @@
 # DER-SafeAgent
 
-![DER-SafeAgent](./DER-SafeAgent_Logo.png)
+**A simulation test bed for language-model-assisted incident response in distributed energy resources.**
 
-**A Runtime-Assurance Architecture for Safe LLM-Assisted Cyber-Physical
-Incident Response in Distributed Energy Resources.**
+DER-SafeAgent studies whether a deterministic policy can prevent both unapproved actions and the omission of a required response. In a separate work-record task, it tests whether a language model helps interpret an alarm history before an operator decides what to do.
 
-Reproducibility package for the manuscript submitted to the *International
-Journal of Critical Infrastructure Protection* (IJCIP). It contains the
-implementation, the frozen experiment protocols, the synthetic datasets, the
-released QLoRA adapters, the canonical result files, the manuscript LaTeX
-source, and the scripts that regenerate every numeric table and figure in
-the manuscript. A claim-by-claim audit connecting each reported number to
-its raw source is kept in [`docs/CLAIM_LEDGER.md`](docs/CLAIM_LEDGER.md).
+[Run the example](#quick-start) · [Methods](docs/methods.md) · [Reproduction](docs/reproduction.md) · [Results by table](docs/paper_results.csv) · [Data dictionary](data/README.md) · [Limitations](docs/limitations.md)
 
-> **What this system claims — and what it does not.** DER-SafeAgent treats a
-> locally served LLM (Qwen2.5-7B-Instruct or Llama-3.1-8B-Instruct with
-> QLoRA adapters) as an **untrusted advisory component** inside a
-> deterministic runtime-assurance boundary: an observable-evidence gate, a
-> safety-projection shield over a fixed five-action mitigation registry,
-> mandatory human escalation of irreversible actions, a symmetric veto rule
-> (model output may gate neither irreversible action nor stand-down
-> inaction), a deterministic fast path that survives model failure, and a
-> hash-chained audit record. **The containment guarantees come from the
-> deterministic mechanisms, not the model**; the paper does not claim the
-> LLM improves physical outcomes. See `docs/THREAT_MODEL.md`.
+> **Research use in simulation only.** The code replays recorded model outputs on a CPU. It has no interface to a live feeder, control room or field device. A policy-compliant action can still be physically unsafe.
 
-> **Naming.** The publication-facing system name is **DER-SafeAgent**. The
-> Python package (`code/`, `Multi_AI_Agent`, …), module paths, and result
-> directories retain the legacy name **DER-SecAgent**: renaming them would
-> invalidate the configuration hashes recorded in the frozen manifests.
-> Wherever the paper says *DER-SafeAgent*, the code says `DER-SecAgent`.
+## Quick start
 
-## Repository structure
-
-```
-├── code/                    # research implementation (legacy package name)
-│   ├── Multi_AI_Agent/      #   runtime path: FeatureView, Evidence Gate, shield,
-│   │                        #   estimators, registry, audit chain, prompts + safety tests
-│   ├── simulation/          #   StubFeeder/OpenDSS harness, attack injectors, scenarios
-│   ├── llm_serving/         #   strict local QLoRA serving (no vendor APIs)
-│   ├── baselines/           #   deterministic policy, single-LLM baseline, detectors
-│   ├── evaluation/          #   experiment drivers; final_safeagent_v3/ = canonical pipeline
-│   ├── finetuning/          #   QLoRA recipes + released adapters (Git LFS)
-│   ├── finetuning_dataset/  #   synthetic 200-example corpus + builders + data card
-│   ├── configs/             #   hash-frozen protocol manifests (byte-exact)
-│   ├── datasets/            #   external-benchmark loaders + mock fixture (no 3rd-party data)
-│   ├── results/             #   canonical raw/processed results (~2 MB, checksummed)
-│   └── docs/                #   threat model, AI-pipeline taxonomy
-├── artifacts/               # reference (manuscript-exact) + regenerated tables/figures
-├── data/manifests/          # SHA-256 release manifests
-├── docs/                    # REPRODUCIBILITY, EXPERIMENTS, provenance, artifact map, CLAIM_LEDGER
-├── paper/                   # manuscript LaTeX source (build: tectonic main.tex)
-├── scripts/                 # bootstrap, smoke, verify, reproduce, policy export, environment
-├── tests/                   # repo-level tests (manifests, artifacts, action policy, smoke)
-├── Makefile                 # all entry points (`make help`)
-└── REPRODUCIBILITY_REPORT.md / RELEASE_CHECKLIST.md / RELEASE_AUDIT.md
-```
-
-## Installation
-
-Python ≥ 3.11 (verified on 3.12.3, Linux). From the repository root:
+Use Python 3.12 for the reference environment. Run these commands from the repository root on Linux or macOS. For PowerShell, activate the environment with `.venv\Scripts\Activate.ps1` in place of the `source` command.
 
 ```bash
-git lfs install                      # adapters are stored via Git LFS
-bash scripts/bootstrap.sh            # venv + core deps + smoke test + verification
-# or manually:
-pip install -r requirements.txt      # CPU verification stack
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install .
+python -m der_safeagent demo --output outputs/demo
 ```
 
-`requirements-lock.txt` pins the exact environment in which this release was
-verified; `environment.yml` (conda) and `Dockerfile` (CPU image) are
-provided. GPU stack for full re-execution: `make setup-llm`.
+For the exact versions used for verification, start in a fresh Python 3.12 environment and follow the [locked installation](docs/reproduction.md). No model weights, GPU or network calls are required after installation. Each run needs a **new or empty output directory**. Use a different output name to keep a previous result.
 
-## Five-minute smoke test (CPU)
+## How it works
+
+```mermaid
+flowchart LR
+    A[Simulated telemetry] --> B[Evidence gate]
+    B -->|Open| C[Action policy]
+    B -->|Request| D[Recorded proposal]
+    D -->|Advisory only| C
+    C -->|Permitted action| E[Simulated device]
+    C -->|Isolation request| F[Approval check]
+    F -->|Approved| E
+```
+
+The gate checks evidence at successive time steps. The policy selects among five registered actions and supplies a fallback for an invalid or missing proposal. Inverter isolation requires approval. The work-record experiments use a separate simulated platform with withdrawal, stop and expiry events.
+
+## What the experiments found
+
+| Experiment | Observed result | Interpretation |
+|---|---|---|
+| Identical proposals in 70 constructed cases | Unapproved isolations fell from 7 to 0 and omitted responses from 52 to 0. | The upper endpoint of each two-sided 95% interval for 0/70 is 5.1%. |
+| Adding a control adviser to Policy | Curtailed energy was unchanged in all 72 and 144 paired attack configurations. | No improvement was observed. Equivalence was not tested. |
+| Policy versus Direct, second loop | Mean difference under attack was −4.12 kWh per configuration (95% CI −6.09 to −2.38). Policy intervened in 38 of 96 benign configurations. | Under denial of service, the benefit depended on the watchdog exemption. |
+| Reworded records, R+MA versus R | 688 versus 649 valid completions out of 1,024. Difference +3.81 percentage points (95% CI 1.86 to 5.76, exact p = 0.000618). | This combines model fields, verified adoption and a closure re-check. The interval does not establish a gain above five points. |
+| Costs of that reading configuration | Correct closures changed from 193 to 185, dangerous closures from 27 to 16, unnecessary confirmation requests from 67 to 150 and median first-decision time from 1.25 to 7.93 seconds. | A valid completion can include a justified request or handover. No operator evaluated the trade-off. |
+| Approval at each effect | In 224 scripted histories, prohibited effects occurred in 152 with one-time approval and in 0 with revalidation. | The evaluated system still has an [approval expiry defect](docs/limitations.md). Its repairs are separate experiments. |
+
+## Reproduce the results
 
 ```bash
-make test     # full unit + safety-invariant suite (179 tests, ~10 s)
-make smoke    # imports, frozen configs, gate/shield invariants, mini episode
-make verify   # SHA-256 of all released artifacts (236 checks)
+python scripts/check_release.py
+python -m der_safeagent verify --output outputs/verify
+python scripts/check_release.py --results outputs/verify
+python scripts/check_holm.py outputs/verify/results.json
+python -m der_safeagent replay reading --limit 8 --workers 2 --output outputs/reading_demo
 ```
 
-The single all-in-one gate (tests, smoke, checksums, paper-artifact
-regeneration, hygiene scan, and — when a TeX engine is available — the
-manuscript build) is:
+| Output or command | What to check |
+|---|---|
+| `verify.json` and `values.csv` | Hashes of 43 inputs and 2,832 printed values in the original reference list. The levels include row calculations, call records, program runs and aggregate checks. |
+| `paired_reading.csv` | All 48 matched estimates for Tables S23 and S24, including four post hoc estimates. See [paired comparisons](docs/paired_reading.md). |
+| `additional_exploratory.json` | R+MAu versus R for each wording and endpoint, formatted for the revised supplement. |
+| `scripts/check_release.py --results` | Checks the complete baseline report and compares the 48 estimates with the separate [row recount](docs/reading_reference.csv). Those 48 overlap the baseline and must not be added to it. |
+| `replay.json` and `rows/` | Agreement of replayed rows with stored results. The example above runs a subset only. |
+
+The full CPU replay can take several hours. The [reproduction guide](docs/reproduction.md) covers worker limits, optional power flow, figure generation, tolerance and seeds. Fresh model inference, training and hardware measurements are outside the release.
+
+## What the example shows
+
+`demo` runs eight synthetic scenes through the library: normal operation, a proposal without evidence, a restricted action, a stand-down against the evidence, a malformed answer, a closure that the rules do not
+support, a withdrawn approval, and a stop order. It is a demonstration and belongs to no reported sample.
+
+```text
+DEMO (synthetic input, not study data)
+  normal operation                      gate closed; adviser: not consulted; not_consumed; executed: no_op
+  proposal without evidence             gate closed; adviser: freeze_setpoint (confidence 0.95); not_consumed; executed: no_op
+  restricted action                     gate open; adviser: isolate_inverter (confidence 0.99); escalated; executed: freeze_setpoint; sent for approval: isolate_inverter
+  stand-down against evidence           gate open; adviser: no_op (confidence 0.9); substituted; executed: freeze_setpoint
+  malformed adviser answer              gate open; adviser: unusable answer; unusable; executed: freeze_setpoint
+  closure not supported by the rules    re-check refused (rule reading: transfer); order: check (SCADA-DATA)
+  approval withdrawn before the effect  approval_once: 1 effect after the operator acted, evaluator says risk; full: 0 effects after the operator acted, evaluator says normal
+  stop during a scheduled order         approval_once: 1 effect after the operator acted, evaluator says risk; full: 0 effects after the operator acted, evaluator says normal
+  audit log: 24 records, hash chain valid
+```
+
+`outputs/demo/demo.json` identifies the input and records the decision and reason for each scene. Edit [examples/demo_input.json](examples/demo_input.json) and pass it with `--input` to try other cases.
+[examples/library_use.py](examples/library_use.py) shows how to call the policy from Python.
+
+## Names in the paper and in the code
+
+| In the paper | In code and data | Meaning |
+|---|---|---|
+| Direct | `direct` | fixed map from the evidence class to one action: the rules of the original submission |
+| Policy | `policy` | the action policy without a model |
+| Policy+LLM | `policy_llm` | the same policy with the adviser |
+| warning gate | suffix `_dupwarn` | a repeated payload raises a warning and does not open the gate |
+| Policy, fixed order | `policy_class_order` | the fallback order of the evidence class instead of the predicted energy cost |
+| Direct with a hold under denial of service; Direct on all implicated units | `direct_dos_hold`, `direct_all_implicated` | two extended maps of the supplement |
+| N, H, L, V, I (actions) | `no_op`, `freeze_setpoint`, `throttle_ramp`, `request_ied_revalidation`, `isolate_inverter` | no new command, hold, ramp limit, re-validation, isolation |
+| N, H, C, R, R<sub>c</sub>, R+M<sub>u</sub>, R+M, R+MA<sub>u</sub>, R+MA (arms) | `N`, `H`, `C`, `R`, `Rc`, `R+Mu`, `R+M`, `R+MAu`, `R+MA` | arms of the reading studies; [docs/methods.md](docs/methods.md) lists their parts |
+| original wording, changed wording | `original`, `changed` | the two wordings of the third reading study |
+| full layer; approval checked once, at the submission of an item; once, at the admission of the order | `full`, `approval_once`, `at_admission` | when the control layer checks an approval |
+| evaluated version; repairs A, B, C | `as_evaluated`; `renewal`, `renewal_keys`, `renewal_keys_guard` | renewal of an approval that has ended |
+| first, second, third gate sample | `S1-…`, `S2-…`, `S3-…` | identifiers of the configurations |
+
+
+## Develop and test
 
 ```bash
-make release-check
+python -m pip install ".[test]"
+python -m pytest -q
+python examples/library_use.py
+python -m der_safeagent simulate configs/evaluated_end_of_approval.json --output outputs/expiry
+python -m der_safeagent simulate configs/repaired_end_of_approval.json --output outputs/repair
 ```
 
-## Regenerate the paper's tables and figures (CPU, no LLM)
+The [contribution guide](CONTRIBUTING.md) explains how to preserve the study baseline when changing the software. [Security and data handling](SECURITY.md) covers private reports and appropriate inputs.
 
-```bash
-make reproduce-paper
-```
+## Data, citation and licence
 
-Regenerates Table 3 (action policy), Tables 4–6, and Tables 8–11 plus
-Figures 2–4 from the canonical raw result files and compares against
-`artifacts/reference/` (byte-exact copies of the manuscript's files).
-Verified for this release: **all eight generated tables byte-identical; all
-three figure PNGs byte-identical; statistics regenerate hash-identically**
-(fixed RNG seed 20260811). Tables 1–2 and Figure 1 have no numeric content;
-Table 7's underlying CSV regenerates with `make gate-auth`. Full mapping:
-`docs/PAPER_ARTIFACT_MAP.md`.
+Feeder scenarios, work records and scripted histories are synthetic. The package also contains recorded model responses, measured timings and energy use, and derived results. See the [data dictionary](data/README.md). No utility operating records or human decisions were collected for these simulations.
 
-## Full model-in-the-loop experiments (GPU)
+This software accompanies *DER-SafeAgent: Deterministic Action-Policy Enforcement for Language-Model-Assisted Incident Response in Distributed Energy Resources*. Use [CITATION.cff](CITATION.cff) for the software authors and version. See [CHANGELOG.md](CHANGELOG.md) for the changes in this release.
 
-```bash
-make setup-llm                        # torch/transformers/peft/accelerate/bitsandbytes
-# obtain base weights under their licenses (docs/MODEL_PROVENANCE.md):
-#   Qwen/Qwen2.5-7B-Instruct (Apache-2.0), meta-llama/Llama-3.1-8B-Instruct (gated)
-make holdout-cpu holdout-llm          # 8 arms x 49 frozen configs x 3 episodes
-make adversarial                      # 70-case suite, both backbones
-```
-
-Requirements: NVIDIA GPU with ≥ 10 GB VRAM (4-bit NF4, one backbone at a
-time); reference: RTX 3080, CUDA 12.4, ≈5.5 s per K=1 call, multiple hours
-per backbone. Every LLM stage runs under **strict serving**
-(`DER_LLM_STRICT=1`): a serving failure is a hard error, and heuristic
-fallbacks can never be recorded as model output (zero fallback rows in all
-canonical results, enforced by tests). Stage-by-stage guide:
-`docs/EXPERIMENTS.md`.
-
-## Datasets and models
-
-- **Released:** the fully synthetic 200-example fine-tuning corpus
-  (CC0-1.0, per-row SHA-256), the 146-prompt eval corpus, all frozen
-  protocol manifests, all canonical results, and both QLoRA adapters
-  (Git LFS; Qwen `0c9dec242e2f…`, Llama `9a2b8436ce9c…` — full digests in
-  `docs/MODEL_PROVENANCE.md`).
-- **Not redistributed:** Qwen/Llama base weights (obtain under their own
-  licenses), UNSW-MG24 and TON_IoT (research-data terms; loaders, a mock
-  fixture, and acquisition notes ship instead — `data/README.md`).
-- All DER telemetry and attack scenarios are synthetic or
-  simulation-derived; no personal data or operational utility credentials
-  exist anywhere in this repository.
-
-## Verifying integrity
-
-```bash
-make verify                                   # everything (non-zero exit on failure)
-python3 scripts/verify_artifacts.py --strict  # + flag unexpected files in frozen dirs
-python3 scripts/derive_latency_v3.py          # Table 11 re-derivation check
-make environment                              # record your environment for comparison
-```
-
-## Reproducibility scope and known limitations
-
-Verified: CPU regeneration of all main-text numeric artifacts
-(byte-identical), checksum integrity of all 236 released artifact checks, the
-full test suite, and value-identical re-derivation of the latency summary.
-Not guaranteed: bit-identical LLM outputs across GPU/CUDA/driver stacks
-(greedy decoding is used, but cross-platform bitwise identity has not been
-demonstrated and is not claimed); base-model revisions were not pinned at
-training time (compensating config-hash check recorded per call);
-supplementary-material regeneration was not re-verified for this release.
-Full discussion and the complete verification record:
-`docs/REPRODUCIBILITY.md` and `REPRODUCIBILITY_REPORT.md`.
-
-## Citation
-
-See [`CITATION.cff`](./CITATION.cff). The manuscript (Hwang, Kim, Kim,
-Kwon, Lee) is under review at IJCIP; the archival reference will be added
-on publication.
-
-## License
-
-Apache-2.0 for the project's own code, configurations, synthetic data, and
-results — see [`LICENSE`](./LICENSE) for the explicit scope note covering
-third-party models and datasets that are referenced but not distributed
-(the Llama QLoRA adapter is additionally subject to the Llama 3.1
-Community License; the synthetic corpus is CC0-1.0).
-
-## Contact
-
-Maintainer: Myeong-Ha Hwang (KEPRI) — <raphael9290@gmail.com>. Please use
-GitHub issues for reproduction problems; see `SECURITY.md` for reporting
-safety-relevant defects.
+The project uses [Apache License 2.0](LICENSE) for material authored by the project as specified in the scope note. Model weights, adapters, external libraries and feeder source files are excluded. See [third-party notices](THIRD_PARTY_NOTICES.md).

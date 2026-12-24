@@ -1,0 +1,14 @@
+{
+  "kind": "closed_loop",
+  "note": "Forged commands to the storage unit. The adviser answer is fixed here; it asks for an isolation, which is sent for approval and never executed without one.",
+  "configuration": "S2-0010",
+  "arms": [
+    "policy",
+    "policy_llm"
+  ],
+  "command_policy": "failed_only",
+  "adviser_answer": {
+    "action": "isolate_inverter",
+    "latency_s": 9.1
+  }
+}

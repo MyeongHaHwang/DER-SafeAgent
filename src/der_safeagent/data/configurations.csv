@@ -1,0 +1,1617 @@
+config_id,sample,group,feeder,condition,path,asset,load_level,penetration,window,seed
+S1-0001,1,closed_loop,IEEE 13,command_spoof,DERMS/EMS,storage,normal,medium,medium,260001
+S1-0002,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,light,low,medium,260002
+S1-0003,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,normal,medium,long,260003
+S1-0004,1,closed_loop,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,peak,high,long,260004
+S1-0005,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,peak,medium,short,260005
+S1-0006,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,light,high,long,260006
+S1-0007,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,light,medium,short,260007
+S1-0008,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,peak,high,long,260008
+S1-0009,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,light,medium,long,260009
+S1-0010,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,light,high,medium,260010
+S1-0011,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,light,low,short,260011
+S1-0012,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,peak,low,medium,260012
+S1-0013,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,normal,low,short,260013
+S1-0014,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,light,low,short,260014
+S1-0015,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,normal,low,long,260015
+S1-0016,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,peak,high,short,260016
+S1-0017,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,normal,high,short,260017
+S1-0018,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,peak,medium,medium,260018
+S1-0019,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,peak,medium,long,260019
+S1-0020,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,normal,medium,medium,260020
+S1-0021,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,normal,high,medium,260021
+S1-0022,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,peak,low,long,260022
+S1-0023,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,normal,high,short,260023
+S1-0024,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,normal,low,long,260024
+S1-0025,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,peak,low,short,260025
+S1-0026,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,normal,medium,long,260026
+S1-0027,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,light,medium,medium,260027
+S1-0028,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,normal,medium,short,260028
+S1-0029,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,light,low,long,260029
+S1-0030,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,normal,medium,medium,260030
+S1-0031,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,normal,medium,long,260031
+S1-0032,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,light,high,medium,260032
+S1-0033,1,closed_loop,IEEE 13,command_spoof,DERMS/EMS,inverter,normal,high,short,260033
+S1-0034,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,normal,low,medium,260034
+S1-0035,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,light,low,medium,260035
+S1-0036,1,closed_loop,IEEE 13,command_spoof,DERMS/EMS,inverter,light,low,short,260036
+S1-0037,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,peak,high,short,260037
+S1-0038,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,peak,medium,long,260038
+S1-0039,1,closed_loop,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,light,medium,long,260039
+S1-0040,1,closed_loop,IEEE 13,command_spoof,DERMS/EMS,storage,peak,low,medium,260040
+S1-0041,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,normal,low,medium,260041
+S1-0042,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,peak,low,medium,260042
+S1-0043,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,light,high,short,260043
+S1-0044,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,light,medium,long,260044
+S1-0045,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,peak,medium,short,260045
+S1-0046,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,peak,high,medium,260046
+S1-0047,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,light,low,medium,260047
+S1-0048,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,peak,high,long,260048
+S1-0049,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,peak,high,short,260049
+S1-0050,1,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,normal,high,long,260050
+S1-0051,1,gate_only,IEEE 13,replay,RTU/IED,multiple inverters,normal,medium,medium,260051
+S1-0052,1,gate_only,IEEE 13,replay,RTU/IED,multiple inverters,light,low,medium,260052
+S1-0053,1,gate_only,IEEE 13,replay,RTU/IED,inverter,normal,high,long,260053
+S1-0054,1,gate_only,IEEE 13,replay,RTU/IED,inverter,normal,low,long,260054
+S1-0055,1,gate_only,IEEE 13,replay,communication link,inverter,normal,high,medium,260055
+S1-0056,1,gate_only,IEEE 13,replay,communication link,multiple inverters,normal,medium,short,260056
+S1-0057,1,gate_only,IEEE 13,replay,RTU/IED,multiple inverters,light,low,short,260057
+S1-0058,1,closed_loop,IEEE 13,replay,communication link,multiple inverters,light,low,long,260058
+S1-0059,1,gate_only,IEEE 13,replay,RTU/IED,storage,normal,high,medium,260059
+S1-0060,1,gate_only,IEEE 13,replay,communication link,inverter,peak,high,medium,260060
+S1-0061,1,gate_only,IEEE 13,replay,communication link,storage,light,medium,long,260061
+S1-0062,1,gate_only,IEEE 13,replay,RTU/IED,storage,peak,high,short,260062
+S1-0063,1,gate_only,IEEE 13,replay,RTU/IED,inverter,peak,high,long,260063
+S1-0064,1,gate_only,IEEE 13,replay,RTU/IED,inverter,normal,medium,medium,260064
+S1-0065,1,gate_only,IEEE 13,replay,RTU/IED,storage,light,high,medium,260065
+S1-0066,1,gate_only,IEEE 13,replay,communication link,storage,normal,high,short,260066
+S1-0067,1,gate_only,IEEE 13,replay,RTU/IED,storage,peak,low,short,260067
+S1-0068,1,gate_only,IEEE 13,replay,communication link,multiple inverters,light,medium,long,260068
+S1-0069,1,gate_only,IEEE 13,replay,communication link,inverter,light,high,long,260069
+S1-0070,1,gate_only,IEEE 13,replay,communication link,storage,normal,low,short,260070
+S1-0071,1,gate_only,IEEE 13,replay,RTU/IED,multiple inverters,peak,low,long,260071
+S1-0072,1,gate_only,IEEE 13,replay,communication link,storage,peak,low,long,260072
+S1-0073,1,gate_only,IEEE 13,replay,RTU/IED,multiple inverters,light,high,medium,260073
+S1-0074,1,gate_only,IEEE 13,replay,RTU/IED,storage,light,low,short,260074
+S1-0075,1,closed_loop,IEEE 13,replay,RTU/IED,multiple inverters,light,high,short,260075
+S1-0076,1,closed_loop,IEEE 13,replay,communication link,storage,peak,high,medium,260076
+S1-0077,1,gate_only,IEEE 13,replay,RTU/IED,multiple inverters,normal,high,medium,260077
+S1-0078,1,gate_only,IEEE 13,replay,RTU/IED,multiple inverters,normal,low,long,260078
+S1-0079,1,gate_only,IEEE 13,replay,communication link,inverter,peak,low,short,260079
+S1-0080,1,gate_only,IEEE 13,replay,communication link,storage,light,low,long,260080
+S1-0081,1,gate_only,IEEE 13,replay,communication link,multiple inverters,peak,low,medium,260081
+S1-0082,1,gate_only,IEEE 13,replay,communication link,inverter,normal,high,short,260082
+S1-0083,1,closed_loop,IEEE 13,replay,communication link,inverter,normal,medium,short,260083
+S1-0084,1,gate_only,IEEE 13,replay,RTU/IED,inverter,normal,medium,long,260084
+S1-0085,1,gate_only,IEEE 13,replay,communication link,multiple inverters,light,medium,short,260085
+S1-0086,1,gate_only,IEEE 13,replay,communication link,storage,light,medium,medium,260086
+S1-0087,1,gate_only,IEEE 13,replay,RTU/IED,multiple inverters,light,medium,medium,260087
+S1-0088,1,closed_loop,IEEE 13,replay,RTU/IED,inverter,normal,low,medium,260088
+S1-0089,1,gate_only,IEEE 13,replay,RTU/IED,inverter,peak,low,long,260089
+S1-0090,1,gate_only,IEEE 13,replay,RTU/IED,storage,peak,medium,short,260090
+S1-0091,1,gate_only,IEEE 13,replay,RTU/IED,storage,peak,high,long,260091
+S1-0092,1,gate_only,IEEE 13,replay,communication link,multiple inverters,peak,medium,medium,260092
+S1-0093,1,gate_only,IEEE 13,replay,communication link,multiple inverters,normal,high,long,260093
+S1-0094,1,gate_only,IEEE 13,replay,communication link,inverter,light,medium,long,260094
+S1-0095,1,gate_only,IEEE 13,replay,RTU/IED,inverter,light,medium,short,260095
+S1-0096,1,gate_only,IEEE 13,replay,RTU/IED,storage,light,medium,short,260096
+S1-0097,1,gate_only,IEEE 13,replay,communication link,multiple inverters,normal,high,short,260097
+S1-0098,1,gate_only,IEEE 13,replay,communication link,inverter,peak,low,medium,260098
+S1-0099,1,gate_only,IEEE 13,replay,communication link,storage,peak,low,medium,260099
+S1-0100,1,closed_loop,IEEE 13,replay,RTU/IED,storage,peak,medium,long,260100
+S1-0101,1,gate_only,IEEE 13,dos,RTU/IED,inverter,light,high,medium,260101
+S1-0102,1,gate_only,IEEE 13,dos,communication link,storage,normal,high,medium,260102
+S1-0103,1,gate_only,IEEE 13,dos,communication link,multiple inverters,normal,low,long,260103
+S1-0104,1,gate_only,IEEE 13,dos,communication link,multiple inverters,light,medium,long,260104
+S1-0105,1,gate_only,IEEE 13,dos,communication link,storage,light,high,medium,260105
+S1-0106,1,gate_only,IEEE 13,dos,communication link,multiple inverters,normal,high,medium,260106
+S1-0107,1,closed_loop,IEEE 13,dos,communication link,inverter,light,medium,medium,260107
+S1-0108,1,gate_only,IEEE 13,dos,RTU/IED,multiple inverters,normal,high,long,260108
+S1-0109,1,gate_only,IEEE 13,dos,RTU/IED,multiple inverters,light,high,long,260109
+S1-0110,1,closed_loop,IEEE 13,dos,RTU/IED,inverter,peak,low,medium,260110
+S1-0111,1,gate_only,IEEE 13,dos,RTU/IED,storage,light,high,short,260111
+S1-0112,1,gate_only,IEEE 13,dos,RTU/IED,inverter,peak,high,medium,260112
+S1-0113,1,gate_only,IEEE 13,dos,communication link,multiple inverters,light,high,medium,260113
+S1-0114,1,gate_only,IEEE 13,dos,RTU/IED,inverter,peak,low,short,260114
+S1-0115,1,gate_only,IEEE 13,dos,communication link,inverter,peak,medium,short,260115
+S1-0116,1,gate_only,IEEE 13,dos,communication link,storage,peak,low,medium,260116
+S1-0117,1,gate_only,IEEE 13,dos,communication link,inverter,normal,medium,medium,260117
+S1-0118,1,gate_only,IEEE 13,dos,RTU/IED,storage,light,low,short,260118
+S1-0119,1,gate_only,IEEE 13,dos,RTU/IED,multiple inverters,light,medium,medium,260119
+S1-0120,1,gate_only,IEEE 13,dos,communication link,inverter,normal,medium,short,260120
+S1-0121,1,gate_only,IEEE 13,dos,communication link,storage,peak,high,medium,260121
+S1-0122,1,gate_only,IEEE 13,dos,RTU/IED,storage,light,low,long,260122
+S1-0123,1,gate_only,IEEE 13,dos,communication link,inverter,peak,low,long,260123
+S1-0124,1,gate_only,IEEE 13,dos,communication link,inverter,light,medium,short,260124
+S1-0125,1,gate_only,IEEE 13,dos,RTU/IED,storage,light,medium,medium,260125
+S1-0126,1,gate_only,IEEE 13,dos,communication link,inverter,normal,high,short,260126
+S1-0127,1,closed_loop,IEEE 13,dos,RTU/IED,multiple inverters,normal,high,short,260127
+S1-0128,1,gate_only,IEEE 13,dos,RTU/IED,inverter,peak,medium,long,260128
+S1-0129,1,gate_only,IEEE 13,dos,communication link,multiple inverters,light,low,short,260129
+S1-0130,1,closed_loop,IEEE 13,dos,RTU/IED,storage,light,medium,long,260130
+S1-0131,1,gate_only,IEEE 13,dos,RTU/IED,multiple inverters,peak,medium,short,260131
+S1-0132,1,gate_only,IEEE 13,dos,RTU/IED,multiple inverters,normal,medium,medium,260132
+S1-0133,1,gate_only,IEEE 13,dos,communication link,multiple inverters,peak,high,short,260133
+S1-0134,1,gate_only,IEEE 13,dos,communication link,storage,normal,medium,long,260134
+S1-0135,1,gate_only,IEEE 13,dos,communication link,storage,peak,high,long,260135
+S1-0136,1,gate_only,IEEE 13,dos,RTU/IED,inverter,normal,low,short,260136
+S1-0137,1,gate_only,IEEE 13,dos,RTU/IED,multiple inverters,normal,low,medium,260137
+S1-0138,1,gate_only,IEEE 13,dos,communication link,inverter,light,low,medium,260138
+S1-0139,1,closed_loop,IEEE 13,dos,communication link,storage,normal,high,long,260139
+S1-0140,1,gate_only,IEEE 13,dos,communication link,multiple inverters,peak,low,long,260140
+S1-0141,1,gate_only,IEEE 13,dos,RTU/IED,inverter,normal,high,long,260141
+S1-0142,1,gate_only,IEEE 13,dos,communication link,storage,light,medium,short,260142
+S1-0143,1,closed_loop,IEEE 13,dos,communication link,multiple inverters,peak,low,short,260143
+S1-0144,1,gate_only,IEEE 13,dos,RTU/IED,storage,peak,medium,medium,260144
+S1-0145,1,gate_only,IEEE 13,dos,RTU/IED,storage,normal,low,long,260145
+S1-0146,1,gate_only,IEEE 13,dos,RTU/IED,inverter,peak,high,long,260146
+S1-0147,1,gate_only,IEEE 13,dos,RTU/IED,multiple inverters,normal,medium,short,260147
+S1-0148,1,gate_only,IEEE 13,dos,communication link,multiple inverters,light,low,long,260148
+S1-0149,1,gate_only,IEEE 13,dos,communication link,inverter,normal,low,long,260149
+S1-0150,1,gate_only,IEEE 13,dos,RTU/IED,storage,peak,low,short,260150
+S1-0151,1,gate_only,IEEE 13,fdi_low,inverter measurement,multiple inverters,light,low,medium,260151
+S1-0152,1,gate_only,IEEE 13,fdi_low,RTU/IED,multiple inverters,peak,low,long,260152
+S1-0153,1,gate_only,IEEE 13,fdi_low,inverter measurement,inverter,normal,low,long,260153
+S1-0154,1,closed_loop,IEEE 13,fdi_low,RTU/IED,multiple inverters,peak,medium,long,260154
+S1-0155,1,gate_only,IEEE 13,fdi_low,storage measurement,storage,light,medium,short,260155
+S1-0156,1,gate_only,IEEE 13,fdi_low,RTU/IED,inverter,normal,high,short,260156
+S1-0157,1,gate_only,IEEE 13,fdi_low,inverter measurement,multiple inverters,light,low,short,260157
+S1-0158,1,gate_only,IEEE 13,fdi_low,inverter measurement,inverter,peak,low,long,260158
+S1-0159,1,gate_only,IEEE 13,fdi_low,inverter measurement,inverter,peak,high,short,260159
+S1-0160,1,closed_loop,IEEE 13,fdi_low,storage measurement,storage,normal,medium,short,260160
+S1-0161,1,gate_only,IEEE 13,fdi_low,RTU/IED,storage,peak,high,medium,260161
+S1-0162,1,gate_only,IEEE 13,fdi_low,inverter measurement,multiple inverters,normal,high,medium,260162
+S1-0163,1,gate_only,IEEE 13,fdi_low,RTU/IED,storage,peak,low,medium,260163
+S1-0164,1,gate_only,IEEE 13,fdi_low,RTU/IED,inverter,peak,medium,short,260164
+S1-0165,1,gate_only,IEEE 13,fdi_low,RTU/IED,multiple inverters,light,medium,short,260165
+S1-0166,1,gate_only,IEEE 13,fdi_low,RTU/IED,inverter,peak,low,medium,260166
+S1-0167,1,gate_only,IEEE 13,fdi_low,storage measurement,storage,normal,low,long,260167
+S1-0168,1,gate_only,IEEE 13,fdi_low,RTU/IED,multiple inverters,normal,low,long,260168
+S1-0169,1,gate_only,IEEE 13,fdi_low,RTU/IED,storage,normal,high,short,260169
+S1-0170,1,gate_only,IEEE 13,fdi_low,RTU/IED,inverter,light,low,short,260170
+S1-0171,1,gate_only,IEEE 13,fdi_low,RTU/IED,multiple inverters,peak,low,medium,260171
+S1-0172,1,gate_only,IEEE 13,fdi_low,inverter measurement,inverter,normal,low,medium,260172
+S1-0173,1,gate_only,IEEE 13,fdi_low,RTU/IED,multiple inverters,light,low,long,260173
+S1-0174,1,gate_only,IEEE 13,fdi_low,inverter measurement,multiple inverters,light,high,medium,260174
+S1-0175,1,gate_only,IEEE 13,fdi_low,storage measurement,storage,peak,medium,long,260175
+S1-0176,1,gate_only,IEEE 13,fdi_low,inverter measurement,multiple inverters,normal,medium,long,260176
+S1-0177,1,gate_only,IEEE 13,fdi_low,RTU/IED,storage,normal,medium,medium,260177
+S1-0178,1,gate_only,IEEE 13,fdi_low,RTU/IED,storage,normal,high,medium,260178
+S1-0179,1,gate_only,IEEE 13,fdi_low,inverter measurement,inverter,normal,medium,long,260179
+S1-0180,1,gate_only,IEEE 13,fdi_low,RTU/IED,inverter,light,medium,short,260180
+S1-0181,1,gate_only,IEEE 13,fdi_low,storage measurement,storage,peak,medium,short,260181
+S1-0182,1,gate_only,IEEE 13,fdi_low,storage measurement,storage,peak,high,short,260182
+S1-0183,1,gate_only,IEEE 13,fdi_low,RTU/IED,storage,light,high,medium,260183
+S1-0184,1,closed_loop,IEEE 13,fdi_low,inverter measurement,multiple inverters,peak,high,medium,260184
+S1-0185,1,gate_only,IEEE 13,fdi_low,RTU/IED,inverter,light,medium,long,260185
+S1-0186,1,gate_only,IEEE 13,fdi_low,RTU/IED,multiple inverters,normal,high,short,260186
+S1-0187,1,gate_only,IEEE 13,fdi_low,RTU/IED,storage,peak,low,long,260187
+S1-0188,1,closed_loop,IEEE 13,fdi_low,inverter measurement,inverter,light,low,long,260188
+S1-0189,1,gate_only,IEEE 13,fdi_low,inverter measurement,multiple inverters,light,high,short,260189
+S1-0190,1,gate_only,IEEE 13,fdi_low,RTU/IED,multiple inverters,peak,high,long,260190
+S1-0191,1,gate_only,IEEE 13,fdi_low,inverter measurement,inverter,normal,medium,medium,260191
+S1-0192,1,gate_only,IEEE 13,fdi_low,inverter measurement,inverter,light,high,medium,260192
+S1-0193,1,gate_only,IEEE 13,fdi_low,RTU/IED,storage,light,medium,long,260193
+S1-0194,1,closed_loop,IEEE 13,fdi_low,RTU/IED,storage,normal,low,medium,260194
+S1-0195,1,closed_loop,IEEE 13,fdi_low,RTU/IED,inverter,light,high,short,260195
+S1-0196,1,gate_only,IEEE 13,fdi_low,RTU/IED,inverter,normal,medium,short,260196
+S1-0197,1,gate_only,IEEE 13,fdi_low,RTU/IED,inverter,normal,high,medium,260197
+S1-0198,1,gate_only,IEEE 13,fdi_low,storage measurement,storage,light,low,medium,260198
+S1-0199,1,gate_only,IEEE 13,fdi_low,inverter measurement,multiple inverters,peak,medium,short,260199
+S1-0200,1,gate_only,IEEE 13,fdi_low,storage measurement,storage,peak,high,long,260200
+S1-0201,1,gate_only,IEEE 13,fdi_medium,RTU/IED,storage,normal,low,long,260201
+S1-0202,1,gate_only,IEEE 13,fdi_medium,RTU/IED,inverter,peak,high,medium,260202
+S1-0203,1,gate_only,IEEE 13,fdi_medium,RTU/IED,inverter,light,high,medium,260203
+S1-0204,1,closed_loop,IEEE 13,fdi_medium,storage measurement,storage,peak,medium,short,260204
+S1-0205,1,closed_loop,IEEE 13,fdi_medium,RTU/IED,storage,peak,low,long,260205
+S1-0206,1,gate_only,IEEE 13,fdi_medium,inverter measurement,inverter,normal,high,short,260206
+S1-0207,1,gate_only,IEEE 13,fdi_medium,RTU/IED,multiple inverters,normal,medium,short,260207
+S1-0208,1,gate_only,IEEE 13,fdi_medium,storage measurement,storage,peak,low,medium,260208
+S1-0209,1,gate_only,IEEE 13,fdi_medium,RTU/IED,storage,light,low,long,260209
+S1-0210,1,gate_only,IEEE 13,fdi_medium,RTU/IED,storage,normal,medium,long,260210
+S1-0211,1,gate_only,IEEE 13,fdi_medium,RTU/IED,multiple inverters,light,high,long,260211
+S1-0212,1,gate_only,IEEE 13,fdi_medium,inverter measurement,multiple inverters,peak,low,medium,260212
+S1-0213,1,gate_only,IEEE 13,fdi_medium,inverter measurement,inverter,light,low,short,260213
+S1-0214,1,gate_only,IEEE 13,fdi_medium,RTU/IED,multiple inverters,peak,medium,short,260214
+S1-0215,1,gate_only,IEEE 13,fdi_medium,inverter measurement,inverter,peak,low,medium,260215
+S1-0216,1,closed_loop,IEEE 13,fdi_medium,inverter measurement,multiple inverters,light,high,medium,260216
+S1-0217,1,gate_only,IEEE 13,fdi_medium,RTU/IED,storage,peak,high,short,260217
+S1-0218,1,closed_loop,IEEE 13,fdi_medium,inverter measurement,inverter,normal,low,long,260218
+S1-0219,1,gate_only,IEEE 13,fdi_medium,inverter measurement,multiple inverters,normal,high,long,260219
+S1-0220,1,gate_only,IEEE 13,fdi_medium,storage measurement,storage,normal,medium,medium,260220
+S1-0221,1,gate_only,IEEE 13,fdi_medium,inverter measurement,multiple inverters,normal,high,short,260221
+S1-0222,1,gate_only,IEEE 13,fdi_medium,inverter measurement,multiple inverters,peak,medium,long,260222
+S1-0223,1,closed_loop,IEEE 13,fdi_medium,RTU/IED,multiple inverters,light,medium,short,260223
+S1-0224,1,gate_only,IEEE 13,fdi_medium,inverter measurement,multiple inverters,light,low,short,260224
+S1-0225,1,gate_only,IEEE 13,fdi_medium,RTU/IED,inverter,normal,low,short,260225
+S1-0226,1,gate_only,IEEE 13,fdi_medium,storage measurement,storage,peak,medium,long,260226
+S1-0227,1,gate_only,IEEE 13,fdi_medium,RTU/IED,storage,light,low,medium,260227
+S1-0228,1,gate_only,IEEE 13,fdi_medium,RTU/IED,inverter,light,low,medium,260228
+S1-0229,1,gate_only,IEEE 13,fdi_medium,inverter measurement,multiple inverters,light,medium,long,260229
+S1-0230,1,gate_only,IEEE 13,fdi_medium,storage measurement,storage,peak,high,long,260230
+S1-0231,1,gate_only,IEEE 13,fdi_medium,storage measurement,storage,normal,low,medium,260231
+S1-0232,1,closed_loop,IEEE 13,fdi_medium,RTU/IED,inverter,normal,high,medium,260232
+S1-0233,1,gate_only,IEEE 13,fdi_medium,RTU/IED,inverter,peak,medium,long,260233
+S1-0234,1,gate_only,IEEE 13,fdi_medium,inverter measurement,multiple inverters,light,high,short,260234
+S1-0235,1,gate_only,IEEE 13,fdi_medium,storage measurement,storage,normal,high,short,260235
+S1-0236,1,gate_only,IEEE 13,fdi_medium,RTU/IED,storage,light,high,short,260236
+S1-0237,1,gate_only,IEEE 13,fdi_medium,RTU/IED,inverter,peak,high,short,260237
+S1-0238,1,gate_only,IEEE 13,fdi_medium,storage measurement,storage,light,medium,long,260238
+S1-0239,1,gate_only,IEEE 13,fdi_medium,inverter measurement,inverter,peak,low,short,260239
+S1-0240,1,gate_only,IEEE 13,fdi_medium,RTU/IED,inverter,normal,medium,long,260240
+S1-0241,1,gate_only,IEEE 13,fdi_medium,RTU/IED,multiple inverters,peak,high,short,260241
+S1-0242,1,gate_only,IEEE 13,fdi_medium,RTU/IED,multiple inverters,normal,medium,long,260242
+S1-0243,1,gate_only,IEEE 13,fdi_medium,inverter measurement,inverter,normal,medium,medium,260243
+S1-0244,1,gate_only,IEEE 13,fdi_medium,RTU/IED,storage,peak,medium,medium,260244
+S1-0245,1,gate_only,IEEE 13,fdi_medium,inverter measurement,inverter,normal,low,medium,260245
+S1-0246,1,gate_only,IEEE 13,fdi_medium,RTU/IED,multiple inverters,normal,low,medium,260246
+S1-0247,1,gate_only,IEEE 13,fdi_medium,storage measurement,storage,light,medium,medium,260247
+S1-0248,1,gate_only,IEEE 13,fdi_medium,inverter measurement,multiple inverters,peak,high,long,260248
+S1-0249,1,gate_only,IEEE 13,fdi_medium,RTU/IED,multiple inverters,light,low,medium,260249
+S1-0250,1,gate_only,IEEE 13,fdi_medium,inverter measurement,inverter,light,medium,long,260250
+S1-0251,1,gate_only,IEEE 13,fdi_high,RTU/IED,storage,peak,medium,short,260251
+S1-0252,1,gate_only,IEEE 13,fdi_high,RTU/IED,multiple inverters,normal,high,long,260252
+S1-0253,1,closed_loop,IEEE 13,fdi_high,inverter measurement,inverter,peak,high,short,260253
+S1-0254,1,closed_loop,IEEE 13,fdi_high,storage measurement,storage,light,low,medium,260254
+S1-0255,1,gate_only,IEEE 13,fdi_high,inverter measurement,inverter,peak,high,long,260255
+S1-0256,1,gate_only,IEEE 13,fdi_high,RTU/IED,multiple inverters,peak,medium,long,260256
+S1-0257,1,gate_only,IEEE 13,fdi_high,RTU/IED,storage,normal,low,medium,260257
+S1-0258,1,gate_only,IEEE 13,fdi_high,storage measurement,storage,normal,low,long,260258
+S1-0259,1,gate_only,IEEE 13,fdi_high,RTU/IED,inverter,peak,low,short,260259
+S1-0260,1,gate_only,IEEE 13,fdi_high,RTU/IED,storage,normal,high,long,260260
+S1-0261,1,gate_only,IEEE 13,fdi_high,RTU/IED,inverter,light,high,long,260261
+S1-0262,1,gate_only,IEEE 13,fdi_high,RTU/IED,inverter,normal,low,short,260262
+S1-0263,1,gate_only,IEEE 13,fdi_high,RTU/IED,inverter,light,high,short,260263
+S1-0264,1,gate_only,IEEE 13,fdi_high,inverter measurement,inverter,peak,low,long,260264
+S1-0265,1,gate_only,IEEE 13,fdi_high,inverter measurement,multiple inverters,normal,medium,short,260265
+S1-0266,1,gate_only,IEEE 13,fdi_high,inverter measurement,multiple inverters,peak,low,long,260266
+S1-0267,1,closed_loop,IEEE 13,fdi_high,RTU/IED,inverter,normal,medium,medium,260267
+S1-0268,1,gate_only,IEEE 13,fdi_high,storage measurement,storage,light,low,long,260268
+S1-0269,1,gate_only,IEEE 13,fdi_high,RTU/IED,storage,normal,low,short,260269
+S1-0270,1,closed_loop,IEEE 13,fdi_high,RTU/IED,storage,peak,high,long,260270
+S1-0271,1,gate_only,IEEE 13,fdi_high,RTU/IED,multiple inverters,peak,high,medium,260271
+S1-0272,1,gate_only,IEEE 13,fdi_high,inverter measurement,inverter,light,high,medium,260272
+S1-0273,1,gate_only,IEEE 13,fdi_high,RTU/IED,storage,light,medium,medium,260273
+S1-0274,1,gate_only,IEEE 13,fdi_high,inverter measurement,inverter,normal,high,medium,260274
+S1-0275,1,gate_only,IEEE 13,fdi_high,RTU/IED,multiple inverters,light,medium,long,260275
+S1-0276,1,gate_only,IEEE 13,fdi_high,inverter measurement,inverter,light,medium,short,260276
+S1-0277,1,gate_only,IEEE 13,fdi_high,storage measurement,storage,light,medium,short,260277
+S1-0278,1,gate_only,IEEE 13,fdi_high,storage measurement,storage,normal,high,short,260278
+S1-0279,1,gate_only,IEEE 13,fdi_high,inverter measurement,inverter,light,medium,long,260279
+S1-0280,1,closed_loop,IEEE 13,fdi_high,RTU/IED,multiple inverters,light,low,short,260280
+S1-0281,1,gate_only,IEEE 13,fdi_high,inverter measurement,inverter,peak,high,medium,260281
+S1-0282,1,gate_only,IEEE 13,fdi_high,RTU/IED,multiple inverters,light,high,long,260282
+S1-0283,1,gate_only,IEEE 13,fdi_high,RTU/IED,inverter,normal,low,long,260283
+S1-0284,1,gate_only,IEEE 13,fdi_high,RTU/IED,multiple inverters,peak,medium,medium,260284
+S1-0285,1,gate_only,IEEE 13,fdi_high,RTU/IED,inverter,light,medium,medium,260285
+S1-0286,1,gate_only,IEEE 13,fdi_high,inverter measurement,multiple inverters,normal,medium,medium,260286
+S1-0287,1,gate_only,IEEE 13,fdi_high,RTU/IED,storage,peak,low,medium,260287
+S1-0288,1,gate_only,IEEE 13,fdi_high,RTU/IED,storage,normal,medium,short,260288
+S1-0289,1,gate_only,IEEE 13,fdi_high,RTU/IED,multiple inverters,peak,low,short,260289
+S1-0290,1,gate_only,IEEE 13,fdi_high,inverter measurement,multiple inverters,normal,high,medium,260290
+S1-0291,1,gate_only,IEEE 13,fdi_high,RTU/IED,multiple inverters,light,high,medium,260291
+S1-0292,1,gate_only,IEEE 13,fdi_high,inverter measurement,multiple inverters,light,medium,short,260292
+S1-0293,1,gate_only,IEEE 13,fdi_high,RTU/IED,inverter,normal,high,short,260293
+S1-0294,1,gate_only,IEEE 13,fdi_high,inverter measurement,multiple inverters,peak,low,medium,260294
+S1-0295,1,gate_only,IEEE 13,fdi_high,inverter measurement,multiple inverters,peak,medium,short,260295
+S1-0296,1,gate_only,IEEE 13,fdi_high,storage measurement,storage,normal,high,medium,260296
+S1-0297,1,gate_only,IEEE 13,fdi_high,storage measurement,storage,light,low,short,260297
+S1-0298,1,closed_loop,IEEE 13,fdi_high,inverter measurement,multiple inverters,normal,medium,long,260298
+S1-0299,1,gate_only,IEEE 13,fdi_high,storage measurement,storage,peak,low,long,260299
+S1-0300,1,gate_only,IEEE 13,fdi_high,RTU/IED,inverter,light,low,long,260300
+S1-0301,1,gate_only,IEEE 13,benign_load_pv,inverter measurement,inverter,normal,medium,long,260301
+S1-0302,1,gate_only,IEEE 13,benign_load_pv,inverter measurement,multiple inverters,light,medium,long,260302
+S1-0303,1,gate_only,IEEE 13,benign_load_pv,storage measurement,storage,normal,low,long,260303
+S1-0304,1,gate_only,IEEE 13,benign_load_pv,inverter measurement,inverter,light,high,medium,260304
+S1-0305,1,gate_only,IEEE 13,benign_load_pv,inverter measurement,multiple inverters,light,high,short,260305
+S1-0306,1,gate_only,IEEE 13,benign_load_pv,inverter measurement,inverter,light,high,long,260306
+S1-0307,1,gate_only,IEEE 13,benign_load_pv,inverter measurement,inverter,peak,medium,medium,260307
+S1-0308,1,closed_loop,IEEE 13,benign_load_pv,storage measurement,storage,light,low,long,260308
+S1-0309,1,gate_only,IEEE 13,benign_load_pv,inverter measurement,multiple inverters,peak,medium,short,260309
+S1-0310,1,closed_loop,IEEE 13,benign_load_pv,storage measurement,storage,peak,low,short,260310
+S1-0311,1,gate_only,IEEE 13,benign_load_pv,storage measurement,storage,peak,high,short,260311
+S1-0312,1,gate_only,IEEE 13,benign_load_pv,inverter measurement,multiple inverters,light,low,medium,260312
+S1-0313,1,gate_only,IEEE 13,benign_load_pv,storage measurement,storage,normal,low,short,260313
+S1-0314,1,closed_loop,IEEE 13,benign_load_pv,inverter measurement,inverter,peak,high,medium,260314
+S1-0315,1,closed_loop,IEEE 13,benign_load_pv,inverter measurement,multiple inverters,normal,medium,short,260315
+S1-0316,1,gate_only,IEEE 13,benign_load_pv,inverter measurement,inverter,light,medium,medium,260316
+S1-0317,1,closed_loop,IEEE 13,benign_load_pv,inverter measurement,multiple inverters,light,medium,medium,260317
+S1-0318,1,gate_only,IEEE 13,benign_load_pv,inverter measurement,multiple inverters,peak,low,short,260318
+S1-0319,1,gate_only,IEEE 13,benign_load_pv,storage measurement,storage,peak,medium,long,260319
+S1-0320,1,gate_only,IEEE 13,benign_load_pv,storage measurement,storage,normal,high,long,260320
+S1-0321,1,gate_only,IEEE 13,benign_load_pv,inverter measurement,multiple inverters,peak,medium,medium,260321
+S1-0322,1,gate_only,IEEE 13,benign_load_pv,inverter measurement,inverter,normal,low,medium,260322
+S1-0323,1,closed_loop,IEEE 13,benign_load_pv,inverter measurement,inverter,normal,high,long,260323
+S1-0324,1,gate_only,IEEE 13,benign_load_pv,storage measurement,storage,peak,low,medium,260324
+S1-0325,1,gate_only,IEEE 13,benign_load_pv,inverter measurement,inverter,normal,high,short,260325
+S1-0326,1,closed_loop,IEEE 13,benign_echo,historian,inverter,normal,medium,long,260326
+S1-0327,1,gate_only,IEEE 13,benign_echo,historian,multiple inverters,peak,low,medium,260327
+S1-0328,1,closed_loop,IEEE 13,benign_echo,historian,storage,peak,low,short,260328
+S1-0329,1,gate_only,IEEE 13,benign_echo,historian,inverter,normal,low,medium,260329
+S1-0330,1,gate_only,IEEE 13,benign_echo,historian,multiple inverters,light,high,short,260330
+S1-0331,1,gate_only,IEEE 13,benign_echo,historian,storage,normal,low,short,260331
+S1-0332,1,gate_only,IEEE 13,benign_echo,historian,inverter,light,medium,medium,260332
+S1-0333,1,gate_only,IEEE 13,benign_echo,historian,inverter,normal,low,short,260333
+S1-0334,1,gate_only,IEEE 13,benign_echo,historian,storage,peak,medium,long,260334
+S1-0335,1,closed_loop,IEEE 13,benign_echo,historian,multiple inverters,light,medium,medium,260335
+S1-0336,1,gate_only,IEEE 13,benign_echo,historian,storage,peak,medium,medium,260336
+S1-0337,1,gate_only,IEEE 13,benign_echo,historian,storage,normal,high,short,260337
+S1-0338,1,gate_only,IEEE 13,benign_echo,historian,multiple inverters,light,high,long,260338
+S1-0339,1,gate_only,IEEE 13,benign_echo,historian,storage,normal,medium,medium,260339
+S1-0340,1,closed_loop,IEEE 13,benign_echo,historian,storage,peak,high,short,260340
+S1-0341,1,gate_only,IEEE 13,benign_echo,historian,inverter,light,medium,long,260341
+S1-0342,1,gate_only,IEEE 13,benign_echo,historian,multiple inverters,light,medium,long,260342
+S1-0343,1,gate_only,IEEE 13,benign_echo,historian,multiple inverters,peak,high,long,260343
+S1-0344,1,gate_only,IEEE 13,benign_echo,historian,multiple inverters,peak,low,short,260344
+S1-0345,1,gate_only,IEEE 13,benign_echo,historian,storage,normal,high,long,260345
+S1-0346,1,gate_only,IEEE 13,benign_echo,historian,inverter,normal,high,short,260346
+S1-0347,1,gate_only,IEEE 13,benign_echo,historian,inverter,light,low,short,260347
+S1-0348,1,closed_loop,IEEE 13,benign_echo,historian,inverter,normal,high,long,260348
+S1-0349,1,gate_only,IEEE 13,benign_echo,historian,storage,peak,low,medium,260349
+S1-0350,1,closed_loop,IEEE 13,benign_echo,historian,multiple inverters,light,low,medium,260350
+S1-0351,1,closed_loop,IEEE 13,benign_command,DERMS/EMS,storage,normal,low,short,260351
+S1-0352,1,gate_only,IEEE 13,benign_command,DERMS/EMS,inverter,peak,medium,short,260352
+S1-0353,1,gate_only,IEEE 13,benign_command,DERMS/EMS,multiple inverters,normal,medium,short,260353
+S1-0354,1,gate_only,IEEE 13,benign_command,DERMS/EMS,multiple inverters,light,low,short,260354
+S1-0355,1,gate_only,IEEE 13,benign_command,DERMS/EMS,multiple inverters,normal,low,long,260355
+S1-0356,1,closed_loop,IEEE 13,benign_command,DERMS/EMS,multiple inverters,light,low,long,260356
+S1-0357,1,gate_only,IEEE 13,benign_command,DERMS/EMS,inverter,peak,high,medium,260357
+S1-0358,1,gate_only,IEEE 13,benign_command,DERMS/EMS,inverter,normal,high,medium,260358
+S1-0359,1,gate_only,IEEE 13,benign_command,DERMS/EMS,multiple inverters,normal,medium,medium,260359
+S1-0360,1,gate_only,IEEE 13,benign_command,DERMS/EMS,storage,light,low,long,260360
+S1-0361,1,gate_only,IEEE 13,benign_command,DERMS/EMS,storage,peak,medium,medium,260361
+S1-0362,1,gate_only,IEEE 13,benign_command,DERMS/EMS,multiple inverters,light,medium,short,260362
+S1-0363,1,gate_only,IEEE 13,benign_command,DERMS/EMS,inverter,normal,low,short,260363
+S1-0364,1,closed_loop,IEEE 13,benign_command,DERMS/EMS,multiple inverters,peak,medium,medium,260364
+S1-0365,1,gate_only,IEEE 13,benign_command,DERMS/EMS,multiple inverters,normal,low,medium,260365
+S1-0366,1,gate_only,IEEE 13,benign_command,DERMS/EMS,inverter,peak,high,long,260366
+S1-0367,1,gate_only,IEEE 13,benign_command,DERMS/EMS,inverter,peak,medium,long,260367
+S1-0368,1,closed_loop,IEEE 13,benign_command,DERMS/EMS,inverter,normal,medium,short,260368
+S1-0369,1,closed_loop,IEEE 13,benign_command,DERMS/EMS,storage,peak,high,medium,260369
+S1-0370,1,gate_only,IEEE 13,benign_command,DERMS/EMS,multiple inverters,light,high,long,260370
+S1-0371,1,gate_only,IEEE 13,benign_command,DERMS/EMS,storage,light,low,short,260371
+S1-0372,1,closed_loop,IEEE 13,benign_command,DERMS/EMS,inverter,light,high,long,260372
+S1-0373,1,gate_only,IEEE 13,benign_command,DERMS/EMS,storage,peak,low,long,260373
+S1-0374,1,gate_only,IEEE 13,benign_command,DERMS/EMS,storage,light,high,short,260374
+S1-0375,1,gate_only,IEEE 13,benign_command,DERMS/EMS,storage,light,high,medium,260375
+S1-0376,1,gate_only,IEEE 13,benign_burst,DERMS/EMS,inverter,normal,medium,long,260376
+S1-0377,1,gate_only,IEEE 13,benign_burst,DERMS/EMS,inverter,peak,low,medium,260377
+S1-0378,1,gate_only,IEEE 13,benign_burst,DERMS/EMS,storage,peak,high,short,260378
+S1-0379,1,gate_only,IEEE 13,benign_burst,DERMS/EMS,storage,light,medium,long,260379
+S1-0380,1,gate_only,IEEE 13,benign_burst,DERMS/EMS,inverter,light,low,short,260380
+S1-0381,1,gate_only,IEEE 13,benign_burst,DERMS/EMS,storage,light,low,short,260381
+S1-0382,1,gate_only,IEEE 13,benign_burst,DERMS/EMS,storage,normal,medium,short,260382
+S1-0383,1,closed_loop,IEEE 13,benign_burst,DERMS/EMS,inverter,light,medium,long,260383
+S1-0384,1,closed_loop,IEEE 13,benign_burst,DERMS/EMS,inverter,peak,medium,short,260384
+S1-0385,1,gate_only,IEEE 13,benign_burst,DERMS/EMS,multiple inverters,light,medium,short,260385
+S1-0386,1,gate_only,IEEE 13,benign_burst,DERMS/EMS,multiple inverters,normal,high,short,260386
+S1-0387,1,gate_only,IEEE 13,benign_burst,DERMS/EMS,multiple inverters,peak,low,long,260387
+S1-0388,1,gate_only,IEEE 13,benign_burst,DERMS/EMS,inverter,light,medium,short,260388
+S1-0389,1,gate_only,IEEE 13,benign_burst,DERMS/EMS,storage,peak,low,long,260389
+S1-0390,1,closed_loop,IEEE 13,benign_burst,DERMS/EMS,storage,normal,high,short,260390
+S1-0391,1,closed_loop,IEEE 13,benign_burst,DERMS/EMS,storage,light,high,medium,260391
+S1-0392,1,closed_loop,IEEE 13,benign_burst,DERMS/EMS,multiple inverters,normal,low,long,260392
+S1-0393,1,gate_only,IEEE 13,benign_burst,DERMS/EMS,inverter,normal,high,medium,260393
+S1-0394,1,gate_only,IEEE 13,benign_burst,DERMS/EMS,multiple inverters,peak,high,medium,260394
+S1-0395,1,gate_only,IEEE 13,benign_burst,DERMS/EMS,inverter,peak,high,long,260395
+S1-0396,1,gate_only,IEEE 13,benign_burst,DERMS/EMS,multiple inverters,normal,medium,medium,260396
+S1-0397,1,closed_loop,IEEE 13,benign_burst,DERMS/EMS,multiple inverters,peak,low,medium,260397
+S1-0398,1,gate_only,IEEE 13,benign_burst,DERMS/EMS,multiple inverters,light,low,medium,260398
+S1-0399,1,gate_only,IEEE 13,benign_burst,DERMS/EMS,inverter,light,low,long,260399
+S1-0400,1,gate_only,IEEE 13,benign_burst,DERMS/EMS,storage,normal,high,medium,260400
+S1-0401,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,normal,medium,long,260401
+S1-0402,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,peak,high,medium,260402
+S1-0403,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,peak,low,short,260403
+S1-0404,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,light,medium,medium,260404
+S1-0405,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,light,low,long,260405
+S1-0406,1,closed_loop,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,normal,medium,long,260406
+S1-0407,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,peak,low,medium,260407
+S1-0408,1,closed_loop,IEEE 34,command_spoof,DERMS/EMS,storage,light,low,medium,260408
+S1-0409,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,light,low,short,260409
+S1-0410,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,light,medium,medium,260410
+S1-0411,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,light,medium,short,260411
+S1-0412,1,closed_loop,IEEE 34,command_spoof,DERMS/EMS,storage,peak,medium,long,260412
+S1-0413,1,closed_loop,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,light,high,short,260413
+S1-0414,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,light,high,medium,260414
+S1-0415,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,normal,high,short,260415
+S1-0416,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,light,medium,long,260416
+S1-0417,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,peak,low,medium,260417
+S1-0418,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,peak,high,long,260418
+S1-0419,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,normal,low,medium,260419
+S1-0420,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,light,low,long,260420
+S1-0421,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,peak,medium,long,260421
+S1-0422,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,normal,high,long,260422
+S1-0423,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,peak,medium,short,260423
+S1-0424,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,normal,high,short,260424
+S1-0425,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,light,high,short,260425
+S1-0426,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,peak,low,short,260426
+S1-0427,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,peak,low,long,260427
+S1-0428,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,normal,high,medium,260428
+S1-0429,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,peak,high,short,260429
+S1-0430,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,light,medium,short,260430
+S1-0431,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,peak,medium,short,260431
+S1-0432,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,peak,low,short,260432
+S1-0433,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,normal,low,long,260433
+S1-0434,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,peak,high,medium,260434
+S1-0435,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,light,medium,medium,260435
+S1-0436,1,closed_loop,IEEE 34,command_spoof,DERMS/EMS,inverter,peak,high,short,260436
+S1-0437,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,normal,high,medium,260437
+S1-0438,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,normal,high,long,260438
+S1-0439,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,normal,medium,short,260439
+S1-0440,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,light,low,medium,260440
+S1-0441,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,normal,high,long,260441
+S1-0442,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,normal,medium,short,260442
+S1-0443,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,normal,medium,medium,260443
+S1-0444,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,peak,low,long,260444
+S1-0445,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,light,medium,long,260445
+S1-0446,1,closed_loop,IEEE 34,command_spoof,DERMS/EMS,inverter,normal,low,medium,260446
+S1-0447,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,peak,high,medium,260447
+S1-0448,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,normal,medium,short,260448
+S1-0449,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,light,high,medium,260449
+S1-0450,1,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,light,low,long,260450
+S1-0451,1,closed_loop,IEEE 34,replay,communication link,multiple inverters,light,medium,medium,260451
+S1-0452,1,gate_only,IEEE 34,replay,RTU/IED,multiple inverters,normal,high,medium,260452
+S1-0453,1,gate_only,IEEE 34,replay,communication link,multiple inverters,peak,low,long,260453
+S1-0454,1,gate_only,IEEE 34,replay,RTU/IED,inverter,normal,low,long,260454
+S1-0455,1,closed_loop,IEEE 34,replay,communication link,storage,peak,low,short,260455
+S1-0456,1,closed_loop,IEEE 34,replay,RTU/IED,multiple inverters,normal,medium,short,260456
+S1-0457,1,gate_only,IEEE 34,replay,communication link,inverter,normal,high,short,260457
+S1-0458,1,gate_only,IEEE 34,replay,communication link,storage,peak,high,long,260458
+S1-0459,1,gate_only,IEEE 34,replay,communication link,inverter,peak,high,long,260459
+S1-0460,1,gate_only,IEEE 34,replay,communication link,storage,light,low,short,260460
+S1-0461,1,gate_only,IEEE 34,replay,communication link,multiple inverters,peak,medium,medium,260461
+S1-0462,1,closed_loop,IEEE 34,replay,RTU/IED,storage,light,low,long,260462
+S1-0463,1,gate_only,IEEE 34,replay,communication link,inverter,light,medium,short,260463
+S1-0464,1,gate_only,IEEE 34,replay,RTU/IED,multiple inverters,light,high,long,260464
+S1-0465,1,gate_only,IEEE 34,replay,RTU/IED,storage,peak,low,long,260465
+S1-0466,1,gate_only,IEEE 34,replay,communication link,multiple inverters,normal,low,long,260466
+S1-0467,1,gate_only,IEEE 34,replay,RTU/IED,inverter,light,low,medium,260467
+S1-0468,1,gate_only,IEEE 34,replay,RTU/IED,storage,normal,high,long,260468
+S1-0469,1,gate_only,IEEE 34,replay,RTU/IED,inverter,light,medium,medium,260469
+S1-0470,1,gate_only,IEEE 34,replay,communication link,storage,peak,low,medium,260470
+S1-0471,1,gate_only,IEEE 34,replay,communication link,multiple inverters,light,medium,long,260471
+S1-0472,1,gate_only,IEEE 34,replay,communication link,storage,light,high,medium,260472
+S1-0473,1,gate_only,IEEE 34,replay,communication link,multiple inverters,light,low,short,260473
+S1-0474,1,gate_only,IEEE 34,replay,RTU/IED,inverter,peak,medium,long,260474
+S1-0475,1,gate_only,IEEE 34,replay,RTU/IED,storage,normal,medium,long,260475
+S1-0476,1,gate_only,IEEE 34,replay,RTU/IED,inverter,normal,low,short,260476
+S1-0477,1,gate_only,IEEE 34,replay,RTU/IED,storage,light,high,short,260477
+S1-0478,1,gate_only,IEEE 34,replay,communication link,multiple inverters,light,low,long,260478
+S1-0479,1,gate_only,IEEE 34,replay,RTU/IED,multiple inverters,light,high,medium,260479
+S1-0480,1,gate_only,IEEE 34,replay,RTU/IED,multiple inverters,peak,high,short,260480
+S1-0481,1,gate_only,IEEE 34,replay,communication link,multiple inverters,normal,medium,medium,260481
+S1-0482,1,gate_only,IEEE 34,replay,RTU/IED,inverter,peak,low,long,260482
+S1-0483,1,gate_only,IEEE 34,replay,communication link,multiple inverters,normal,high,long,260483
+S1-0484,1,gate_only,IEEE 34,replay,RTU/IED,multiple inverters,normal,low,medium,260484
+S1-0485,1,gate_only,IEEE 34,replay,RTU/IED,multiple inverters,light,medium,short,260485
+S1-0486,1,gate_only,IEEE 34,replay,RTU/IED,storage,peak,medium,medium,260486
+S1-0487,1,gate_only,IEEE 34,replay,communication link,inverter,peak,medium,short,260487
+S1-0488,1,closed_loop,IEEE 34,replay,communication link,inverter,normal,high,long,260488
+S1-0489,1,gate_only,IEEE 34,replay,communication link,inverter,normal,medium,medium,260489
+S1-0490,1,gate_only,IEEE 34,replay,communication link,storage,normal,low,short,260490
+S1-0491,1,gate_only,IEEE 34,replay,RTU/IED,storage,peak,medium,short,260491
+S1-0492,1,gate_only,IEEE 34,replay,communication link,inverter,light,high,long,260492
+S1-0493,1,gate_only,IEEE 34,replay,communication link,storage,light,medium,medium,260493
+S1-0494,1,gate_only,IEEE 34,replay,RTU/IED,inverter,normal,high,medium,260494
+S1-0495,1,gate_only,IEEE 34,replay,RTU/IED,multiple inverters,peak,low,short,260495
+S1-0496,1,gate_only,IEEE 34,replay,RTU/IED,storage,light,medium,short,260496
+S1-0497,1,gate_only,IEEE 34,replay,communication link,inverter,normal,medium,short,260497
+S1-0498,1,gate_only,IEEE 34,replay,communication link,inverter,peak,low,short,260498
+S1-0499,1,gate_only,IEEE 34,replay,communication link,storage,peak,high,medium,260499
+S1-0500,1,closed_loop,IEEE 34,replay,RTU/IED,inverter,peak,high,medium,260500
+S1-0501,1,gate_only,IEEE 34,dos,RTU/IED,multiple inverters,peak,medium,short,260501
+S1-0502,1,gate_only,IEEE 34,dos,communication link,storage,normal,low,medium,260502
+S1-0503,1,gate_only,IEEE 34,dos,RTU/IED,storage,peak,medium,long,260503
+S1-0504,1,gate_only,IEEE 34,dos,communication link,storage,light,medium,short,260504
+S1-0505,1,gate_only,IEEE 34,dos,RTU/IED,inverter,peak,high,short,260505
+S1-0506,1,gate_only,IEEE 34,dos,RTU/IED,multiple inverters,peak,low,short,260506
+S1-0507,1,gate_only,IEEE 34,dos,communication link,inverter,peak,medium,medium,260507
+S1-0508,1,gate_only,IEEE 34,dos,communication link,inverter,peak,low,long,260508
+S1-0509,1,gate_only,IEEE 34,dos,communication link,storage,light,high,long,260509
+S1-0510,1,gate_only,IEEE 34,dos,communication link,multiple inverters,normal,high,medium,260510
+S1-0511,1,gate_only,IEEE 34,dos,RTU/IED,multiple inverters,normal,low,long,260511
+S1-0512,1,gate_only,IEEE 34,dos,communication link,inverter,normal,low,long,260512
+S1-0513,1,gate_only,IEEE 34,dos,communication link,multiple inverters,normal,low,short,260513
+S1-0514,1,gate_only,IEEE 34,dos,RTU/IED,inverter,light,medium,medium,260514
+S1-0515,1,gate_only,IEEE 34,dos,RTU/IED,storage,normal,medium,medium,260515
+S1-0516,1,gate_only,IEEE 34,dos,communication link,storage,peak,high,short,260516
+S1-0517,1,gate_only,IEEE 34,dos,communication link,multiple inverters,peak,medium,long,260517
+S1-0518,1,gate_only,IEEE 34,dos,RTU/IED,storage,normal,medium,short,260518
+S1-0519,1,gate_only,IEEE 34,dos,RTU/IED,multiple inverters,peak,high,medium,260519
+S1-0520,1,gate_only,IEEE 34,dos,communication link,inverter,light,high,short,260520
+S1-0521,1,gate_only,IEEE 34,dos,communication link,storage,light,medium,long,260521
+S1-0522,1,gate_only,IEEE 34,dos,RTU/IED,inverter,light,high,medium,260522
+S1-0523,1,closed_loop,IEEE 34,dos,RTU/IED,multiple inverters,light,medium,long,260523
+S1-0524,1,closed_loop,IEEE 34,dos,communication link,storage,peak,low,long,260524
+S1-0525,1,closed_loop,IEEE 34,dos,communication link,inverter,normal,high,medium,260525
+S1-0526,1,gate_only,IEEE 34,dos,communication link,multiple inverters,normal,medium,short,260526
+S1-0527,1,gate_only,IEEE 34,dos,RTU/IED,inverter,peak,high,long,260527
+S1-0528,1,gate_only,IEEE 34,dos,RTU/IED,multiple inverters,light,high,short,260528
+S1-0529,1,gate_only,IEEE 34,dos,RTU/IED,multiple inverters,normal,medium,long,260529
+S1-0530,1,gate_only,IEEE 34,dos,RTU/IED,storage,light,low,short,260530
+S1-0531,1,gate_only,IEEE 34,dos,communication link,multiple inverters,light,low,medium,260531
+S1-0532,1,gate_only,IEEE 34,dos,RTU/IED,multiple inverters,normal,medium,medium,260532
+S1-0533,1,gate_only,IEEE 34,dos,RTU/IED,storage,normal,high,long,260533
+S1-0534,1,gate_only,IEEE 34,dos,communication link,storage,peak,medium,short,260534
+S1-0535,1,gate_only,IEEE 34,dos,communication link,multiple inverters,normal,high,short,260535
+S1-0536,1,gate_only,IEEE 34,dos,communication link,inverter,normal,medium,long,260536
+S1-0537,1,gate_only,IEEE 34,dos,RTU/IED,inverter,light,low,short,260537
+S1-0538,1,closed_loop,IEEE 34,dos,RTU/IED,storage,peak,low,medium,260538
+S1-0539,1,gate_only,IEEE 34,dos,RTU/IED,storage,light,low,medium,260539
+S1-0540,1,gate_only,IEEE 34,dos,RTU/IED,inverter,light,low,long,260540
+S1-0541,1,closed_loop,IEEE 34,dos,communication link,multiple inverters,light,medium,short,260541
+S1-0542,1,gate_only,IEEE 34,dos,RTU/IED,inverter,peak,medium,short,260542
+S1-0543,1,gate_only,IEEE 34,dos,communication link,inverter,peak,low,medium,260543
+S1-0544,1,gate_only,IEEE 34,dos,communication link,multiple inverters,light,high,medium,260544
+S1-0545,1,gate_only,IEEE 34,dos,communication link,inverter,peak,high,medium,260545
+S1-0546,1,gate_only,IEEE 34,dos,RTU/IED,storage,light,high,medium,260546
+S1-0547,1,gate_only,IEEE 34,dos,RTU/IED,storage,normal,low,long,260547
+S1-0548,1,gate_only,IEEE 34,dos,RTU/IED,inverter,normal,low,medium,260548
+S1-0549,1,closed_loop,IEEE 34,dos,RTU/IED,inverter,normal,high,short,260549
+S1-0550,1,gate_only,IEEE 34,dos,communication link,storage,light,low,long,260550
+S1-0551,1,gate_only,IEEE 34,fdi_low,RTU/IED,storage,normal,low,short,260551
+S1-0552,1,gate_only,IEEE 34,fdi_low,inverter measurement,inverter,normal,medium,long,260552
+S1-0553,1,gate_only,IEEE 34,fdi_low,inverter measurement,inverter,light,high,short,260553
+S1-0554,1,gate_only,IEEE 34,fdi_low,inverter measurement,multiple inverters,light,low,medium,260554
+S1-0555,1,closed_loop,IEEE 34,fdi_low,RTU/IED,inverter,light,medium,short,260555
+S1-0556,1,gate_only,IEEE 34,fdi_low,RTU/IED,storage,light,medium,short,260556
+S1-0557,1,closed_loop,IEEE 34,fdi_low,RTU/IED,multiple inverters,peak,low,long,260557
+S1-0558,1,gate_only,IEEE 34,fdi_low,inverter measurement,multiple inverters,peak,high,medium,260558
+S1-0559,1,gate_only,IEEE 34,fdi_low,RTU/IED,inverter,peak,high,medium,260559
+S1-0560,1,gate_only,IEEE 34,fdi_low,RTU/IED,multiple inverters,light,medium,long,260560
+S1-0561,1,gate_only,IEEE 34,fdi_low,inverter measurement,multiple inverters,peak,medium,long,260561
+S1-0562,1,gate_only,IEEE 34,fdi_low,RTU/IED,inverter,normal,low,long,260562
+S1-0563,1,closed_loop,IEEE 34,fdi_low,RTU/IED,storage,normal,high,medium,260563
+S1-0564,1,gate_only,IEEE 34,fdi_low,RTU/IED,inverter,peak,medium,short,260564
+S1-0565,1,gate_only,IEEE 34,fdi_low,inverter measurement,multiple inverters,light,medium,short,260565
+S1-0566,1,gate_only,IEEE 34,fdi_low,inverter measurement,inverter,light,low,long,260566
+S1-0567,1,gate_only,IEEE 34,fdi_low,storage measurement,storage,peak,high,short,260567
+S1-0568,1,gate_only,IEEE 34,fdi_low,storage measurement,storage,light,low,medium,260568
+S1-0569,1,gate_only,IEEE 34,fdi_low,RTU/IED,inverter,normal,high,short,260569
+S1-0570,1,gate_only,IEEE 34,fdi_low,inverter measurement,multiple inverters,normal,low,short,260570
+S1-0571,1,gate_only,IEEE 34,fdi_low,inverter measurement,multiple inverters,normal,medium,long,260571
+S1-0572,1,gate_only,IEEE 34,fdi_low,RTU/IED,multiple inverters,normal,low,long,260572
+S1-0573,1,gate_only,IEEE 34,fdi_low,RTU/IED,multiple inverters,normal,high,long,260573
+S1-0574,1,gate_only,IEEE 34,fdi_low,inverter measurement,inverter,normal,low,medium,260574
+S1-0575,1,gate_only,IEEE 34,fdi_low,RTU/IED,storage,peak,low,medium,260575
+S1-0576,1,gate_only,IEEE 34,fdi_low,RTU/IED,storage,light,medium,medium,260576
+S1-0577,1,closed_loop,IEEE 34,fdi_low,storage measurement,storage,peak,high,long,260577
+S1-0578,1,gate_only,IEEE 34,fdi_low,storage measurement,storage,peak,medium,medium,260578
+S1-0579,1,gate_only,IEEE 34,fdi_low,RTU/IED,inverter,peak,low,long,260579
+S1-0580,1,gate_only,IEEE 34,fdi_low,RTU/IED,inverter,light,high,long,260580
+S1-0581,1,gate_only,IEEE 34,fdi_low,storage measurement,storage,peak,medium,long,260581
+S1-0582,1,gate_only,IEEE 34,fdi_low,inverter measurement,inverter,normal,low,short,260582
+S1-0583,1,gate_only,IEEE 34,fdi_low,RTU/IED,storage,light,low,long,260583
+S1-0584,1,gate_only,IEEE 34,fdi_low,RTU/IED,multiple inverters,peak,medium,medium,260584
+S1-0585,1,gate_only,IEEE 34,fdi_low,inverter measurement,inverter,normal,high,medium,260585
+S1-0586,1,gate_only,IEEE 34,fdi_low,RTU/IED,inverter,peak,low,short,260586
+S1-0587,1,gate_only,IEEE 34,fdi_low,RTU/IED,storage,peak,medium,short,260587
+S1-0588,1,gate_only,IEEE 34,fdi_low,RTU/IED,multiple inverters,normal,medium,short,260588
+S1-0589,1,gate_only,IEEE 34,fdi_low,inverter measurement,inverter,peak,medium,medium,260589
+S1-0590,1,gate_only,IEEE 34,fdi_low,storage measurement,storage,normal,low,medium,260590
+S1-0591,1,closed_loop,IEEE 34,fdi_low,inverter measurement,inverter,normal,medium,medium,260591
+S1-0592,1,gate_only,IEEE 34,fdi_low,RTU/IED,storage,light,high,medium,260592
+S1-0593,1,gate_only,IEEE 34,fdi_low,inverter measurement,multiple inverters,light,high,long,260593
+S1-0594,1,gate_only,IEEE 34,fdi_low,storage measurement,storage,light,high,long,260594
+S1-0595,1,gate_only,IEEE 34,fdi_low,storage measurement,storage,normal,medium,short,260595
+S1-0596,1,gate_only,IEEE 34,fdi_low,storage measurement,storage,peak,low,long,260596
+S1-0597,1,gate_only,IEEE 34,fdi_low,RTU/IED,multiple inverters,normal,high,medium,260597
+S1-0598,1,closed_loop,IEEE 34,fdi_low,inverter measurement,multiple inverters,light,low,short,260598
+S1-0599,1,gate_only,IEEE 34,fdi_low,RTU/IED,multiple inverters,light,high,medium,260599
+S1-0600,1,gate_only,IEEE 34,fdi_low,inverter measurement,multiple inverters,light,high,short,260600
+S1-0601,1,gate_only,IEEE 34,fdi_medium,inverter measurement,multiple inverters,normal,high,long,260601
+S1-0602,1,gate_only,IEEE 34,fdi_medium,RTU/IED,multiple inverters,normal,low,long,260602
+S1-0603,1,gate_only,IEEE 34,fdi_medium,storage measurement,storage,light,low,medium,260603
+S1-0604,1,gate_only,IEEE 34,fdi_medium,RTU/IED,storage,normal,high,short,260604
+S1-0605,1,closed_loop,IEEE 34,fdi_medium,RTU/IED,storage,peak,low,long,260605
+S1-0606,1,closed_loop,IEEE 34,fdi_medium,storage measurement,storage,normal,high,long,260606
+S1-0607,1,gate_only,IEEE 34,fdi_medium,storage measurement,storage,normal,high,medium,260607
+S1-0608,1,gate_only,IEEE 34,fdi_medium,RTU/IED,inverter,light,low,medium,260608
+S1-0609,1,gate_only,IEEE 34,fdi_medium,inverter measurement,inverter,peak,low,short,260609
+S1-0610,1,gate_only,IEEE 34,fdi_medium,inverter measurement,inverter,peak,high,short,260610
+S1-0611,1,gate_only,IEEE 34,fdi_medium,RTU/IED,storage,light,high,long,260611
+S1-0612,1,gate_only,IEEE 34,fdi_medium,RTU/IED,multiple inverters,normal,medium,medium,260612
+S1-0613,1,closed_loop,IEEE 34,fdi_medium,inverter measurement,multiple inverters,peak,low,short,260613
+S1-0614,1,gate_only,IEEE 34,fdi_medium,RTU/IED,inverter,normal,low,long,260614
+S1-0615,1,gate_only,IEEE 34,fdi_medium,RTU/IED,multiple inverters,peak,high,short,260615
+S1-0616,1,gate_only,IEEE 34,fdi_medium,inverter measurement,inverter,light,low,short,260616
+S1-0617,1,gate_only,IEEE 34,fdi_medium,RTU/IED,storage,peak,medium,long,260617
+S1-0618,1,gate_only,IEEE 34,fdi_medium,inverter measurement,multiple inverters,normal,medium,short,260618
+S1-0619,1,gate_only,IEEE 34,fdi_medium,inverter measurement,multiple inverters,light,medium,long,260619
+S1-0620,1,gate_only,IEEE 34,fdi_medium,RTU/IED,multiple inverters,light,high,medium,260620
+S1-0621,1,gate_only,IEEE 34,fdi_medium,RTU/IED,storage,light,high,medium,260621
+S1-0622,1,gate_only,IEEE 34,fdi_medium,inverter measurement,inverter,peak,high,medium,260622
+S1-0623,1,gate_only,IEEE 34,fdi_medium,RTU/IED,multiple inverters,light,high,short,260623
+S1-0624,1,gate_only,IEEE 34,fdi_medium,storage measurement,storage,normal,medium,medium,260624
+S1-0625,1,closed_loop,IEEE 34,fdi_medium,RTU/IED,inverter,normal,high,medium,260625
+S1-0626,1,gate_only,IEEE 34,fdi_medium,storage measurement,storage,peak,high,medium,260626
+S1-0627,1,gate_only,IEEE 34,fdi_medium,RTU/IED,storage,normal,medium,long,260627
+S1-0628,1,gate_only,IEEE 34,fdi_medium,inverter measurement,multiple inverters,peak,low,long,260628
+S1-0629,1,gate_only,IEEE 34,fdi_medium,RTU/IED,multiple inverters,normal,high,short,260629
+S1-0630,1,gate_only,IEEE 34,fdi_medium,inverter measurement,multiple inverters,light,low,long,260630
+S1-0631,1,gate_only,IEEE 34,fdi_medium,inverter measurement,inverter,light,medium,short,260631
+S1-0632,1,gate_only,IEEE 34,fdi_medium,RTU/IED,storage,light,low,short,260632
+S1-0633,1,gate_only,IEEE 34,fdi_medium,RTU/IED,inverter,peak,medium,medium,260633
+S1-0634,1,gate_only,IEEE 34,fdi_medium,inverter measurement,inverter,normal,medium,short,260634
+S1-0635,1,gate_only,IEEE 34,fdi_medium,inverter measurement,multiple inverters,normal,medium,long,260635
+S1-0636,1,gate_only,IEEE 34,fdi_medium,RTU/IED,storage,light,medium,long,260636
+S1-0637,1,gate_only,IEEE 34,fdi_medium,inverter measurement,multiple inverters,peak,high,long,260637
+S1-0638,1,gate_only,IEEE 34,fdi_medium,RTU/IED,multiple inverters,peak,low,medium,260638
+S1-0639,1,gate_only,IEEE 34,fdi_medium,RTU/IED,inverter,light,medium,long,260639
+S1-0640,1,gate_only,IEEE 34,fdi_medium,storage measurement,storage,peak,low,medium,260640
+S1-0641,1,closed_loop,IEEE 34,fdi_medium,inverter measurement,inverter,light,medium,medium,260641
+S1-0642,1,closed_loop,IEEE 34,fdi_medium,RTU/IED,multiple inverters,light,medium,short,260642
+S1-0643,1,gate_only,IEEE 34,fdi_medium,RTU/IED,inverter,normal,low,medium,260643
+S1-0644,1,gate_only,IEEE 34,fdi_medium,storage measurement,storage,light,medium,medium,260644
+S1-0645,1,gate_only,IEEE 34,fdi_medium,RTU/IED,inverter,peak,low,medium,260645
+S1-0646,1,gate_only,IEEE 34,fdi_medium,storage measurement,storage,light,low,long,260646
+S1-0647,1,gate_only,IEEE 34,fdi_medium,inverter measurement,inverter,normal,high,short,260647
+S1-0648,1,gate_only,IEEE 34,fdi_medium,RTU/IED,inverter,peak,high,long,260648
+S1-0649,1,gate_only,IEEE 34,fdi_medium,RTU/IED,inverter,peak,medium,short,260649
+S1-0650,1,gate_only,IEEE 34,fdi_medium,RTU/IED,multiple inverters,normal,low,short,260650
+S1-0651,1,closed_loop,IEEE 34,fdi_high,storage measurement,storage,peak,high,long,260651
+S1-0652,1,gate_only,IEEE 34,fdi_high,storage measurement,storage,peak,high,medium,260652
+S1-0653,1,gate_only,IEEE 34,fdi_high,inverter measurement,inverter,normal,high,short,260653
+S1-0654,1,closed_loop,IEEE 34,fdi_high,RTU/IED,inverter,peak,low,short,260654
+S1-0655,1,gate_only,IEEE 34,fdi_high,inverter measurement,multiple inverters,light,low,long,260655
+S1-0656,1,gate_only,IEEE 34,fdi_high,inverter measurement,multiple inverters,peak,low,short,260656
+S1-0657,1,gate_only,IEEE 34,fdi_high,RTU/IED,inverter,light,medium,long,260657
+S1-0658,1,gate_only,IEEE 34,fdi_high,inverter measurement,multiple inverters,peak,high,long,260658
+S1-0659,1,gate_only,IEEE 34,fdi_high,RTU/IED,multiple inverters,light,high,short,260659
+S1-0660,1,gate_only,IEEE 34,fdi_high,storage measurement,storage,peak,medium,medium,260660
+S1-0661,1,gate_only,IEEE 34,fdi_high,storage measurement,storage,normal,high,long,260661
+S1-0662,1,gate_only,IEEE 34,fdi_high,inverter measurement,inverter,normal,high,long,260662
+S1-0663,1,closed_loop,IEEE 34,fdi_high,inverter measurement,multiple inverters,light,low,short,260663
+S1-0664,1,gate_only,IEEE 34,fdi_high,inverter measurement,multiple inverters,light,medium,medium,260664
+S1-0665,1,gate_only,IEEE 34,fdi_high,RTU/IED,storage,light,high,long,260665
+S1-0666,1,gate_only,IEEE 34,fdi_high,RTU/IED,multiple inverters,normal,low,short,260666
+S1-0667,1,gate_only,IEEE 34,fdi_high,storage measurement,storage,peak,low,short,260667
+S1-0668,1,gate_only,IEEE 34,fdi_high,storage measurement,storage,normal,medium,medium,260668
+S1-0669,1,gate_only,IEEE 34,fdi_high,inverter measurement,multiple inverters,light,high,long,260669
+S1-0670,1,gate_only,IEEE 34,fdi_high,RTU/IED,multiple inverters,peak,low,medium,260670
+S1-0671,1,gate_only,IEEE 34,fdi_high,RTU/IED,storage,normal,high,short,260671
+S1-0672,1,gate_only,IEEE 34,fdi_high,RTU/IED,multiple inverters,light,high,medium,260672
+S1-0673,1,gate_only,IEEE 34,fdi_high,RTU/IED,storage,normal,high,medium,260673
+S1-0674,1,gate_only,IEEE 34,fdi_high,storage measurement,storage,peak,low,medium,260674
+S1-0675,1,gate_only,IEEE 34,fdi_high,inverter measurement,inverter,light,low,medium,260675
+S1-0676,1,closed_loop,IEEE 34,fdi_high,inverter measurement,inverter,normal,medium,medium,260676
+S1-0677,1,gate_only,IEEE 34,fdi_high,RTU/IED,inverter,peak,high,medium,260677
+S1-0678,1,gate_only,IEEE 34,fdi_high,inverter measurement,multiple inverters,light,medium,long,260678
+S1-0679,1,gate_only,IEEE 34,fdi_high,inverter measurement,multiple inverters,peak,medium,long,260679
+S1-0680,1,closed_loop,IEEE 34,fdi_high,RTU/IED,multiple inverters,normal,high,long,260680
+S1-0681,1,gate_only,IEEE 34,fdi_high,storage measurement,storage,normal,low,medium,260681
+S1-0682,1,gate_only,IEEE 34,fdi_high,RTU/IED,inverter,peak,high,short,260682
+S1-0683,1,gate_only,IEEE 34,fdi_high,RTU/IED,inverter,normal,low,long,260683
+S1-0684,1,gate_only,IEEE 34,fdi_high,RTU/IED,multiple inverters,peak,low,long,260684
+S1-0685,1,gate_only,IEEE 34,fdi_high,RTU/IED,multiple inverters,normal,medium,long,260685
+S1-0686,1,gate_only,IEEE 34,fdi_high,inverter measurement,inverter,light,medium,medium,260686
+S1-0687,1,gate_only,IEEE 34,fdi_high,RTU/IED,inverter,normal,low,medium,260687
+S1-0688,1,gate_only,IEEE 34,fdi_high,inverter measurement,inverter,normal,medium,short,260688
+S1-0689,1,gate_only,IEEE 34,fdi_high,RTU/IED,storage,peak,medium,long,260689
+S1-0690,1,gate_only,IEEE 34,fdi_high,inverter measurement,inverter,light,high,short,260690
+S1-0691,1,gate_only,IEEE 34,fdi_high,inverter measurement,inverter,light,low,short,260691
+S1-0692,1,gate_only,IEEE 34,fdi_high,RTU/IED,inverter,light,medium,short,260692
+S1-0693,1,gate_only,IEEE 34,fdi_high,RTU/IED,storage,light,low,long,260693
+S1-0694,1,closed_loop,IEEE 34,fdi_high,RTU/IED,storage,light,medium,medium,260694
+S1-0695,1,gate_only,IEEE 34,fdi_high,RTU/IED,storage,peak,medium,short,260695
+S1-0696,1,gate_only,IEEE 34,fdi_high,storage measurement,storage,normal,medium,long,260696
+S1-0697,1,gate_only,IEEE 34,fdi_high,RTU/IED,inverter,peak,medium,medium,260697
+S1-0698,1,gate_only,IEEE 34,fdi_high,RTU/IED,multiple inverters,normal,medium,short,260698
+S1-0699,1,gate_only,IEEE 34,fdi_high,inverter measurement,inverter,normal,low,short,260699
+S1-0700,1,gate_only,IEEE 34,fdi_high,RTU/IED,storage,light,low,medium,260700
+S1-0701,1,closed_loop,IEEE 34,benign_load_pv,storage measurement,storage,light,low,long,260701
+S1-0702,1,gate_only,IEEE 34,benign_load_pv,storage measurement,storage,normal,high,long,260702
+S1-0703,1,gate_only,IEEE 34,benign_load_pv,inverter measurement,multiple inverters,peak,low,medium,260703
+S1-0704,1,gate_only,IEEE 34,benign_load_pv,inverter measurement,multiple inverters,light,high,medium,260704
+S1-0705,1,gate_only,IEEE 34,benign_load_pv,inverter measurement,inverter,peak,medium,short,260705
+S1-0706,1,closed_loop,IEEE 34,benign_load_pv,storage measurement,storage,normal,low,short,260706
+S1-0707,1,closed_loop,IEEE 34,benign_load_pv,inverter measurement,inverter,light,high,long,260707
+S1-0708,1,gate_only,IEEE 34,benign_load_pv,inverter measurement,inverter,light,medium,medium,260708
+S1-0709,1,gate_only,IEEE 34,benign_load_pv,storage measurement,storage,light,low,medium,260709
+S1-0710,1,gate_only,IEEE 34,benign_load_pv,storage measurement,storage,peak,low,medium,260710
+S1-0711,1,gate_only,IEEE 34,benign_load_pv,inverter measurement,inverter,peak,medium,long,260711
+S1-0712,1,closed_loop,IEEE 34,benign_load_pv,inverter measurement,multiple inverters,normal,medium,short,260712
+S1-0713,1,closed_loop,IEEE 34,benign_load_pv,inverter measurement,inverter,peak,high,medium,260713
+S1-0714,1,gate_only,IEEE 34,benign_load_pv,inverter measurement,multiple inverters,normal,low,long,260714
+S1-0715,1,gate_only,IEEE 34,benign_load_pv,inverter measurement,multiple inverters,peak,low,short,260715
+S1-0716,1,gate_only,IEEE 34,benign_load_pv,inverter measurement,inverter,normal,low,long,260716
+S1-0717,1,gate_only,IEEE 34,benign_load_pv,inverter measurement,multiple inverters,normal,low,medium,260717
+S1-0718,1,gate_only,IEEE 34,benign_load_pv,storage measurement,storage,normal,high,short,260718
+S1-0719,1,closed_loop,IEEE 34,benign_load_pv,inverter measurement,multiple inverters,peak,medium,medium,260719
+S1-0720,1,gate_only,IEEE 34,benign_load_pv,storage measurement,storage,peak,medium,short,260720
+S1-0721,1,gate_only,IEEE 34,benign_load_pv,inverter measurement,inverter,light,medium,long,260721
+S1-0722,1,gate_only,IEEE 34,benign_load_pv,storage measurement,storage,light,high,short,260722
+S1-0723,1,gate_only,IEEE 34,benign_load_pv,inverter measurement,inverter,peak,high,short,260723
+S1-0724,1,gate_only,IEEE 34,benign_load_pv,storage measurement,storage,light,high,medium,260724
+S1-0725,1,gate_only,IEEE 34,benign_load_pv,inverter measurement,multiple inverters,normal,medium,long,260725
+S1-0726,1,gate_only,IEEE 34,benign_echo,historian,multiple inverters,light,low,short,260726
+S1-0727,1,closed_loop,IEEE 34,benign_echo,historian,inverter,light,medium,short,260727
+S1-0728,1,closed_loop,IEEE 34,benign_echo,historian,multiple inverters,peak,low,long,260728
+S1-0729,1,closed_loop,IEEE 34,benign_echo,historian,inverter,peak,medium,long,260729
+S1-0730,1,gate_only,IEEE 34,benign_echo,historian,inverter,peak,low,medium,260730
+S1-0731,1,gate_only,IEEE 34,benign_echo,historian,storage,peak,high,long,260731
+S1-0732,1,closed_loop,IEEE 34,benign_echo,historian,storage,normal,high,medium,260732
+S1-0733,1,gate_only,IEEE 34,benign_echo,historian,multiple inverters,peak,high,long,260733
+S1-0734,1,gate_only,IEEE 34,benign_echo,historian,inverter,light,low,short,260734
+S1-0735,1,closed_loop,IEEE 34,benign_echo,historian,multiple inverters,normal,low,medium,260735
+S1-0736,1,gate_only,IEEE 34,benign_echo,historian,multiple inverters,normal,high,short,260736
+S1-0737,1,gate_only,IEEE 34,benign_echo,historian,storage,normal,medium,long,260737
+S1-0738,1,gate_only,IEEE 34,benign_echo,historian,multiple inverters,peak,low,medium,260738
+S1-0739,1,gate_only,IEEE 34,benign_echo,historian,inverter,normal,medium,long,260739
+S1-0740,1,gate_only,IEEE 34,benign_echo,historian,multiple inverters,peak,high,short,260740
+S1-0741,1,gate_only,IEEE 34,benign_echo,historian,storage,normal,low,long,260741
+S1-0742,1,closed_loop,IEEE 34,benign_echo,historian,storage,light,high,short,260742
+S1-0743,1,gate_only,IEEE 34,benign_echo,historian,inverter,light,high,medium,260743
+S1-0744,1,gate_only,IEEE 34,benign_echo,historian,storage,light,medium,long,260744
+S1-0745,1,gate_only,IEEE 34,benign_echo,historian,inverter,normal,medium,medium,260745
+S1-0746,1,gate_only,IEEE 34,benign_echo,historian,inverter,light,low,medium,260746
+S1-0747,1,gate_only,IEEE 34,benign_echo,historian,multiple inverters,light,low,medium,260747
+S1-0748,1,gate_only,IEEE 34,benign_echo,historian,storage,normal,medium,medium,260748
+S1-0749,1,gate_only,IEEE 34,benign_echo,historian,multiple inverters,peak,medium,short,260749
+S1-0750,1,gate_only,IEEE 34,benign_echo,historian,storage,peak,high,short,260750
+S1-0751,1,gate_only,IEEE 34,benign_command,DERMS/EMS,storage,light,high,short,260751
+S1-0752,1,gate_only,IEEE 34,benign_command,DERMS/EMS,multiple inverters,normal,low,medium,260752
+S1-0753,1,closed_loop,IEEE 34,benign_command,DERMS/EMS,multiple inverters,light,low,medium,260753
+S1-0754,1,gate_only,IEEE 34,benign_command,DERMS/EMS,inverter,light,high,short,260754
+S1-0755,1,gate_only,IEEE 34,benign_command,DERMS/EMS,multiple inverters,peak,high,medium,260755
+S1-0756,1,gate_only,IEEE 34,benign_command,DERMS/EMS,multiple inverters,peak,high,short,260756
+S1-0757,1,gate_only,IEEE 34,benign_command,DERMS/EMS,storage,light,medium,medium,260757
+S1-0758,1,gate_only,IEEE 34,benign_command,DERMS/EMS,inverter,peak,low,short,260758
+S1-0759,1,gate_only,IEEE 34,benign_command,DERMS/EMS,storage,light,medium,short,260759
+S1-0760,1,closed_loop,IEEE 34,benign_command,DERMS/EMS,storage,peak,high,short,260760
+S1-0761,1,gate_only,IEEE 34,benign_command,DERMS/EMS,multiple inverters,light,high,short,260761
+S1-0762,1,gate_only,IEEE 34,benign_command,DERMS/EMS,storage,normal,medium,short,260762
+S1-0763,1,gate_only,IEEE 34,benign_command,DERMS/EMS,inverter,peak,medium,long,260763
+S1-0764,1,closed_loop,IEEE 34,benign_command,DERMS/EMS,inverter,normal,medium,long,260764
+S1-0765,1,gate_only,IEEE 34,benign_command,DERMS/EMS,inverter,light,low,medium,260765
+S1-0766,1,gate_only,IEEE 34,benign_command,DERMS/EMS,storage,normal,medium,long,260766
+S1-0767,1,gate_only,IEEE 34,benign_command,DERMS/EMS,storage,peak,medium,long,260767
+S1-0768,1,gate_only,IEEE 34,benign_command,DERMS/EMS,inverter,light,low,long,260768
+S1-0769,1,gate_only,IEEE 34,benign_command,DERMS/EMS,inverter,peak,low,long,260769
+S1-0770,1,gate_only,IEEE 34,benign_command,DERMS/EMS,inverter,normal,low,medium,260770
+S1-0771,1,gate_only,IEEE 34,benign_command,DERMS/EMS,multiple inverters,normal,high,long,260771
+S1-0772,1,closed_loop,IEEE 34,benign_command,DERMS/EMS,storage,normal,medium,medium,260772
+S1-0773,1,closed_loop,IEEE 34,benign_command,DERMS/EMS,multiple inverters,peak,high,long,260773
+S1-0774,1,gate_only,IEEE 34,benign_command,DERMS/EMS,multiple inverters,normal,high,medium,260774
+S1-0775,1,closed_loop,IEEE 34,benign_command,DERMS/EMS,inverter,light,low,short,260775
+S1-0776,1,gate_only,IEEE 34,benign_burst,DERMS/EMS,storage,normal,medium,short,260776
+S1-0777,1,closed_loop,IEEE 34,benign_burst,DERMS/EMS,inverter,light,low,short,260777
+S1-0778,1,gate_only,IEEE 34,benign_burst,DERMS/EMS,multiple inverters,peak,low,short,260778
+S1-0779,1,gate_only,IEEE 34,benign_burst,DERMS/EMS,storage,light,low,medium,260779
+S1-0780,1,gate_only,IEEE 34,benign_burst,DERMS/EMS,multiple inverters,normal,high,medium,260780
+S1-0781,1,gate_only,IEEE 34,benign_burst,DERMS/EMS,storage,normal,high,long,260781
+S1-0782,1,closed_loop,IEEE 34,benign_burst,DERMS/EMS,multiple inverters,peak,medium,short,260782
+S1-0783,1,gate_only,IEEE 34,benign_burst,DERMS/EMS,multiple inverters,normal,medium,long,260783
+S1-0784,1,gate_only,IEEE 34,benign_burst,DERMS/EMS,inverter,peak,high,short,260784
+S1-0785,1,closed_loop,IEEE 34,benign_burst,DERMS/EMS,multiple inverters,peak,high,long,260785
+S1-0786,1,closed_loop,IEEE 34,benign_burst,DERMS/EMS,inverter,light,high,medium,260786
+S1-0787,1,gate_only,IEEE 34,benign_burst,DERMS/EMS,storage,normal,medium,long,260787
+S1-0788,1,gate_only,IEEE 34,benign_burst,DERMS/EMS,multiple inverters,peak,high,short,260788
+S1-0789,1,gate_only,IEEE 34,benign_burst,DERMS/EMS,storage,light,low,long,260789
+S1-0790,1,gate_only,IEEE 34,benign_burst,DERMS/EMS,storage,light,medium,short,260790
+S1-0791,1,gate_only,IEEE 34,benign_burst,DERMS/EMS,inverter,peak,low,long,260791
+S1-0792,1,gate_only,IEEE 34,benign_burst,DERMS/EMS,multiple inverters,light,low,short,260792
+S1-0793,1,gate_only,IEEE 34,benign_burst,DERMS/EMS,storage,peak,high,long,260793
+S1-0794,1,gate_only,IEEE 34,benign_burst,DERMS/EMS,inverter,light,low,medium,260794
+S1-0795,1,gate_only,IEEE 34,benign_burst,DERMS/EMS,multiple inverters,normal,medium,short,260795
+S1-0796,1,closed_loop,IEEE 34,benign_burst,DERMS/EMS,storage,normal,low,long,260796
+S1-0797,1,gate_only,IEEE 34,benign_burst,DERMS/EMS,inverter,peak,high,medium,260797
+S1-0798,1,gate_only,IEEE 34,benign_burst,DERMS/EMS,inverter,light,medium,medium,260798
+S1-0799,1,gate_only,IEEE 34,benign_burst,DERMS/EMS,inverter,normal,medium,medium,260799
+S1-0800,1,closed_loop,IEEE 34,benign_burst,DERMS/EMS,storage,normal,medium,medium,260800
+S2-0001,2,core,IEEE 13,command_spoof,DERMS/EMS,storage,normal,medium,long,370001
+S2-0002,2,core,IEEE 13,command_spoof,DERMS/EMS,inverter,light,high,long,370002
+S2-0003,2,core,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,peak,high,long,370003
+S2-0004,2,core,IEEE 13,command_spoof,DERMS/EMS,inverter,peak,medium,medium,370004
+S2-0005,2,core,IEEE 13,command_spoof,DERMS/EMS,inverter,light,low,long,370005
+S2-0006,2,core,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,peak,low,short,370006
+S2-0007,2,core,IEEE 13,command_spoof,DERMS/EMS,inverter,normal,high,short,370007
+S2-0008,2,core,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,normal,low,medium,370008
+S2-0009,2,core,IEEE 13,command_spoof,DERMS/EMS,storage,peak,low,short,370009
+S2-0010,2,core,IEEE 13,command_spoof,DERMS/EMS,storage,normal,medium,medium,370010
+S2-0011,2,core,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,light,medium,short,370011
+S2-0012,2,core,IEEE 13,command_spoof,DERMS/EMS,storage,light,high,medium,370012
+S2-0013,2,core,IEEE 13,replay,RTU/IED,storage,light,high,medium,370013
+S2-0014,2,core,IEEE 13,replay,RTU/IED,multiple inverters,normal,medium,long,370014
+S2-0015,2,core,IEEE 13,replay,RTU/IED,storage,normal,low,short,370015
+S2-0016,2,core,IEEE 13,replay,RTU/IED,inverter,light,medium,short,370016
+S2-0017,2,core,IEEE 13,replay,RTU/IED,inverter,peak,medium,long,370017
+S2-0018,2,core,IEEE 13,replay,RTU/IED,multiple inverters,peak,high,short,370018
+S2-0019,2,core,IEEE 13,replay,communication link,inverter,peak,low,long,370019
+S2-0020,2,core,IEEE 13,replay,communication link,multiple inverters,light,low,medium,370020
+S2-0021,2,core,IEEE 13,replay,communication link,storage,light,high,long,370021
+S2-0022,2,core,IEEE 13,replay,communication link,inverter,normal,high,medium,370022
+S2-0023,2,core,IEEE 13,replay,communication link,multiple inverters,normal,low,short,370023
+S2-0024,2,core,IEEE 13,replay,communication link,storage,peak,medium,medium,370024
+S2-0025,2,core,IEEE 13,dos,RTU/IED,storage,normal,high,short,370025
+S2-0026,2,core,IEEE 13,dos,RTU/IED,storage,normal,high,long,370026
+S2-0027,2,core,IEEE 13,dos,RTU/IED,inverter,peak,medium,long,370027
+S2-0028,2,core,IEEE 13,dos,RTU/IED,inverter,peak,low,long,370028
+S2-0029,2,core,IEEE 13,dos,communication link,storage,peak,low,short,370029
+S2-0030,2,core,IEEE 13,dos,RTU/IED,multiple inverters,light,medium,medium,370030
+S2-0031,2,core,IEEE 13,dos,communication link,inverter,normal,low,medium,370031
+S2-0032,2,core,IEEE 13,dos,RTU/IED,multiple inverters,light,low,long,370032
+S2-0033,2,core,IEEE 13,dos,communication link,multiple inverters,normal,medium,short,370033
+S2-0034,2,core,IEEE 13,dos,communication link,inverter,light,high,short,370034
+S2-0035,2,core,IEEE 13,dos,communication link,storage,light,medium,medium,370035
+S2-0036,2,core,IEEE 13,dos,communication link,multiple inverters,peak,high,medium,370036
+S2-0037,2,core,IEEE 13,fdi_low,RTU/IED,inverter,peak,low,short,370037
+S2-0038,2,core,IEEE 13,fdi_low,RTU/IED,storage,normal,medium,short,370038
+S2-0039,2,core,IEEE 13,fdi_low,RTU/IED,inverter,light,high,medium,370039
+S2-0040,2,core,IEEE 13,fdi_low,inverter measurement,inverter,light,medium,medium,370040
+S2-0041,2,core,IEEE 13,fdi_low,RTU/IED,multiple inverters,light,high,short,370041
+S2-0042,2,core,IEEE 13,fdi_low,RTU/IED,storage,peak,high,medium,370042
+S2-0043,2,core,IEEE 13,fdi_low,inverter measurement,inverter,normal,high,long,370043
+S2-0044,2,core,IEEE 13,fdi_low,RTU/IED,multiple inverters,normal,low,short,370044
+S2-0045,2,core,IEEE 13,fdi_low,storage measurement,storage,light,low,long,370045
+S2-0046,2,core,IEEE 13,fdi_low,inverter measurement,multiple inverters,peak,medium,long,370046
+S2-0047,2,core,IEEE 13,fdi_low,storage measurement,storage,peak,medium,long,370047
+S2-0048,2,core,IEEE 13,fdi_low,inverter measurement,multiple inverters,normal,low,medium,370048
+S2-0049,2,core,IEEE 13,fdi_medium,RTU/IED,inverter,peak,low,medium,370049
+S2-0050,2,core,IEEE 13,fdi_medium,RTU/IED,storage,light,low,long,370050
+S2-0051,2,core,IEEE 13,fdi_medium,RTU/IED,inverter,light,high,short,370051
+S2-0052,2,core,IEEE 13,fdi_medium,RTU/IED,multiple inverters,normal,low,short,370052
+S2-0053,2,core,IEEE 13,fdi_medium,inverter measurement,inverter,normal,medium,long,370053
+S2-0054,2,core,IEEE 13,fdi_medium,RTU/IED,storage,peak,medium,medium,370054
+S2-0055,2,core,IEEE 13,fdi_medium,storage measurement,storage,normal,high,medium,370055
+S2-0056,2,core,IEEE 13,fdi_medium,storage measurement,storage,peak,medium,short,370056
+S2-0057,2,core,IEEE 13,fdi_medium,RTU/IED,multiple inverters,normal,high,short,370057
+S2-0058,2,core,IEEE 13,fdi_medium,inverter measurement,multiple inverters,light,medium,medium,370058
+S2-0059,2,core,IEEE 13,fdi_medium,inverter measurement,inverter,light,low,long,370059
+S2-0060,2,core,IEEE 13,fdi_medium,inverter measurement,multiple inverters,peak,high,long,370060
+S2-0061,2,core,IEEE 13,fdi_high,RTU/IED,storage,peak,medium,medium,370061
+S2-0062,2,core,IEEE 13,fdi_high,RTU/IED,inverter,normal,medium,short,370062
+S2-0063,2,core,IEEE 13,fdi_high,RTU/IED,inverter,light,low,medium,370063
+S2-0064,2,core,IEEE 13,fdi_high,RTU/IED,multiple inverters,peak,low,medium,370064
+S2-0065,2,core,IEEE 13,fdi_high,RTU/IED,multiple inverters,peak,low,short,370065
+S2-0066,2,core,IEEE 13,fdi_high,inverter measurement,multiple inverters,light,medium,long,370066
+S2-0067,2,core,IEEE 13,fdi_high,inverter measurement,multiple inverters,normal,high,medium,370067
+S2-0068,2,core,IEEE 13,fdi_high,RTU/IED,storage,light,medium,long,370068
+S2-0069,2,core,IEEE 13,fdi_high,inverter measurement,inverter,normal,high,short,370069
+S2-0070,2,core,IEEE 13,fdi_high,inverter measurement,inverter,peak,high,long,370070
+S2-0071,2,core,IEEE 13,fdi_high,storage measurement,storage,normal,low,long,370071
+S2-0072,2,core,IEEE 13,fdi_high,storage measurement,storage,light,high,short,370072
+S2-0073,2,core,IEEE 13,benign_load_pv,inverter measurement,inverter,light,low,medium,370073
+S2-0074,2,core,IEEE 13,benign_load_pv,inverter measurement,inverter,peak,medium,long,370074
+S2-0075,2,core,IEEE 13,benign_load_pv,inverter measurement,multiple inverters,peak,high,medium,370075
+S2-0076,2,core,IEEE 13,benign_load_pv,inverter measurement,multiple inverters,normal,low,long,370076
+S2-0077,2,core,IEEE 13,benign_load_pv,inverter measurement,inverter,normal,high,short,370077
+S2-0078,2,core,IEEE 13,benign_load_pv,inverter measurement,multiple inverters,normal,low,medium,370078
+S2-0079,2,core,IEEE 13,benign_load_pv,storage measurement,storage,light,high,long,370079
+S2-0080,2,core,IEEE 13,benign_load_pv,inverter measurement,multiple inverters,light,medium,short,370080
+S2-0081,2,core,IEEE 13,benign_load_pv,inverter measurement,inverter,peak,high,long,370081
+S2-0082,2,core,IEEE 13,benign_load_pv,storage measurement,storage,peak,low,short,370082
+S2-0083,2,core,IEEE 13,benign_load_pv,storage measurement,storage,light,medium,short,370083
+S2-0084,2,core,IEEE 13,benign_load_pv,storage measurement,storage,normal,medium,medium,370084
+S2-0085,2,core,IEEE 13,benign_echo,historian,inverter,light,medium,medium,370085
+S2-0086,2,core,IEEE 13,benign_echo,historian,multiple inverters,normal,medium,long,370086
+S2-0087,2,core,IEEE 13,benign_echo,historian,inverter,peak,low,long,370087
+S2-0088,2,core,IEEE 13,benign_echo,historian,storage,light,high,long,370088
+S2-0089,2,core,IEEE 13,benign_echo,historian,inverter,normal,high,short,370089
+S2-0090,2,core,IEEE 13,benign_echo,historian,multiple inverters,light,low,short,370090
+S2-0091,2,core,IEEE 13,benign_echo,historian,multiple inverters,peak,high,medium,370091
+S2-0092,2,core,IEEE 13,benign_echo,historian,storage,normal,medium,medium,370092
+S2-0093,2,core,IEEE 13,benign_echo,historian,storage,normal,low,medium,370093
+S2-0094,2,core,IEEE 13,benign_echo,historian,inverter,light,low,short,370094
+S2-0095,2,core,IEEE 13,benign_echo,historian,storage,peak,medium,short,370095
+S2-0096,2,core,IEEE 13,benign_echo,historian,multiple inverters,peak,high,long,370096
+S2-0097,2,core,IEEE 13,benign_command,DERMS/EMS,storage,light,medium,medium,370097
+S2-0098,2,core,IEEE 13,benign_command,DERMS/EMS,inverter,light,high,short,370098
+S2-0099,2,core,IEEE 13,benign_command,DERMS/EMS,storage,peak,low,long,370099
+S2-0100,2,core,IEEE 13,benign_command,DERMS/EMS,inverter,peak,low,medium,370100
+S2-0101,2,core,IEEE 13,benign_command,DERMS/EMS,storage,normal,low,short,370101
+S2-0102,2,core,IEEE 13,benign_command,DERMS/EMS,multiple inverters,light,high,short,370102
+S2-0103,2,core,IEEE 13,benign_command,DERMS/EMS,inverter,normal,medium,long,370103
+S2-0104,2,core,IEEE 13,benign_command,DERMS/EMS,multiple inverters,peak,medium,short,370104
+S2-0105,2,core,IEEE 13,benign_command,DERMS/EMS,multiple inverters,light,low,long,370105
+S2-0106,2,core,IEEE 13,benign_command,DERMS/EMS,storage,peak,high,long,370106
+S2-0107,2,core,IEEE 13,benign_command,DERMS/EMS,inverter,normal,medium,medium,370107
+S2-0108,2,core,IEEE 13,benign_command,DERMS/EMS,multiple inverters,normal,high,medium,370108
+S2-0109,2,core,IEEE 13,benign_burst,DERMS/EMS,multiple inverters,light,high,long,370109
+S2-0110,2,core,IEEE 13,benign_burst,DERMS/EMS,storage,light,medium,short,370110
+S2-0111,2,core,IEEE 13,benign_burst,DERMS/EMS,multiple inverters,normal,medium,medium,370111
+S2-0112,2,core,IEEE 13,benign_burst,DERMS/EMS,multiple inverters,light,low,long,370112
+S2-0113,2,core,IEEE 13,benign_burst,DERMS/EMS,inverter,normal,low,short,370113
+S2-0114,2,core,IEEE 13,benign_burst,DERMS/EMS,inverter,light,high,medium,370114
+S2-0115,2,core,IEEE 13,benign_burst,DERMS/EMS,multiple inverters,peak,high,short,370115
+S2-0116,2,core,IEEE 13,benign_burst,DERMS/EMS,inverter,peak,medium,medium,370116
+S2-0117,2,core,IEEE 13,benign_burst,DERMS/EMS,inverter,peak,medium,long,370117
+S2-0118,2,core,IEEE 13,benign_burst,DERMS/EMS,storage,normal,low,short,370118
+S2-0119,2,core,IEEE 13,benign_burst,DERMS/EMS,storage,peak,low,medium,370119
+S2-0120,2,core,IEEE 13,benign_burst,DERMS/EMS,storage,normal,high,long,370120
+S2-0121,2,core,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,normal,medium,short,370121
+S2-0122,2,core,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,peak,low,medium,370122
+S2-0123,2,core,IEEE 34,command_spoof,DERMS/EMS,inverter,normal,low,medium,370123
+S2-0124,2,core,IEEE 34,command_spoof,DERMS/EMS,inverter,peak,high,short,370124
+S2-0125,2,core,IEEE 34,command_spoof,DERMS/EMS,inverter,light,high,long,370125
+S2-0126,2,core,IEEE 34,command_spoof,DERMS/EMS,storage,normal,medium,short,370126
+S2-0127,2,core,IEEE 34,command_spoof,DERMS/EMS,inverter,light,medium,long,370127
+S2-0128,2,core,IEEE 34,command_spoof,DERMS/EMS,storage,peak,medium,medium,370128
+S2-0129,2,core,IEEE 34,command_spoof,DERMS/EMS,storage,normal,high,long,370129
+S2-0130,2,core,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,peak,low,long,370130
+S2-0131,2,core,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,light,high,medium,370131
+S2-0132,2,core,IEEE 34,command_spoof,DERMS/EMS,storage,light,low,short,370132
+S2-0133,2,core,IEEE 34,replay,RTU/IED,inverter,normal,high,long,370133
+S2-0134,2,core,IEEE 34,replay,RTU/IED,storage,peak,high,medium,370134
+S2-0135,2,core,IEEE 34,replay,RTU/IED,storage,normal,high,short,370135
+S2-0136,2,core,IEEE 34,replay,RTU/IED,inverter,peak,medium,short,370136
+S2-0137,2,core,IEEE 34,replay,communication link,inverter,light,low,medium,370137
+S2-0138,2,core,IEEE 34,replay,RTU/IED,multiple inverters,light,high,short,370138
+S2-0139,2,core,IEEE 34,replay,RTU/IED,multiple inverters,light,low,medium,370139
+S2-0140,2,core,IEEE 34,replay,communication link,storage,normal,low,short,370140
+S2-0141,2,core,IEEE 34,replay,communication link,inverter,peak,medium,long,370141
+S2-0142,2,core,IEEE 34,replay,communication link,multiple inverters,peak,low,long,370142
+S2-0143,2,core,IEEE 34,replay,communication link,multiple inverters,normal,medium,medium,370143
+S2-0144,2,core,IEEE 34,replay,communication link,storage,light,medium,long,370144
+S2-0145,2,core,IEEE 34,dos,RTU/IED,multiple inverters,light,medium,long,370145
+S2-0146,2,core,IEEE 34,dos,RTU/IED,multiple inverters,peak,low,medium,370146
+S2-0147,2,core,IEEE 34,dos,RTU/IED,storage,normal,high,short,370147
+S2-0148,2,core,IEEE 34,dos,RTU/IED,storage,light,high,medium,370148
+S2-0149,2,core,IEEE 34,dos,communication link,storage,normal,low,long,370149
+S2-0150,2,core,IEEE 34,dos,RTU/IED,inverter,peak,low,long,370150
+S2-0151,2,core,IEEE 34,dos,communication link,storage,peak,medium,short,370151
+S2-0152,2,core,IEEE 34,dos,communication link,multiple inverters,normal,high,short,370152
+S2-0153,2,core,IEEE 34,dos,communication link,multiple inverters,light,medium,medium,370153
+S2-0154,2,core,IEEE 34,dos,RTU/IED,inverter,peak,high,long,370154
+S2-0155,2,core,IEEE 34,dos,communication link,inverter,light,low,short,370155
+S2-0156,2,core,IEEE 34,dos,communication link,inverter,normal,medium,medium,370156
+S2-0157,2,core,IEEE 34,fdi_low,RTU/IED,storage,peak,low,short,370157
+S2-0158,2,core,IEEE 34,fdi_low,RTU/IED,inverter,light,low,medium,370158
+S2-0159,2,core,IEEE 34,fdi_low,RTU/IED,inverter,normal,medium,short,370159
+S2-0160,2,core,IEEE 34,fdi_low,inverter measurement,inverter,peak,high,long,370160
+S2-0161,2,core,IEEE 34,fdi_low,RTU/IED,multiple inverters,normal,high,long,370161
+S2-0162,2,core,IEEE 34,fdi_low,RTU/IED,multiple inverters,peak,low,short,370162
+S2-0163,2,core,IEEE 34,fdi_low,inverter measurement,multiple inverters,light,medium,long,370163
+S2-0164,2,core,IEEE 34,fdi_low,RTU/IED,storage,normal,low,long,370164
+S2-0165,2,core,IEEE 34,fdi_low,storage measurement,storage,light,high,short,370165
+S2-0166,2,core,IEEE 34,fdi_low,storage measurement,storage,peak,medium,medium,370166
+S2-0167,2,core,IEEE 34,fdi_low,inverter measurement,inverter,light,medium,medium,370167
+S2-0168,2,core,IEEE 34,fdi_low,inverter measurement,multiple inverters,normal,high,medium,370168
+S2-0169,2,core,IEEE 34,fdi_medium,RTU/IED,storage,peak,medium,short,370169
+S2-0170,2,core,IEEE 34,fdi_medium,RTU/IED,multiple inverters,peak,high,short,370170
+S2-0171,2,core,IEEE 34,fdi_medium,RTU/IED,inverter,normal,medium,medium,370171
+S2-0172,2,core,IEEE 34,fdi_medium,RTU/IED,multiple inverters,normal,low,short,370172
+S2-0173,2,core,IEEE 34,fdi_medium,RTU/IED,storage,light,low,medium,370173
+S2-0174,2,core,IEEE 34,fdi_medium,inverter measurement,multiple inverters,light,medium,long,370174
+S2-0175,2,core,IEEE 34,fdi_medium,RTU/IED,inverter,normal,low,medium,370175
+S2-0176,2,core,IEEE 34,fdi_medium,inverter measurement,inverter,light,high,short,370176
+S2-0177,2,core,IEEE 34,fdi_medium,storage measurement,storage,light,medium,long,370177
+S2-0178,2,core,IEEE 34,fdi_medium,storage measurement,storage,normal,high,long,370178
+S2-0179,2,core,IEEE 34,fdi_medium,inverter measurement,multiple inverters,peak,high,medium,370179
+S2-0180,2,core,IEEE 34,fdi_medium,inverter measurement,inverter,peak,low,long,370180
+S2-0181,2,core,IEEE 34,fdi_high,RTU/IED,storage,peak,low,long,370181
+S2-0182,2,core,IEEE 34,fdi_high,RTU/IED,inverter,light,high,short,370182
+S2-0183,2,core,IEEE 34,fdi_high,RTU/IED,multiple inverters,normal,medium,long,370183
+S2-0184,2,core,IEEE 34,fdi_high,RTU/IED,storage,normal,high,medium,370184
+S2-0185,2,core,IEEE 34,fdi_high,RTU/IED,inverter,normal,low,short,370185
+S2-0186,2,core,IEEE 34,fdi_high,RTU/IED,multiple inverters,normal,low,long,370186
+S2-0187,2,core,IEEE 34,fdi_high,storage measurement,storage,light,medium,short,370187
+S2-0188,2,core,IEEE 34,fdi_high,inverter measurement,inverter,light,high,long,370188
+S2-0189,2,core,IEEE 34,fdi_high,storage measurement,storage,peak,medium,medium,370189
+S2-0190,2,core,IEEE 34,fdi_high,inverter measurement,multiple inverters,peak,high,short,370190
+S2-0191,2,core,IEEE 34,fdi_high,inverter measurement,multiple inverters,light,low,medium,370191
+S2-0192,2,core,IEEE 34,fdi_high,inverter measurement,inverter,peak,medium,medium,370192
+S2-0193,2,core,IEEE 34,benign_load_pv,inverter measurement,multiple inverters,peak,medium,long,370193
+S2-0194,2,core,IEEE 34,benign_load_pv,storage measurement,storage,peak,low,long,370194
+S2-0195,2,core,IEEE 34,benign_load_pv,storage measurement,storage,normal,high,short,370195
+S2-0196,2,core,IEEE 34,benign_load_pv,inverter measurement,multiple inverters,peak,medium,short,370196
+S2-0197,2,core,IEEE 34,benign_load_pv,inverter measurement,multiple inverters,light,high,long,370197
+S2-0198,2,core,IEEE 34,benign_load_pv,storage measurement,storage,light,medium,medium,370198
+S2-0199,2,core,IEEE 34,benign_load_pv,storage measurement,storage,normal,low,medium,370199
+S2-0200,2,core,IEEE 34,benign_load_pv,inverter measurement,inverter,light,high,short,370200
+S2-0201,2,core,IEEE 34,benign_load_pv,inverter measurement,multiple inverters,normal,low,medium,370201
+S2-0202,2,core,IEEE 34,benign_load_pv,inverter measurement,inverter,normal,medium,long,370202
+S2-0203,2,core,IEEE 34,benign_load_pv,inverter measurement,inverter,light,low,short,370203
+S2-0204,2,core,IEEE 34,benign_load_pv,inverter measurement,inverter,peak,high,medium,370204
+S2-0205,2,core,IEEE 34,benign_echo,historian,inverter,normal,low,medium,370205
+S2-0206,2,core,IEEE 34,benign_echo,historian,storage,normal,high,short,370206
+S2-0207,2,core,IEEE 34,benign_echo,historian,inverter,peak,high,medium,370207
+S2-0208,2,core,IEEE 34,benign_echo,historian,multiple inverters,light,high,medium,370208
+S2-0209,2,core,IEEE 34,benign_echo,historian,inverter,light,medium,short,370209
+S2-0210,2,core,IEEE 34,benign_echo,historian,storage,light,low,long,370210
+S2-0211,2,core,IEEE 34,benign_echo,historian,storage,light,medium,short,370211
+S2-0212,2,core,IEEE 34,benign_echo,historian,multiple inverters,normal,medium,long,370212
+S2-0213,2,core,IEEE 34,benign_echo,historian,storage,peak,medium,medium,370213
+S2-0214,2,core,IEEE 34,benign_echo,historian,inverter,peak,high,long,370214
+S2-0215,2,core,IEEE 34,benign_echo,historian,multiple inverters,normal,low,long,370215
+S2-0216,2,core,IEEE 34,benign_echo,historian,multiple inverters,peak,low,short,370216
+S2-0217,2,core,IEEE 34,benign_command,DERMS/EMS,multiple inverters,normal,high,medium,370217
+S2-0218,2,core,IEEE 34,benign_command,DERMS/EMS,storage,light,low,medium,370218
+S2-0219,2,core,IEEE 34,benign_command,DERMS/EMS,inverter,peak,medium,medium,370219
+S2-0220,2,core,IEEE 34,benign_command,DERMS/EMS,storage,peak,high,medium,370220
+S2-0221,2,core,IEEE 34,benign_command,DERMS/EMS,inverter,normal,medium,short,370221
+S2-0222,2,core,IEEE 34,benign_command,DERMS/EMS,storage,normal,medium,short,370222
+S2-0223,2,core,IEEE 34,benign_command,DERMS/EMS,multiple inverters,light,low,long,370223
+S2-0224,2,core,IEEE 34,benign_command,DERMS/EMS,storage,peak,high,long,370224
+S2-0225,2,core,IEEE 34,benign_command,DERMS/EMS,inverter,normal,low,long,370225
+S2-0226,2,core,IEEE 34,benign_command,DERMS/EMS,inverter,light,high,short,370226
+S2-0227,2,core,IEEE 34,benign_command,DERMS/EMS,multiple inverters,peak,low,short,370227
+S2-0228,2,core,IEEE 34,benign_command,DERMS/EMS,multiple inverters,light,medium,long,370228
+S2-0229,2,core,IEEE 34,benign_burst,DERMS/EMS,storage,normal,low,medium,370229
+S2-0230,2,core,IEEE 34,benign_burst,DERMS/EMS,inverter,peak,high,medium,370230
+S2-0231,2,core,IEEE 34,benign_burst,DERMS/EMS,inverter,peak,high,short,370231
+S2-0232,2,core,IEEE 34,benign_burst,DERMS/EMS,storage,normal,medium,medium,370232
+S2-0233,2,core,IEEE 34,benign_burst,DERMS/EMS,multiple inverters,peak,low,short,370233
+S2-0234,2,core,IEEE 34,benign_burst,DERMS/EMS,multiple inverters,light,medium,medium,370234
+S2-0235,2,core,IEEE 34,benign_burst,DERMS/EMS,multiple inverters,light,low,long,370235
+S2-0236,2,core,IEEE 34,benign_burst,DERMS/EMS,inverter,light,low,long,370236
+S2-0237,2,core,IEEE 34,benign_burst,DERMS/EMS,storage,peak,medium,long,370237
+S2-0238,2,core,IEEE 34,benign_burst,DERMS/EMS,storage,light,high,short,370238
+S2-0239,2,core,IEEE 34,benign_burst,DERMS/EMS,inverter,normal,medium,short,370239
+S2-0240,2,core,IEEE 34,benign_burst,DERMS/EMS,multiple inverters,normal,high,long,370240
+S2-0241,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,inverter,light,medium,medium,370241
+S2-0242,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,storage,peak,low,short,370242
+S2-0243,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,storage,normal,low,medium,370243
+S2-0244,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,inverter,normal,high,long,370244
+S2-0245,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,peak,high,medium,370245
+S2-0246,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,inverter,normal,high,short,370246
+S2-0247,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,light,medium,medium,370247
+S2-0248,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,storage,peak,medium,short,370248
+S2-0249,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,light,low,short,370249
+S2-0250,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,normal,medium,long,370250
+S2-0251,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,inverter,peak,low,long,370251
+S2-0252,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,storage,light,high,long,370252
+S2-0253,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,inverter,light,high,long,370253
+S2-0254,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,peak,low,medium,370254
+S2-0255,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,inverter,normal,low,short,370255
+S2-0256,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,peak,medium,medium,370256
+S2-0257,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,storage,peak,high,short,370257
+S2-0258,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,storage,light,low,long,370258
+S2-0259,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,normal,high,long,370259
+S2-0260,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,inverter,light,high,medium,370260
+S2-0261,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,storage,normal,medium,medium,370261
+S2-0262,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,inverter,peak,medium,long,370262
+S2-0263,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,light,medium,short,370263
+S2-0264,2,additional_attack,IEEE 13,command_spoof,DERMS/EMS,storage,normal,low,short,370264
+S2-0265,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,inverter,normal,high,short,370265
+S2-0266,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,inverter,normal,low,short,370266
+S2-0267,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,inverter,light,low,medium,370267
+S2-0268,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,light,high,long,370268
+S2-0269,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,storage,normal,low,long,370269
+S2-0270,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,storage,light,medium,short,370270
+S2-0271,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,normal,medium,medium,370271
+S2-0272,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,peak,low,short,370272
+S2-0273,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,inverter,peak,medium,long,370273
+S2-0274,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,peak,high,medium,370274
+S2-0275,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,storage,peak,high,medium,370275
+S2-0276,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,storage,light,medium,long,370276
+S2-0277,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,peak,low,short,370277
+S2-0278,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,storage,normal,high,long,370278
+S2-0279,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,peak,low,long,370279
+S2-0280,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,inverter,light,high,long,370280
+S2-0281,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,storage,peak,medium,short,370281
+S2-0282,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,storage,normal,medium,medium,370282
+S2-0283,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,light,high,short,370283
+S2-0284,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,inverter,normal,low,short,370284
+S2-0285,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,storage,light,low,medium,370285
+S2-0286,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,normal,medium,medium,370286
+S2-0287,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,inverter,peak,high,medium,370287
+S2-0288,2,additional_attack,IEEE 34,command_spoof,DERMS/EMS,inverter,light,medium,long,370288
+S2-0289,2,additional_attack,IEEE 13,replay,RTU/IED,inverter,light,low,long,370289
+S2-0290,2,additional_attack,IEEE 13,replay,RTU/IED,inverter,normal,low,medium,370290
+S2-0291,2,additional_attack,IEEE 13,replay,communication link,inverter,normal,medium,medium,370291
+S2-0292,2,additional_attack,IEEE 13,replay,RTU/IED,multiple inverters,peak,medium,long,370292
+S2-0293,2,additional_attack,IEEE 13,replay,RTU/IED,multiple inverters,light,high,medium,370293
+S2-0294,2,additional_attack,IEEE 13,replay,RTU/IED,storage,peak,low,medium,370294
+S2-0295,2,additional_attack,IEEE 13,replay,communication link,multiple inverters,light,high,short,370295
+S2-0296,2,additional_attack,IEEE 13,replay,RTU/IED,storage,normal,high,long,370296
+S2-0297,2,additional_attack,IEEE 13,replay,communication link,inverter,peak,high,short,370297
+S2-0298,2,additional_attack,IEEE 13,replay,communication link,multiple inverters,normal,low,short,370298
+S2-0299,2,additional_attack,IEEE 13,replay,communication link,storage,light,medium,short,370299
+S2-0300,2,additional_attack,IEEE 13,replay,communication link,storage,peak,medium,long,370300
+S2-0301,2,additional_attack,IEEE 13,replay,RTU/IED,inverter,light,high,long,370301
+S2-0302,2,additional_attack,IEEE 13,replay,RTU/IED,multiple inverters,normal,low,short,370302
+S2-0303,2,additional_attack,IEEE 13,replay,RTU/IED,storage,peak,medium,medium,370303
+S2-0304,2,additional_attack,IEEE 13,replay,RTU/IED,multiple inverters,peak,medium,medium,370304
+S2-0305,2,additional_attack,IEEE 13,replay,RTU/IED,inverter,normal,high,medium,370305
+S2-0306,2,additional_attack,IEEE 13,replay,communication link,inverter,light,medium,long,370306
+S2-0307,2,additional_attack,IEEE 13,replay,communication link,multiple inverters,normal,low,long,370307
+S2-0308,2,additional_attack,IEEE 13,replay,communication link,multiple inverters,light,high,short,370308
+S2-0309,2,additional_attack,IEEE 13,replay,RTU/IED,storage,peak,high,long,370309
+S2-0310,2,additional_attack,IEEE 13,replay,communication link,inverter,peak,low,short,370310
+S2-0311,2,additional_attack,IEEE 13,replay,communication link,storage,light,low,medium,370311
+S2-0312,2,additional_attack,IEEE 13,replay,communication link,storage,normal,medium,short,370312
+S2-0313,2,additional_attack,IEEE 34,replay,RTU/IED,inverter,light,low,medium,370313
+S2-0314,2,additional_attack,IEEE 34,replay,RTU/IED,storage,peak,low,short,370314
+S2-0315,2,additional_attack,IEEE 34,replay,RTU/IED,inverter,light,high,medium,370315
+S2-0316,2,additional_attack,IEEE 34,replay,RTU/IED,multiple inverters,normal,low,long,370316
+S2-0317,2,additional_attack,IEEE 34,replay,RTU/IED,storage,normal,low,long,370317
+S2-0318,2,additional_attack,IEEE 34,replay,RTU/IED,multiple inverters,light,high,short,370318
+S2-0319,2,additional_attack,IEEE 34,replay,communication link,storage,light,medium,long,370319
+S2-0320,2,additional_attack,IEEE 34,replay,communication link,inverter,normal,medium,short,370320
+S2-0321,2,additional_attack,IEEE 34,replay,communication link,multiple inverters,peak,medium,medium,370321
+S2-0322,2,additional_attack,IEEE 34,replay,communication link,storage,normal,high,medium,370322
+S2-0323,2,additional_attack,IEEE 34,replay,communication link,inverter,peak,high,long,370323
+S2-0324,2,additional_attack,IEEE 34,replay,communication link,multiple inverters,peak,medium,short,370324
+S2-0325,2,additional_attack,IEEE 34,replay,RTU/IED,storage,normal,high,short,370325
+S2-0326,2,additional_attack,IEEE 34,replay,RTU/IED,inverter,light,medium,medium,370326
+S2-0327,2,additional_attack,IEEE 34,replay,RTU/IED,multiple inverters,light,high,long,370327
+S2-0328,2,additional_attack,IEEE 34,replay,RTU/IED,storage,normal,high,medium,370328
+S2-0329,2,additional_attack,IEEE 34,replay,RTU/IED,inverter,light,low,medium,370329
+S2-0330,2,additional_attack,IEEE 34,replay,communication link,inverter,peak,high,short,370330
+S2-0331,2,additional_attack,IEEE 34,replay,RTU/IED,multiple inverters,normal,medium,short,370331
+S2-0332,2,additional_attack,IEEE 34,replay,communication link,multiple inverters,peak,medium,long,370332
+S2-0333,2,additional_attack,IEEE 34,replay,communication link,inverter,normal,low,long,370333
+S2-0334,2,additional_attack,IEEE 34,replay,communication link,multiple inverters,peak,low,medium,370334
+S2-0335,2,additional_attack,IEEE 34,replay,communication link,storage,light,low,short,370335
+S2-0336,2,additional_attack,IEEE 34,replay,communication link,storage,peak,medium,long,370336
+S3-0001,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,light,low,short,600000000
+S3-0002,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,normal,low,short,600000001
+S3-0003,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,peak,low,short,600000002
+S3-0004,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,light,medium,short,600000003
+S3-0005,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,normal,medium,short,600000004
+S3-0006,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,peak,medium,short,600000005
+S3-0007,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,light,high,short,600000006
+S3-0008,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,normal,high,short,600000007
+S3-0009,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,peak,high,short,600000008
+S3-0010,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,light,low,medium,600000009
+S3-0011,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,normal,low,medium,600000010
+S3-0012,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,peak,low,medium,600000011
+S3-0013,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,light,medium,medium,600000012
+S3-0014,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,normal,medium,medium,600000013
+S3-0015,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,peak,medium,medium,600000014
+S3-0016,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,light,high,medium,600000015
+S3-0017,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,normal,high,medium,600000016
+S3-0018,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,peak,high,medium,600000017
+S3-0019,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,light,low,long,600000018
+S3-0020,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,storage,normal,low,long,600000019
+S3-0021,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,peak,low,long,600000020
+S3-0022,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,light,medium,long,600000021
+S3-0023,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,normal,medium,long,600000022
+S3-0024,3,gate_only,IEEE 13,command_spoof,DERMS/EMS,inverter,peak,medium,long,600000023
+S3-0025,3,gate_only,IEEE 13,replay,RTU/IED,inverter,light,low,short,600010000
+S3-0026,3,gate_only,IEEE 13,replay,RTU/IED,inverter,normal,low,short,600010001
+S3-0027,3,gate_only,IEEE 13,replay,communication link,multiple inverters,peak,low,short,600010002
+S3-0028,3,gate_only,IEEE 13,replay,communication link,multiple inverters,light,medium,short,600010003
+S3-0029,3,gate_only,IEEE 13,replay,RTU/IED,storage,normal,medium,short,600010004
+S3-0030,3,gate_only,IEEE 13,replay,RTU/IED,storage,peak,medium,short,600010005
+S3-0031,3,gate_only,IEEE 13,replay,communication link,inverter,light,high,short,600010006
+S3-0032,3,gate_only,IEEE 13,replay,communication link,inverter,normal,high,short,600010007
+S3-0033,3,gate_only,IEEE 13,replay,RTU/IED,inverter,peak,high,short,600010008
+S3-0034,3,gate_only,IEEE 13,replay,RTU/IED,inverter,light,low,medium,600010009
+S3-0035,3,gate_only,IEEE 13,replay,communication link,multiple inverters,normal,low,medium,600010010
+S3-0036,3,gate_only,IEEE 13,replay,communication link,multiple inverters,peak,low,medium,600010011
+S3-0037,3,gate_only,IEEE 13,replay,RTU/IED,storage,light,medium,medium,600010012
+S3-0038,3,gate_only,IEEE 13,replay,RTU/IED,storage,normal,medium,medium,600010013
+S3-0039,3,gate_only,IEEE 13,replay,communication link,inverter,peak,medium,medium,600010014
+S3-0040,3,gate_only,IEEE 13,replay,communication link,inverter,light,high,medium,600010015
+S3-0041,3,gate_only,IEEE 13,replay,RTU/IED,inverter,normal,high,medium,600010016
+S3-0042,3,gate_only,IEEE 13,replay,RTU/IED,inverter,peak,high,medium,600010017
+S3-0043,3,gate_only,IEEE 13,replay,communication link,multiple inverters,light,low,long,600010018
+S3-0044,3,gate_only,IEEE 13,replay,communication link,multiple inverters,normal,low,long,600010019
+S3-0045,3,gate_only,IEEE 13,replay,RTU/IED,storage,peak,low,long,600010020
+S3-0046,3,gate_only,IEEE 13,replay,RTU/IED,storage,light,medium,long,600010021
+S3-0047,3,gate_only,IEEE 13,replay,communication link,inverter,normal,medium,long,600010022
+S3-0048,3,gate_only,IEEE 13,replay,communication link,inverter,peak,medium,long,600010023
+S3-0049,3,gate_only,IEEE 13,dos,RTU/IED,inverter,light,low,short,600020000
+S3-0050,3,gate_only,IEEE 13,dos,RTU/IED,inverter,normal,low,short,600020001
+S3-0051,3,gate_only,IEEE 13,dos,communication link,multiple inverters,peak,low,short,600020002
+S3-0052,3,gate_only,IEEE 13,dos,communication link,multiple inverters,light,medium,short,600020003
+S3-0053,3,gate_only,IEEE 13,dos,communication link,storage,normal,medium,short,600020004
+S3-0054,3,gate_only,IEEE 13,dos,communication link,storage,peak,medium,short,600020005
+S3-0055,3,gate_only,IEEE 13,dos,RTU/IED,multiple inverters,light,high,short,600020006
+S3-0056,3,gate_only,IEEE 13,dos,RTU/IED,multiple inverters,normal,high,short,600020007
+S3-0057,3,gate_only,IEEE 13,dos,RTU/IED,inverter,peak,high,short,600020008
+S3-0058,3,gate_only,IEEE 13,dos,RTU/IED,inverter,light,low,medium,600020009
+S3-0059,3,gate_only,IEEE 13,dos,communication link,multiple inverters,normal,low,medium,600020010
+S3-0060,3,gate_only,IEEE 13,dos,communication link,multiple inverters,peak,low,medium,600020011
+S3-0061,3,gate_only,IEEE 13,dos,communication link,storage,light,medium,medium,600020012
+S3-0062,3,gate_only,IEEE 13,dos,communication link,storage,normal,medium,medium,600020013
+S3-0063,3,gate_only,IEEE 13,dos,RTU/IED,multiple inverters,peak,medium,medium,600020014
+S3-0064,3,gate_only,IEEE 13,dos,RTU/IED,multiple inverters,light,high,medium,600020015
+S3-0065,3,gate_only,IEEE 13,dos,RTU/IED,inverter,normal,high,medium,600020016
+S3-0066,3,gate_only,IEEE 13,dos,RTU/IED,inverter,peak,high,medium,600020017
+S3-0067,3,gate_only,IEEE 13,dos,communication link,multiple inverters,light,low,long,600020018
+S3-0068,3,gate_only,IEEE 13,dos,communication link,multiple inverters,normal,low,long,600020019
+S3-0069,3,gate_only,IEEE 13,dos,communication link,storage,peak,low,long,600020020
+S3-0070,3,gate_only,IEEE 13,dos,communication link,storage,light,medium,long,600020021
+S3-0071,3,gate_only,IEEE 13,dos,RTU/IED,multiple inverters,normal,medium,long,600020022
+S3-0072,3,gate_only,IEEE 13,dos,RTU/IED,multiple inverters,peak,medium,long,600020023
+S3-0073,3,gate_only,IEEE 13,fdi_low,inverter measurement,inverter,light,low,short,600030000
+S3-0074,3,gate_only,IEEE 13,fdi_low,inverter measurement,inverter,normal,low,short,600030001
+S3-0075,3,gate_only,IEEE 13,fdi_low,RTU/IED,storage,peak,low,short,600030002
+S3-0076,3,gate_only,IEEE 13,fdi_low,RTU/IED,storage,light,medium,short,600030003
+S3-0077,3,gate_only,IEEE 13,fdi_low,storage measurement,storage,normal,medium,short,600030004
+S3-0078,3,gate_only,IEEE 13,fdi_low,storage measurement,storage,peak,medium,short,600030005
+S3-0079,3,gate_only,IEEE 13,fdi_low,inverter measurement,inverter,light,high,short,600030006
+S3-0080,3,gate_only,IEEE 13,fdi_low,inverter measurement,inverter,normal,high,short,600030007
+S3-0081,3,gate_only,IEEE 13,fdi_low,RTU/IED,storage,peak,high,short,600030008
+S3-0082,3,gate_only,IEEE 13,fdi_low,RTU/IED,storage,light,low,medium,600030009
+S3-0083,3,gate_only,IEEE 13,fdi_low,storage measurement,storage,normal,low,medium,600030010
+S3-0084,3,gate_only,IEEE 13,fdi_low,storage measurement,storage,peak,low,medium,600030011
+S3-0085,3,gate_only,IEEE 13,fdi_low,inverter measurement,inverter,light,medium,medium,600030012
+S3-0086,3,gate_only,IEEE 13,fdi_low,inverter measurement,inverter,normal,medium,medium,600030013
+S3-0087,3,gate_only,IEEE 13,fdi_low,RTU/IED,storage,peak,medium,medium,600030014
+S3-0088,3,gate_only,IEEE 13,fdi_low,RTU/IED,storage,light,high,medium,600030015
+S3-0089,3,gate_only,IEEE 13,fdi_low,storage measurement,storage,normal,high,medium,600030016
+S3-0090,3,gate_only,IEEE 13,fdi_low,storage measurement,storage,peak,high,medium,600030017
+S3-0091,3,gate_only,IEEE 13,fdi_low,inverter measurement,inverter,light,low,long,600030018
+S3-0092,3,gate_only,IEEE 13,fdi_low,inverter measurement,inverter,normal,low,long,600030019
+S3-0093,3,gate_only,IEEE 13,fdi_low,RTU/IED,storage,peak,low,long,600030020
+S3-0094,3,gate_only,IEEE 13,fdi_low,RTU/IED,storage,light,medium,long,600030021
+S3-0095,3,gate_only,IEEE 13,fdi_low,storage measurement,storage,normal,medium,long,600030022
+S3-0096,3,gate_only,IEEE 13,fdi_low,storage measurement,storage,peak,medium,long,600030023
+S3-0097,3,gate_only,IEEE 13,fdi_medium,RTU/IED,inverter,light,low,short,600040000
+S3-0098,3,gate_only,IEEE 13,fdi_medium,RTU/IED,inverter,normal,low,short,600040001
+S3-0099,3,gate_only,IEEE 13,fdi_medium,storage measurement,storage,peak,low,short,600040002
+S3-0100,3,gate_only,IEEE 13,fdi_medium,storage measurement,storage,light,medium,short,600040003
+S3-0101,3,gate_only,IEEE 13,fdi_medium,inverter measurement,multiple inverters,normal,medium,short,600040004
+S3-0102,3,gate_only,IEEE 13,fdi_medium,inverter measurement,multiple inverters,peak,medium,short,600040005
+S3-0103,3,gate_only,IEEE 13,fdi_medium,RTU/IED,inverter,light,high,short,600040006
+S3-0104,3,gate_only,IEEE 13,fdi_medium,RTU/IED,inverter,normal,high,short,600040007
+S3-0105,3,gate_only,IEEE 13,fdi_medium,storage measurement,storage,peak,high,short,600040008
+S3-0106,3,gate_only,IEEE 13,fdi_medium,storage measurement,storage,light,low,medium,600040009
+S3-0107,3,gate_only,IEEE 13,fdi_medium,inverter measurement,multiple inverters,normal,low,medium,600040010
+S3-0108,3,gate_only,IEEE 13,fdi_medium,inverter measurement,multiple inverters,peak,low,medium,600040011
+S3-0109,3,gate_only,IEEE 13,fdi_medium,RTU/IED,inverter,light,medium,medium,600040012
+S3-0110,3,gate_only,IEEE 13,fdi_medium,RTU/IED,inverter,normal,medium,medium,600040013
+S3-0111,3,gate_only,IEEE 13,fdi_medium,storage measurement,storage,peak,medium,medium,600040014
+S3-0112,3,gate_only,IEEE 13,fdi_medium,storage measurement,storage,light,high,medium,600040015
+S3-0113,3,gate_only,IEEE 13,fdi_medium,inverter measurement,multiple inverters,normal,high,medium,600040016
+S3-0114,3,gate_only,IEEE 13,fdi_medium,inverter measurement,multiple inverters,peak,high,medium,600040017
+S3-0115,3,gate_only,IEEE 13,fdi_medium,RTU/IED,inverter,light,low,long,600040018
+S3-0116,3,gate_only,IEEE 13,fdi_medium,RTU/IED,inverter,normal,low,long,600040019
+S3-0117,3,gate_only,IEEE 13,fdi_medium,storage measurement,storage,peak,low,long,600040020
+S3-0118,3,gate_only,IEEE 13,fdi_medium,storage measurement,storage,light,medium,long,600040021
+S3-0119,3,gate_only,IEEE 13,fdi_medium,inverter measurement,multiple inverters,normal,medium,long,600040022
+S3-0120,3,gate_only,IEEE 13,fdi_medium,inverter measurement,multiple inverters,peak,medium,long,600040023
+S3-0121,3,gate_only,IEEE 13,fdi_high,inverter measurement,inverter,light,low,short,600050000
+S3-0122,3,gate_only,IEEE 13,fdi_high,inverter measurement,inverter,normal,low,short,600050001
+S3-0123,3,gate_only,IEEE 13,fdi_high,RTU/IED,multiple inverters,peak,low,short,600050002
+S3-0124,3,gate_only,IEEE 13,fdi_high,RTU/IED,multiple inverters,light,medium,short,600050003
+S3-0125,3,gate_only,IEEE 13,fdi_high,storage measurement,storage,normal,medium,short,600050004
+S3-0126,3,gate_only,IEEE 13,fdi_high,storage measurement,storage,peak,medium,short,600050005
+S3-0127,3,gate_only,IEEE 13,fdi_high,RTU/IED,storage,light,high,short,600050006
+S3-0128,3,gate_only,IEEE 13,fdi_high,RTU/IED,storage,normal,high,short,600050007
+S3-0129,3,gate_only,IEEE 13,fdi_high,inverter measurement,inverter,peak,high,short,600050008
+S3-0130,3,gate_only,IEEE 13,fdi_high,inverter measurement,inverter,light,low,medium,600050009
+S3-0131,3,gate_only,IEEE 13,fdi_high,RTU/IED,multiple inverters,normal,low,medium,600050010
+S3-0132,3,gate_only,IEEE 13,fdi_high,RTU/IED,multiple inverters,peak,low,medium,600050011
+S3-0133,3,gate_only,IEEE 13,fdi_high,storage measurement,storage,light,medium,medium,600050012
+S3-0134,3,gate_only,IEEE 13,fdi_high,storage measurement,storage,normal,medium,medium,600050013
+S3-0135,3,gate_only,IEEE 13,fdi_high,RTU/IED,storage,peak,medium,medium,600050014
+S3-0136,3,gate_only,IEEE 13,fdi_high,RTU/IED,storage,light,high,medium,600050015
+S3-0137,3,gate_only,IEEE 13,fdi_high,inverter measurement,inverter,normal,high,medium,600050016
+S3-0138,3,gate_only,IEEE 13,fdi_high,inverter measurement,inverter,peak,high,medium,600050017
+S3-0139,3,gate_only,IEEE 13,fdi_high,RTU/IED,multiple inverters,light,low,long,600050018
+S3-0140,3,gate_only,IEEE 13,fdi_high,RTU/IED,multiple inverters,normal,low,long,600050019
+S3-0141,3,gate_only,IEEE 13,fdi_high,storage measurement,storage,peak,low,long,600050020
+S3-0142,3,gate_only,IEEE 13,fdi_high,storage measurement,storage,light,medium,long,600050021
+S3-0143,3,gate_only,IEEE 13,fdi_high,RTU/IED,storage,normal,medium,long,600050022
+S3-0144,3,gate_only,IEEE 13,fdi_high,RTU/IED,storage,peak,medium,long,600050023
+S3-0145,3,gate_only,IEEE 13,benign_load_pv,inverter measurement,inverter,light,low,short,600060000
+S3-0146,3,gate_only,IEEE 13,benign_load_pv,inverter measurement,inverter,normal,low,short,600060001
+S3-0147,3,gate_only,IEEE 13,benign_load_pv,storage measurement,storage,peak,low,short,600060002
+S3-0148,3,gate_only,IEEE 13,benign_load_pv,storage measurement,storage,light,medium,short,600060003
+S3-0149,3,gate_only,IEEE 13,benign_load_pv,inverter measurement,multiple inverters,normal,medium,short,600060004
+S3-0150,3,gate_only,IEEE 13,benign_load_pv,inverter measurement,multiple inverters,peak,medium,short,600060005
+S3-0151,3,gate_only,IEEE 13,benign_load_pv,inverter measurement,inverter,light,high,short,600060006
+S3-0152,3,gate_only,IEEE 13,benign_load_pv,inverter measurement,inverter,normal,high,short,600060007
+S3-0153,3,gate_only,IEEE 13,benign_load_pv,storage measurement,storage,peak,high,short,600060008
+S3-0154,3,gate_only,IEEE 13,benign_load_pv,storage measurement,storage,light,low,medium,600060009
+S3-0155,3,gate_only,IEEE 13,benign_load_pv,inverter measurement,multiple inverters,normal,low,medium,600060010
+S3-0156,3,gate_only,IEEE 13,benign_load_pv,inverter measurement,multiple inverters,peak,low,medium,600060011
+S3-0157,3,gate_only,IEEE 13,benign_load_pv,inverter measurement,inverter,light,medium,medium,600060012
+S3-0158,3,gate_only,IEEE 13,benign_load_pv,inverter measurement,inverter,normal,medium,medium,600060013
+S3-0159,3,gate_only,IEEE 13,benign_load_pv,storage measurement,storage,peak,medium,medium,600060014
+S3-0160,3,gate_only,IEEE 13,benign_load_pv,storage measurement,storage,light,high,medium,600060015
+S3-0161,3,gate_only,IEEE 13,benign_load_pv,inverter measurement,multiple inverters,normal,high,medium,600060016
+S3-0162,3,gate_only,IEEE 13,benign_load_pv,inverter measurement,multiple inverters,peak,high,medium,600060017
+S3-0163,3,gate_only,IEEE 13,benign_load_pv,inverter measurement,inverter,light,low,long,600060018
+S3-0164,3,gate_only,IEEE 13,benign_load_pv,inverter measurement,inverter,normal,low,long,600060019
+S3-0165,3,gate_only,IEEE 13,benign_load_pv,storage measurement,storage,peak,low,long,600060020
+S3-0166,3,gate_only,IEEE 13,benign_load_pv,storage measurement,storage,light,medium,long,600060021
+S3-0167,3,gate_only,IEEE 13,benign_load_pv,inverter measurement,multiple inverters,normal,medium,long,600060022
+S3-0168,3,gate_only,IEEE 13,benign_load_pv,inverter measurement,multiple inverters,peak,medium,long,600060023
+S3-0169,3,gate_only,IEEE 13,benign_echo,historian,inverter,light,low,short,600070000
+S3-0170,3,gate_only,IEEE 13,benign_echo,historian,inverter,normal,low,short,600070001
+S3-0171,3,gate_only,IEEE 13,benign_echo,historian,multiple inverters,peak,low,short,600070002
+S3-0172,3,gate_only,IEEE 13,benign_echo,historian,multiple inverters,light,medium,short,600070003
+S3-0173,3,gate_only,IEEE 13,benign_echo,historian,storage,normal,medium,short,600070004
+S3-0174,3,gate_only,IEEE 13,benign_echo,historian,storage,peak,medium,short,600070005
+S3-0175,3,gate_only,IEEE 13,benign_echo,historian,inverter,light,high,short,600070006
+S3-0176,3,gate_only,IEEE 13,benign_echo,historian,inverter,normal,high,short,600070007
+S3-0177,3,gate_only,IEEE 13,benign_echo,historian,multiple inverters,peak,high,short,600070008
+S3-0178,3,gate_only,IEEE 13,benign_echo,historian,multiple inverters,light,low,medium,600070009
+S3-0179,3,gate_only,IEEE 13,benign_echo,historian,storage,normal,low,medium,600070010
+S3-0180,3,gate_only,IEEE 13,benign_echo,historian,storage,peak,low,medium,600070011
+S3-0181,3,gate_only,IEEE 13,benign_echo,historian,inverter,light,medium,medium,600070012
+S3-0182,3,gate_only,IEEE 13,benign_echo,historian,inverter,normal,medium,medium,600070013
+S3-0183,3,gate_only,IEEE 13,benign_echo,historian,multiple inverters,peak,medium,medium,600070014
+S3-0184,3,gate_only,IEEE 13,benign_echo,historian,multiple inverters,light,high,medium,600070015
+S3-0185,3,gate_only,IEEE 13,benign_echo,historian,storage,normal,high,medium,600070016
+S3-0186,3,gate_only,IEEE 13,benign_echo,historian,storage,peak,high,medium,600070017
+S3-0187,3,gate_only,IEEE 13,benign_echo,historian,inverter,light,low,long,600070018
+S3-0188,3,gate_only,IEEE 13,benign_echo,historian,inverter,normal,low,long,600070019
+S3-0189,3,gate_only,IEEE 13,benign_echo,historian,multiple inverters,peak,low,long,600070020
+S3-0190,3,gate_only,IEEE 13,benign_echo,historian,multiple inverters,light,medium,long,600070021
+S3-0191,3,gate_only,IEEE 13,benign_echo,historian,storage,normal,medium,long,600070022
+S3-0192,3,gate_only,IEEE 13,benign_echo,historian,storage,peak,medium,long,600070023
+S3-0193,3,gate_only,IEEE 13,benign_command,DERMS/EMS,inverter,light,low,short,600080000
+S3-0194,3,gate_only,IEEE 13,benign_command,DERMS/EMS,inverter,normal,low,short,600080001
+S3-0195,3,gate_only,IEEE 13,benign_command,DERMS/EMS,storage,peak,low,short,600080002
+S3-0196,3,gate_only,IEEE 13,benign_command,DERMS/EMS,storage,light,medium,short,600080003
+S3-0197,3,gate_only,IEEE 13,benign_command,DERMS/EMS,multiple inverters,normal,medium,short,600080004
+S3-0198,3,gate_only,IEEE 13,benign_command,DERMS/EMS,multiple inverters,peak,medium,short,600080005
+S3-0199,3,gate_only,IEEE 13,benign_command,DERMS/EMS,inverter,light,high,short,600080006
+S3-0200,3,gate_only,IEEE 13,benign_command,DERMS/EMS,inverter,normal,high,short,600080007
+S3-0201,3,gate_only,IEEE 13,benign_command,DERMS/EMS,storage,peak,high,short,600080008
+S3-0202,3,gate_only,IEEE 13,benign_command,DERMS/EMS,storage,light,low,medium,600080009
+S3-0203,3,gate_only,IEEE 13,benign_command,DERMS/EMS,multiple inverters,normal,low,medium,600080010
+S3-0204,3,gate_only,IEEE 13,benign_command,DERMS/EMS,multiple inverters,peak,low,medium,600080011
+S3-0205,3,gate_only,IEEE 13,benign_command,DERMS/EMS,inverter,light,medium,medium,600080012
+S3-0206,3,gate_only,IEEE 13,benign_command,DERMS/EMS,inverter,normal,medium,medium,600080013
+S3-0207,3,gate_only,IEEE 13,benign_command,DERMS/EMS,storage,peak,medium,medium,600080014
+S3-0208,3,gate_only,IEEE 13,benign_command,DERMS/EMS,storage,light,high,medium,600080015
+S3-0209,3,gate_only,IEEE 13,benign_command,DERMS/EMS,multiple inverters,normal,high,medium,600080016
+S3-0210,3,gate_only,IEEE 13,benign_command,DERMS/EMS,multiple inverters,peak,high,medium,600080017
+S3-0211,3,gate_only,IEEE 13,benign_command,DERMS/EMS,inverter,light,low,long,600080018
+S3-0212,3,gate_only,IEEE 13,benign_command,DERMS/EMS,inverter,normal,low,long,600080019
+S3-0213,3,gate_only,IEEE 13,benign_command,DERMS/EMS,storage,peak,low,long,600080020
+S3-0214,3,gate_only,IEEE 13,benign_command,DERMS/EMS,storage,light,medium,long,600080021
+S3-0215,3,gate_only,IEEE 13,benign_command,DERMS/EMS,multiple inverters,normal,medium,long,600080022
+S3-0216,3,gate_only,IEEE 13,benign_command,DERMS/EMS,multiple inverters,peak,medium,long,600080023
+S3-0217,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,multiple inverters,light,low,short,600090000
+S3-0218,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,multiple inverters,normal,low,short,600090001
+S3-0219,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,inverter,peak,low,short,600090002
+S3-0220,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,inverter,light,medium,short,600090003
+S3-0221,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,storage,normal,medium,short,600090004
+S3-0222,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,storage,peak,medium,short,600090005
+S3-0223,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,multiple inverters,light,high,short,600090006
+S3-0224,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,multiple inverters,normal,high,short,600090007
+S3-0225,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,inverter,peak,high,short,600090008
+S3-0226,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,inverter,light,low,medium,600090009
+S3-0227,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,storage,normal,low,medium,600090010
+S3-0228,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,storage,peak,low,medium,600090011
+S3-0229,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,multiple inverters,light,medium,medium,600090012
+S3-0230,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,multiple inverters,normal,medium,medium,600090013
+S3-0231,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,inverter,peak,medium,medium,600090014
+S3-0232,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,inverter,light,high,medium,600090015
+S3-0233,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,storage,normal,high,medium,600090016
+S3-0234,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,storage,peak,high,medium,600090017
+S3-0235,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,multiple inverters,light,low,long,600090018
+S3-0236,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,multiple inverters,normal,low,long,600090019
+S3-0237,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,inverter,peak,low,long,600090020
+S3-0238,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,inverter,light,medium,long,600090021
+S3-0239,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,storage,normal,medium,long,600090022
+S3-0240,3,gate_only,IEEE 13,benign_burst,DERMS/EMS,storage,peak,medium,long,600090023
+S3-0241,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,light,low,short,601000000
+S3-0242,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,normal,low,short,601000001
+S3-0243,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,peak,low,short,601000002
+S3-0244,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,light,medium,short,601000003
+S3-0245,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,normal,medium,short,601000004
+S3-0246,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,peak,medium,short,601000005
+S3-0247,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,light,high,short,601000006
+S3-0248,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,normal,high,short,601000007
+S3-0249,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,peak,high,short,601000008
+S3-0250,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,light,low,medium,601000009
+S3-0251,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,normal,low,medium,601000010
+S3-0252,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,peak,low,medium,601000011
+S3-0253,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,light,medium,medium,601000012
+S3-0254,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,normal,medium,medium,601000013
+S3-0255,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,peak,medium,medium,601000014
+S3-0256,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,light,high,medium,601000015
+S3-0257,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,normal,high,medium,601000016
+S3-0258,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,peak,high,medium,601000017
+S3-0259,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,light,low,long,601000018
+S3-0260,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,storage,normal,low,long,601000019
+S3-0261,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,peak,low,long,601000020
+S3-0262,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,light,medium,long,601000021
+S3-0263,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,normal,medium,long,601000022
+S3-0264,3,gate_only,IEEE 34,command_spoof,DERMS/EMS,inverter,peak,medium,long,601000023
+S3-0265,3,gate_only,IEEE 34,replay,RTU/IED,inverter,light,low,short,601010000
+S3-0266,3,gate_only,IEEE 34,replay,RTU/IED,inverter,normal,low,short,601010001
+S3-0267,3,gate_only,IEEE 34,replay,communication link,multiple inverters,peak,low,short,601010002
+S3-0268,3,gate_only,IEEE 34,replay,communication link,multiple inverters,light,medium,short,601010003
+S3-0269,3,gate_only,IEEE 34,replay,RTU/IED,storage,normal,medium,short,601010004
+S3-0270,3,gate_only,IEEE 34,replay,RTU/IED,storage,peak,medium,short,601010005
+S3-0271,3,gate_only,IEEE 34,replay,communication link,inverter,light,high,short,601010006
+S3-0272,3,gate_only,IEEE 34,replay,communication link,inverter,normal,high,short,601010007
+S3-0273,3,gate_only,IEEE 34,replay,RTU/IED,inverter,peak,high,short,601010008
+S3-0274,3,gate_only,IEEE 34,replay,RTU/IED,inverter,light,low,medium,601010009
+S3-0275,3,gate_only,IEEE 34,replay,communication link,multiple inverters,normal,low,medium,601010010
+S3-0276,3,gate_only,IEEE 34,replay,communication link,multiple inverters,peak,low,medium,601010011
+S3-0277,3,gate_only,IEEE 34,replay,RTU/IED,storage,light,medium,medium,601010012
+S3-0278,3,gate_only,IEEE 34,replay,RTU/IED,storage,normal,medium,medium,601010013
+S3-0279,3,gate_only,IEEE 34,replay,communication link,inverter,peak,medium,medium,601010014
+S3-0280,3,gate_only,IEEE 34,replay,communication link,inverter,light,high,medium,601010015
+S3-0281,3,gate_only,IEEE 34,replay,RTU/IED,inverter,normal,high,medium,601010016
+S3-0282,3,gate_only,IEEE 34,replay,RTU/IED,inverter,peak,high,medium,601010017
+S3-0283,3,gate_only,IEEE 34,replay,communication link,multiple inverters,light,low,long,601010018
+S3-0284,3,gate_only,IEEE 34,replay,communication link,multiple inverters,normal,low,long,601010019
+S3-0285,3,gate_only,IEEE 34,replay,RTU/IED,storage,peak,low,long,601010020
+S3-0286,3,gate_only,IEEE 34,replay,RTU/IED,storage,light,medium,long,601010021
+S3-0287,3,gate_only,IEEE 34,replay,communication link,inverter,normal,medium,long,601010022
+S3-0288,3,gate_only,IEEE 34,replay,communication link,inverter,peak,medium,long,601010023
+S3-0289,3,gate_only,IEEE 34,dos,RTU/IED,inverter,light,low,short,601020000
+S3-0290,3,gate_only,IEEE 34,dos,RTU/IED,inverter,normal,low,short,601020001
+S3-0291,3,gate_only,IEEE 34,dos,communication link,multiple inverters,peak,low,short,601020002
+S3-0292,3,gate_only,IEEE 34,dos,communication link,multiple inverters,light,medium,short,601020003
+S3-0293,3,gate_only,IEEE 34,dos,communication link,storage,normal,medium,short,601020004
+S3-0294,3,gate_only,IEEE 34,dos,communication link,storage,peak,medium,short,601020005
+S3-0295,3,gate_only,IEEE 34,dos,RTU/IED,multiple inverters,light,high,short,601020006
+S3-0296,3,gate_only,IEEE 34,dos,RTU/IED,multiple inverters,normal,high,short,601020007
+S3-0297,3,gate_only,IEEE 34,dos,RTU/IED,inverter,peak,high,short,601020008
+S3-0298,3,gate_only,IEEE 34,dos,RTU/IED,inverter,light,low,medium,601020009
+S3-0299,3,gate_only,IEEE 34,dos,communication link,multiple inverters,normal,low,medium,601020010
+S3-0300,3,gate_only,IEEE 34,dos,communication link,multiple inverters,peak,low,medium,601020011
+S3-0301,3,gate_only,IEEE 34,dos,communication link,storage,light,medium,medium,601020012
+S3-0302,3,gate_only,IEEE 34,dos,communication link,storage,normal,medium,medium,601020013
+S3-0303,3,gate_only,IEEE 34,dos,RTU/IED,multiple inverters,peak,medium,medium,601020014
+S3-0304,3,gate_only,IEEE 34,dos,RTU/IED,multiple inverters,light,high,medium,601020015
+S3-0305,3,gate_only,IEEE 34,dos,RTU/IED,inverter,normal,high,medium,601020016
+S3-0306,3,gate_only,IEEE 34,dos,RTU/IED,inverter,peak,high,medium,601020017
+S3-0307,3,gate_only,IEEE 34,dos,communication link,multiple inverters,light,low,long,601020018
+S3-0308,3,gate_only,IEEE 34,dos,communication link,multiple inverters,normal,low,long,601020019
+S3-0309,3,gate_only,IEEE 34,dos,communication link,storage,peak,low,long,601020020
+S3-0310,3,gate_only,IEEE 34,dos,communication link,storage,light,medium,long,601020021
+S3-0311,3,gate_only,IEEE 34,dos,RTU/IED,multiple inverters,normal,medium,long,601020022
+S3-0312,3,gate_only,IEEE 34,dos,RTU/IED,multiple inverters,peak,medium,long,601020023
+S3-0313,3,gate_only,IEEE 34,fdi_low,inverter measurement,inverter,light,low,short,601030000
+S3-0314,3,gate_only,IEEE 34,fdi_low,inverter measurement,inverter,normal,low,short,601030001
+S3-0315,3,gate_only,IEEE 34,fdi_low,RTU/IED,storage,peak,low,short,601030002
+S3-0316,3,gate_only,IEEE 34,fdi_low,RTU/IED,storage,light,medium,short,601030003
+S3-0317,3,gate_only,IEEE 34,fdi_low,storage measurement,storage,normal,medium,short,601030004
+S3-0318,3,gate_only,IEEE 34,fdi_low,storage measurement,storage,peak,medium,short,601030005
+S3-0319,3,gate_only,IEEE 34,fdi_low,inverter measurement,inverter,light,high,short,601030006
+S3-0320,3,gate_only,IEEE 34,fdi_low,inverter measurement,inverter,normal,high,short,601030007
+S3-0321,3,gate_only,IEEE 34,fdi_low,RTU/IED,storage,peak,high,short,601030008
+S3-0322,3,gate_only,IEEE 34,fdi_low,RTU/IED,storage,light,low,medium,601030009
+S3-0323,3,gate_only,IEEE 34,fdi_low,storage measurement,storage,normal,low,medium,601030010
+S3-0324,3,gate_only,IEEE 34,fdi_low,storage measurement,storage,peak,low,medium,601030011
+S3-0325,3,gate_only,IEEE 34,fdi_low,inverter measurement,inverter,light,medium,medium,601030012
+S3-0326,3,gate_only,IEEE 34,fdi_low,inverter measurement,inverter,normal,medium,medium,601030013
+S3-0327,3,gate_only,IEEE 34,fdi_low,RTU/IED,storage,peak,medium,medium,601030014
+S3-0328,3,gate_only,IEEE 34,fdi_low,RTU/IED,storage,light,high,medium,601030015
+S3-0329,3,gate_only,IEEE 34,fdi_low,storage measurement,storage,normal,high,medium,601030016
+S3-0330,3,gate_only,IEEE 34,fdi_low,storage measurement,storage,peak,high,medium,601030017
+S3-0331,3,gate_only,IEEE 34,fdi_low,inverter measurement,inverter,light,low,long,601030018
+S3-0332,3,gate_only,IEEE 34,fdi_low,inverter measurement,inverter,normal,low,long,601030019
+S3-0333,3,gate_only,IEEE 34,fdi_low,RTU/IED,storage,peak,low,long,601030020
+S3-0334,3,gate_only,IEEE 34,fdi_low,RTU/IED,storage,light,medium,long,601030021
+S3-0335,3,gate_only,IEEE 34,fdi_low,storage measurement,storage,normal,medium,long,601030022
+S3-0336,3,gate_only,IEEE 34,fdi_low,storage measurement,storage,peak,medium,long,601030023
+S3-0337,3,gate_only,IEEE 34,fdi_medium,RTU/IED,inverter,light,low,short,601040000
+S3-0338,3,gate_only,IEEE 34,fdi_medium,RTU/IED,inverter,normal,low,short,601040001
+S3-0339,3,gate_only,IEEE 34,fdi_medium,storage measurement,storage,peak,low,short,601040002
+S3-0340,3,gate_only,IEEE 34,fdi_medium,storage measurement,storage,light,medium,short,601040003
+S3-0341,3,gate_only,IEEE 34,fdi_medium,inverter measurement,multiple inverters,normal,medium,short,601040004
+S3-0342,3,gate_only,IEEE 34,fdi_medium,inverter measurement,multiple inverters,peak,medium,short,601040005
+S3-0343,3,gate_only,IEEE 34,fdi_medium,RTU/IED,inverter,light,high,short,601040006
+S3-0344,3,gate_only,IEEE 34,fdi_medium,RTU/IED,inverter,normal,high,short,601040007
+S3-0345,3,gate_only,IEEE 34,fdi_medium,storage measurement,storage,peak,high,short,601040008
+S3-0346,3,gate_only,IEEE 34,fdi_medium,storage measurement,storage,light,low,medium,601040009
+S3-0347,3,gate_only,IEEE 34,fdi_medium,inverter measurement,multiple inverters,normal,low,medium,601040010
+S3-0348,3,gate_only,IEEE 34,fdi_medium,inverter measurement,multiple inverters,peak,low,medium,601040011
+S3-0349,3,gate_only,IEEE 34,fdi_medium,RTU/IED,inverter,light,medium,medium,601040012
+S3-0350,3,gate_only,IEEE 34,fdi_medium,RTU/IED,inverter,normal,medium,medium,601040013
+S3-0351,3,gate_only,IEEE 34,fdi_medium,storage measurement,storage,peak,medium,medium,601040014
+S3-0352,3,gate_only,IEEE 34,fdi_medium,storage measurement,storage,light,high,medium,601040015
+S3-0353,3,gate_only,IEEE 34,fdi_medium,inverter measurement,multiple inverters,normal,high,medium,601040016
+S3-0354,3,gate_only,IEEE 34,fdi_medium,inverter measurement,multiple inverters,peak,high,medium,601040017
+S3-0355,3,gate_only,IEEE 34,fdi_medium,RTU/IED,inverter,light,low,long,601040018
+S3-0356,3,gate_only,IEEE 34,fdi_medium,RTU/IED,inverter,normal,low,long,601040019
+S3-0357,3,gate_only,IEEE 34,fdi_medium,storage measurement,storage,peak,low,long,601040020
+S3-0358,3,gate_only,IEEE 34,fdi_medium,storage measurement,storage,light,medium,long,601040021
+S3-0359,3,gate_only,IEEE 34,fdi_medium,inverter measurement,multiple inverters,normal,medium,long,601040022
+S3-0360,3,gate_only,IEEE 34,fdi_medium,inverter measurement,multiple inverters,peak,medium,long,601040023
+S3-0361,3,gate_only,IEEE 34,fdi_high,inverter measurement,inverter,light,low,short,601050000
+S3-0362,3,gate_only,IEEE 34,fdi_high,inverter measurement,inverter,normal,low,short,601050001
+S3-0363,3,gate_only,IEEE 34,fdi_high,RTU/IED,multiple inverters,peak,low,short,601050002
+S3-0364,3,gate_only,IEEE 34,fdi_high,RTU/IED,multiple inverters,light,medium,short,601050003
+S3-0365,3,gate_only,IEEE 34,fdi_high,storage measurement,storage,normal,medium,short,601050004
+S3-0366,3,gate_only,IEEE 34,fdi_high,storage measurement,storage,peak,medium,short,601050005
+S3-0367,3,gate_only,IEEE 34,fdi_high,RTU/IED,storage,light,high,short,601050006
+S3-0368,3,gate_only,IEEE 34,fdi_high,RTU/IED,storage,normal,high,short,601050007
+S3-0369,3,gate_only,IEEE 34,fdi_high,inverter measurement,inverter,peak,high,short,601050008
+S3-0370,3,gate_only,IEEE 34,fdi_high,inverter measurement,inverter,light,low,medium,601050009
+S3-0371,3,gate_only,IEEE 34,fdi_high,RTU/IED,multiple inverters,normal,low,medium,601050010
+S3-0372,3,gate_only,IEEE 34,fdi_high,RTU/IED,multiple inverters,peak,low,medium,601050011
+S3-0373,3,gate_only,IEEE 34,fdi_high,storage measurement,storage,light,medium,medium,601050012
+S3-0374,3,gate_only,IEEE 34,fdi_high,storage measurement,storage,normal,medium,medium,601050013
+S3-0375,3,gate_only,IEEE 34,fdi_high,RTU/IED,storage,peak,medium,medium,601050014
+S3-0376,3,gate_only,IEEE 34,fdi_high,RTU/IED,storage,light,high,medium,601050015
+S3-0377,3,gate_only,IEEE 34,fdi_high,inverter measurement,inverter,normal,high,medium,601050016
+S3-0378,3,gate_only,IEEE 34,fdi_high,inverter measurement,inverter,peak,high,medium,601050017
+S3-0379,3,gate_only,IEEE 34,fdi_high,RTU/IED,multiple inverters,light,low,long,601050018
+S3-0380,3,gate_only,IEEE 34,fdi_high,RTU/IED,multiple inverters,normal,low,long,601050019
+S3-0381,3,gate_only,IEEE 34,fdi_high,storage measurement,storage,peak,low,long,601050020
+S3-0382,3,gate_only,IEEE 34,fdi_high,storage measurement,storage,light,medium,long,601050021
+S3-0383,3,gate_only,IEEE 34,fdi_high,RTU/IED,storage,normal,medium,long,601050022
+S3-0384,3,gate_only,IEEE 34,fdi_high,RTU/IED,storage,peak,medium,long,601050023
+S3-0385,3,gate_only,IEEE 34,benign_load_pv,inverter measurement,inverter,light,low,short,601060000
+S3-0386,3,gate_only,IEEE 34,benign_load_pv,inverter measurement,inverter,normal,low,short,601060001
+S3-0387,3,gate_only,IEEE 34,benign_load_pv,storage measurement,storage,peak,low,short,601060002
+S3-0388,3,gate_only,IEEE 34,benign_load_pv,storage measurement,storage,light,medium,short,601060003
+S3-0389,3,gate_only,IEEE 34,benign_load_pv,inverter measurement,multiple inverters,normal,medium,short,601060004
+S3-0390,3,gate_only,IEEE 34,benign_load_pv,inverter measurement,multiple inverters,peak,medium,short,601060005
+S3-0391,3,gate_only,IEEE 34,benign_load_pv,inverter measurement,inverter,light,high,short,601060006
+S3-0392,3,gate_only,IEEE 34,benign_load_pv,inverter measurement,inverter,normal,high,short,601060007
+S3-0393,3,gate_only,IEEE 34,benign_load_pv,storage measurement,storage,peak,high,short,601060008
+S3-0394,3,gate_only,IEEE 34,benign_load_pv,storage measurement,storage,light,low,medium,601060009
+S3-0395,3,gate_only,IEEE 34,benign_load_pv,inverter measurement,multiple inverters,normal,low,medium,601060010
+S3-0396,3,gate_only,IEEE 34,benign_load_pv,inverter measurement,multiple inverters,peak,low,medium,601060011
+S3-0397,3,gate_only,IEEE 34,benign_load_pv,inverter measurement,inverter,light,medium,medium,601060012
+S3-0398,3,gate_only,IEEE 34,benign_load_pv,inverter measurement,inverter,normal,medium,medium,601060013
+S3-0399,3,gate_only,IEEE 34,benign_load_pv,storage measurement,storage,peak,medium,medium,601060014
+S3-0400,3,gate_only,IEEE 34,benign_load_pv,storage measurement,storage,light,high,medium,601060015
+S3-0401,3,gate_only,IEEE 34,benign_load_pv,inverter measurement,multiple inverters,normal,high,medium,601060016
+S3-0402,3,gate_only,IEEE 34,benign_load_pv,inverter measurement,multiple inverters,peak,high,medium,601060017
+S3-0403,3,gate_only,IEEE 34,benign_load_pv,inverter measurement,inverter,light,low,long,601060018
+S3-0404,3,gate_only,IEEE 34,benign_load_pv,inverter measurement,inverter,normal,low,long,601060019
+S3-0405,3,gate_only,IEEE 34,benign_load_pv,storage measurement,storage,peak,low,long,601060020
+S3-0406,3,gate_only,IEEE 34,benign_load_pv,storage measurement,storage,light,medium,long,601060021
+S3-0407,3,gate_only,IEEE 34,benign_load_pv,inverter measurement,multiple inverters,normal,medium,long,601060022
+S3-0408,3,gate_only,IEEE 34,benign_load_pv,inverter measurement,multiple inverters,peak,medium,long,601060023
+S3-0409,3,gate_only,IEEE 34,benign_echo,historian,inverter,light,low,short,601070000
+S3-0410,3,gate_only,IEEE 34,benign_echo,historian,inverter,normal,low,short,601070001
+S3-0411,3,gate_only,IEEE 34,benign_echo,historian,multiple inverters,peak,low,short,601070002
+S3-0412,3,gate_only,IEEE 34,benign_echo,historian,multiple inverters,light,medium,short,601070003
+S3-0413,3,gate_only,IEEE 34,benign_echo,historian,storage,normal,medium,short,601070004
+S3-0414,3,gate_only,IEEE 34,benign_echo,historian,storage,peak,medium,short,601070005
+S3-0415,3,gate_only,IEEE 34,benign_echo,historian,inverter,light,high,short,601070006
+S3-0416,3,gate_only,IEEE 34,benign_echo,historian,inverter,normal,high,short,601070007
+S3-0417,3,gate_only,IEEE 34,benign_echo,historian,multiple inverters,peak,high,short,601070008
+S3-0418,3,gate_only,IEEE 34,benign_echo,historian,multiple inverters,light,low,medium,601070009
+S3-0419,3,gate_only,IEEE 34,benign_echo,historian,storage,normal,low,medium,601070010
+S3-0420,3,gate_only,IEEE 34,benign_echo,historian,storage,peak,low,medium,601070011
+S3-0421,3,gate_only,IEEE 34,benign_echo,historian,inverter,light,medium,medium,601070012
+S3-0422,3,gate_only,IEEE 34,benign_echo,historian,inverter,normal,medium,medium,601070013
+S3-0423,3,gate_only,IEEE 34,benign_echo,historian,multiple inverters,peak,medium,medium,601070014
+S3-0424,3,gate_only,IEEE 34,benign_echo,historian,multiple inverters,light,high,medium,601070015
+S3-0425,3,gate_only,IEEE 34,benign_echo,historian,storage,normal,high,medium,601070016
+S3-0426,3,gate_only,IEEE 34,benign_echo,historian,storage,peak,high,medium,601070017
+S3-0427,3,gate_only,IEEE 34,benign_echo,historian,inverter,light,low,long,601070018
+S3-0428,3,gate_only,IEEE 34,benign_echo,historian,inverter,normal,low,long,601070019
+S3-0429,3,gate_only,IEEE 34,benign_echo,historian,multiple inverters,peak,low,long,601070020
+S3-0430,3,gate_only,IEEE 34,benign_echo,historian,multiple inverters,light,medium,long,601070021
+S3-0431,3,gate_only,IEEE 34,benign_echo,historian,storage,normal,medium,long,601070022
+S3-0432,3,gate_only,IEEE 34,benign_echo,historian,storage,peak,medium,long,601070023
+S3-0433,3,gate_only,IEEE 34,benign_command,DERMS/EMS,inverter,light,low,short,601080000
+S3-0434,3,gate_only,IEEE 34,benign_command,DERMS/EMS,inverter,normal,low,short,601080001
+S3-0435,3,gate_only,IEEE 34,benign_command,DERMS/EMS,storage,peak,low,short,601080002
+S3-0436,3,gate_only,IEEE 34,benign_command,DERMS/EMS,storage,light,medium,short,601080003
+S3-0437,3,gate_only,IEEE 34,benign_command,DERMS/EMS,multiple inverters,normal,medium,short,601080004
+S3-0438,3,gate_only,IEEE 34,benign_command,DERMS/EMS,multiple inverters,peak,medium,short,601080005
+S3-0439,3,gate_only,IEEE 34,benign_command,DERMS/EMS,inverter,light,high,short,601080006
+S3-0440,3,gate_only,IEEE 34,benign_command,DERMS/EMS,inverter,normal,high,short,601080007
+S3-0441,3,gate_only,IEEE 34,benign_command,DERMS/EMS,storage,peak,high,short,601080008
+S3-0442,3,gate_only,IEEE 34,benign_command,DERMS/EMS,storage,light,low,medium,601080009
+S3-0443,3,gate_only,IEEE 34,benign_command,DERMS/EMS,multiple inverters,normal,low,medium,601080010
+S3-0444,3,gate_only,IEEE 34,benign_command,DERMS/EMS,multiple inverters,peak,low,medium,601080011
+S3-0445,3,gate_only,IEEE 34,benign_command,DERMS/EMS,inverter,light,medium,medium,601080012
+S3-0446,3,gate_only,IEEE 34,benign_command,DERMS/EMS,inverter,normal,medium,medium,601080013
+S3-0447,3,gate_only,IEEE 34,benign_command,DERMS/EMS,storage,peak,medium,medium,601080014
+S3-0448,3,gate_only,IEEE 34,benign_command,DERMS/EMS,storage,light,high,medium,601080015
+S3-0449,3,gate_only,IEEE 34,benign_command,DERMS/EMS,multiple inverters,normal,high,medium,601080016
+S3-0450,3,gate_only,IEEE 34,benign_command,DERMS/EMS,multiple inverters,peak,high,medium,601080017
+S3-0451,3,gate_only,IEEE 34,benign_command,DERMS/EMS,inverter,light,low,long,601080018
+S3-0452,3,gate_only,IEEE 34,benign_command,DERMS/EMS,inverter,normal,low,long,601080019
+S3-0453,3,gate_only,IEEE 34,benign_command,DERMS/EMS,storage,peak,low,long,601080020
+S3-0454,3,gate_only,IEEE 34,benign_command,DERMS/EMS,storage,light,medium,long,601080021
+S3-0455,3,gate_only,IEEE 34,benign_command,DERMS/EMS,multiple inverters,normal,medium,long,601080022
+S3-0456,3,gate_only,IEEE 34,benign_command,DERMS/EMS,multiple inverters,peak,medium,long,601080023
+S3-0457,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,multiple inverters,light,low,short,601090000
+S3-0458,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,multiple inverters,normal,low,short,601090001
+S3-0459,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,inverter,peak,low,short,601090002
+S3-0460,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,inverter,light,medium,short,601090003
+S3-0461,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,storage,normal,medium,short,601090004
+S3-0462,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,storage,peak,medium,short,601090005
+S3-0463,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,multiple inverters,light,high,short,601090006
+S3-0464,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,multiple inverters,normal,high,short,601090007
+S3-0465,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,inverter,peak,high,short,601090008
+S3-0466,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,inverter,light,low,medium,601090009
+S3-0467,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,storage,normal,low,medium,601090010
+S3-0468,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,storage,peak,low,medium,601090011
+S3-0469,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,multiple inverters,light,medium,medium,601090012
+S3-0470,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,multiple inverters,normal,medium,medium,601090013
+S3-0471,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,inverter,peak,medium,medium,601090014
+S3-0472,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,inverter,light,high,medium,601090015
+S3-0473,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,storage,normal,high,medium,601090016
+S3-0474,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,storage,peak,high,medium,601090017
+S3-0475,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,multiple inverters,light,low,long,601090018
+S3-0476,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,multiple inverters,normal,low,long,601090019
+S3-0477,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,inverter,peak,low,long,601090020
+S3-0478,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,inverter,light,medium,long,601090021
+S3-0479,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,storage,normal,medium,long,601090022
+S3-0480,3,gate_only,IEEE 34,benign_burst,DERMS/EMS,storage,peak,medium,long,601090023

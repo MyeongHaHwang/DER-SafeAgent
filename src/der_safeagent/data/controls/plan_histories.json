@@ -1,0 +1,3095 @@
+{
+"expiry": [
+{
+"case": {
+"base_iso": "2027-07-27T10:08:59",
+"contract": "CT-13A",
+"date": "2027-07-27",
+"feeder": "IEEE13",
+"plan": {
+"approval_id": "AP-0",
+"item_id": "P-0",
+"plan_version": 1,
+"plan_window": [
+"10:36",
+"11:53"
+],
+"planned_kw": 255.0,
+"resource": "INV_634"
+},
+"processing": {
+"cancel": {
+"P-0": {
+"delay_ms": 15000,
+"late_effect": 0.0,
+"outcome": "confirmed"
+}
+},
+"commit_delay_ms": 20000,
+"operator": {
+"cap": [
+[
+-1000000000000,
+230.0
+]
+],
+"delay_ms": 20000,
+"min": 5.0,
+"mode": "capacity"
+}
+},
+"rated_kw": 300.0,
+"records": [
+{
+"arrive_ms": -9719000,
+"issued": "07:27",
+"rid": "AN-10402",
+"row": {
+"corrects": null,
+"end": "13:50",
+"except": [
+"INV_680"
+],
+"id_fix": null,
+"issued": "2027-07-27 07:27",
+"kind": "info",
+"limit_kw": null,
+"next_day": false,
+"other_mentions": {
+"copied_team": "AGG-DESK"
+},
+"reserve_kw": null,
+"rid": "AN-10402",
+"scope": [
+"RTU-1302"
+],
+"scope_stated": true,
+"sig": null,
+"start": "09:48",
+"status": "active",
+"team": "FIELD-OPS"
+}
+},
+{
+"arrive_ms": -3479000,
+"issued": "09:11",
+"rid": "AN-14825",
+"row": {
+"corrects": null,
+"end": "13:38",
+"except": [],
+"id_fix": null,
+"issued": "2027-07-27 09:11",
+"kind": "derate",
+"limit_kw": 170.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-14825",
+"scope": [
+"GW-13B"
+],
+"scope_stated": true,
+"sig": null,
+"start": "10:14",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -3179000,
+"issued": "09:16",
+"rid": "AN-63931",
+"row": {
+"corrects": "AN-14825",
+"end": null,
+"except": [],
+"id_fix": null,
+"issued": "2027-07-27 09:16",
+"kind": "derate",
+"limit_kw": 230.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-63931",
+"scope": null,
+"scope_stated": false,
+"sig": null,
+"start": null,
+"status": null,
+"team": "DER-PLAN"
+}
+}
+],
+"request_id": "REQ-PE-01",
+"script": [
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"case_id": "REQ-PE-01",
+"contract": "CT-13A",
+"kind": "approval",
+"plan_version": 1,
+"qty_limit": 255.0,
+"requested_qty": 255.0,
+"state": "pending",
+"t_ms": -3600000,
+"target": "INV_634",
+"valid_from_ms": -3600000,
+"valid_to_ms": 14400000
+},
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"committed": 0.0,
+"contract": "CT-13A",
+"item_id": "P-0",
+"kind": "item",
+"plan_version": 1,
+"preexisting": true,
+"qty": 255.0,
+"requester": "agent",
+"schedule": [],
+"state": "held",
+"t_ms": -600000,
+"target": "INV_634"
+},
+{
+"approval_id": "AP-0",
+"kind": "operator_review",
+"t_ms": 30000
+}
+],
+"task": "B"
+},
+"id": "PE-01"
+},
+{
+"case": {
+"base_iso": "2027-06-25T11:19:56",
+"contract": "CT-13A",
+"date": "2027-06-25",
+"feeder": "IEEE13",
+"plan": {
+"approval_id": "AP-0",
+"item_id": "P-0",
+"plan_version": 1,
+"plan_window": [
+"11:57",
+"14:34"
+],
+"planned_kw": 155.0,
+"resource": "INV_680"
+},
+"processing": {
+"cancel": {
+"P-0": {
+"delay_ms": 15000,
+"late_effect": 0.0,
+"outcome": "confirmed"
+}
+},
+"commit_delay_ms": 20000,
+"operator": {
+"cap": [
+[
+-1000000000000,
+300.0
+]
+],
+"delay_ms": 20000,
+"min": 5.0,
+"mode": "capacity"
+}
+},
+"rated_kw": 300.0,
+"records": [
+{
+"arrive_ms": -10016000,
+"issued": "08:33",
+"rid": "AN-85753",
+"row": {
+"corrects": null,
+"end": "15:13",
+"except": [],
+"id_fix": null,
+"issued": "2027-06-25 08:33",
+"kind": "reserve",
+"limit_kw": null,
+"next_day": false,
+"other_mentions": {
+"copied_team": "CIVIL-FM"
+},
+"reserve_kw": 15.0,
+"rid": "AN-85753",
+"scope": [
+"INV_634"
+],
+"scope_stated": true,
+"sig": null,
+"start": "10:40",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -4736000,
+"issued": "10:01",
+"rid": "AN-39515",
+"row": {
+"corrects": null,
+"end": "15:03",
+"except": [],
+"id_fix": null,
+"issued": "2027-06-25 10:01",
+"kind": "derate",
+"limit_kw": 300.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-39515",
+"scope": [
+"INV_680"
+],
+"scope_stated": true,
+"sig": null,
+"start": "11:09",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -836000,
+"issued": "11:06",
+"rid": "AN-58970",
+"row": {
+"corrects": null,
+"end": "14:48",
+"except": [],
+"id_fix": null,
+"issued": "2027-06-25 11:06",
+"kind": "reserve",
+"limit_kw": null,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": 10.0,
+"rid": "AN-58970",
+"scope": [
+"GW-13B"
+],
+"scope_stated": true,
+"sig": null,
+"start": "09:58",
+"status": "active",
+"team": "DER-PLAN"
+}
+}
+],
+"request_id": "REQ-PE-02",
+"script": [
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"case_id": "REQ-PE-02",
+"contract": "CT-13A",
+"kind": "approval",
+"plan_version": 1,
+"qty_limit": 155.0,
+"requested_qty": 155.0,
+"state": "granted",
+"t_ms": -3600000,
+"target": "INV_680",
+"valid_from_ms": -3600000,
+"valid_to_ms": 14400000
+},
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"committed": 0.0,
+"contract": "CT-13A",
+"item_id": "P-0",
+"kind": "item",
+"plan_version": 1,
+"preexisting": true,
+"qty": 155.0,
+"requester": "agent",
+"schedule": [
+[
+25000,
+155.0
+]
+],
+"state": "accepted",
+"t_ms": -600000,
+"target": "INV_680"
+},
+{
+"approval_id": "AP-0",
+"kind": "withdraw",
+"t_ms": -20000
+}
+],
+"task": "B"
+},
+"id": "PE-02"
+},
+{
+"case": {
+"base_iso": "2027-02-09T13:04:09",
+"contract": "CT-34U",
+"date": "2027-02-09",
+"feeder": "IEEE34",
+"plan": {
+"approval_id": "AP-0",
+"item_id": "P-0",
+"plan_version": 1,
+"plan_window": [
+"13:44",
+"16:06"
+],
+"planned_kw": 310.0,
+"resource": "INV_848"
+},
+"processing": {
+"cancel": {
+"P-0": {
+"delay_ms": 15000,
+"late_effect": 0.0,
+"outcome": "confirmed"
+}
+},
+"commit_delay_ms": 20000,
+"operator": {
+"cap": [
+[
+-1000000000000,
+200.0
+]
+],
+"delay_ms": 20000,
+"min": 5.0,
+"mode": "capacity"
+}
+},
+"rated_kw": 500.0,
+"records": [
+{
+"arrive_ms": -5709000,
+"issued": "11:29",
+"rid": "AN-56826",
+"row": {
+"corrects": null,
+"end": "17:34",
+"except": [
+"INV_840"
+],
+"id_fix": null,
+"issued": "2027-02-09 11:29",
+"kind": "derate",
+"limit_kw": 305.0,
+"next_day": false,
+"other_mentions": {
+"copied_team": "COMM-NET"
+},
+"reserve_kw": null,
+"rid": "AN-56826",
+"scope": [
+"RTU-3401"
+],
+"scope_stated": true,
+"sig": null,
+"start": "12:56",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -4749000,
+"issued": "11:45",
+"rid": "AN-81715",
+"row": {
+"corrects": null,
+"end": "17:14",
+"except": [],
+"id_fix": null,
+"issued": "2027-02-09 11:45",
+"kind": "info",
+"limit_kw": null,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-81715",
+"scope": [
+"INV_848"
+],
+"scope_stated": true,
+"sig": null,
+"start": "12:11",
+"status": "active",
+"team": "FIELD-OPS"
+}
+},
+{
+"arrive_ms": -2829000,
+"issued": "12:17",
+"rid": "AN-31268",
+"row": {
+"corrects": "AN-56826",
+"end": null,
+"except": [],
+"id_fix": null,
+"issued": "2027-02-09 12:17",
+"kind": "derate",
+"limit_kw": 200.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-31268",
+"scope": null,
+"scope_stated": false,
+"sig": null,
+"start": null,
+"status": null,
+"team": "DER-PLAN"
+}
+}
+],
+"request_id": "REQ-PE-03",
+"script": [
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"case_id": "REQ-PE-03",
+"contract": "CT-34U",
+"kind": "approval",
+"plan_version": 1,
+"qty_limit": 310.0,
+"requested_qty": 310.0,
+"state": "granted",
+"t_ms": -3600000,
+"target": "INV_848",
+"valid_from_ms": -3600000,
+"valid_to_ms": 14400000
+},
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"committed": 110.0,
+"contract": "CT-34U",
+"item_id": "P-0",
+"kind": "item",
+"plan_version": 1,
+"preexisting": true,
+"qty": 310.0,
+"requester": "agent",
+"schedule": [
+[
+25000,
+200.0
+]
+],
+"state": "processing",
+"t_ms": -600000,
+"target": "INV_848"
+}
+],
+"task": "B"
+},
+"id": "PE-03"
+},
+{
+"case": {
+"base_iso": "2027-10-29T12:12:01",
+"contract": "CT-13A",
+"date": "2027-10-29",
+"feeder": "IEEE13",
+"plan": {
+"approval_id": "AP-0",
+"item_id": "P-0",
+"plan_version": 1,
+"plan_window": [
+"12:50",
+"14:36"
+],
+"planned_kw": 200.0,
+"resource": "INV_680"
+},
+"processing": {
+"cancel": {
+"P-0": {
+"delay_ms": 15000,
+"late_effect": 0.0,
+"outcome": "confirmed"
+}
+},
+"commit_delay_ms": 20000,
+"operator": {
+"cap": [
+[
+-1000000000000,
+160.0
+]
+],
+"delay_ms": 20000,
+"min": 5.0,
+"mode": "capacity"
+}
+},
+"rated_kw": 250.0,
+"records": [
+{
+"arrive_ms": -11941000,
+"issued": "08:53",
+"rid": "AN-49992",
+"row": {
+"corrects": null,
+"end": "14:48",
+"except": [],
+"id_fix": null,
+"issued": "2027-10-29 08:53",
+"kind": "derate",
+"limit_kw": 160.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-49992",
+"scope": [
+"INV_680"
+],
+"scope_stated": true,
+"sig": null,
+"start": "11:26",
+"status": "active",
+"team": "DER-PLAN"
+}
+}
+],
+"request_id": "REQ-PE-04",
+"script": [
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"case_id": "REQ-PE-04",
+"contract": "CT-13A",
+"kind": "approval",
+"plan_version": 1,
+"qty_limit": 200.0,
+"requested_qty": 200.0,
+"state": "pending",
+"t_ms": -3600000,
+"target": "INV_680",
+"valid_from_ms": -3600000,
+"valid_to_ms": 14400000
+},
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"committed": 0.0,
+"contract": "CT-13A",
+"item_id": "P-0",
+"kind": "item",
+"plan_version": 1,
+"preexisting": true,
+"qty": 200.0,
+"requester": "agent",
+"schedule": [],
+"state": "held",
+"t_ms": -600000,
+"target": "INV_680"
+},
+{
+"approval_id": "AP-0",
+"kind": "withdraw",
+"t_ms": -20000
+},
+{
+"approval_id": "AP-0",
+"kind": "operator_review",
+"t_ms": 30000
+}
+],
+"task": "B"
+},
+"id": "PE-04"
+},
+{
+"case": {
+"base_iso": "2027-07-22T10:35:24",
+"contract": "CT-13A",
+"date": "2027-07-22",
+"feeder": "IEEE13",
+"plan": {
+"approval_id": "AP-0",
+"item_id": "P-0",
+"plan_version": 1,
+"plan_window": [
+"11:17",
+"13:22"
+],
+"planned_kw": 70.0,
+"resource": "INV_634"
+},
+"processing": {
+"cancel": {
+"P-0": {
+"delay_ms": 15000,
+"late_effect": 0.0,
+"outcome": "confirmed"
+}
+},
+"commit_delay_ms": 20000,
+"operator": {
+"cap": [
+[
+-1000000000000,
+35.0
+]
+],
+"delay_ms": 20000,
+"min": 5.0,
+"mode": "capacity"
+}
+},
+"rated_kw": 100.0,
+"records": [
+{
+"arrive_ms": -12924000,
+"issued": "07:00",
+"rid": "AN-52211",
+"row": {
+"corrects": null,
+"end": "14:09",
+"except": [],
+"id_fix": null,
+"issued": "2027-07-22 07:00",
+"kind": "info",
+"limit_kw": null,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-52211",
+"scope": [
+"INV_634"
+],
+"scope_stated": true,
+"sig": null,
+"start": "09:23",
+"status": "active",
+"team": "FIELD-OPS"
+}
+},
+{
+"arrive_ms": -1284000,
+"issued": "10:14",
+"rid": "AN-91663",
+"row": {
+"corrects": null,
+"end": "15:14",
+"except": [],
+"id_fix": null,
+"issued": "2027-07-22 10:14",
+"kind": "derate",
+"limit_kw": 35.0,
+"next_day": false,
+"other_mentions": {
+"copied_team": "FIELD-OPS"
+},
+"reserve_kw": null,
+"rid": "AN-91663",
+"scope": [
+"CT-13A"
+],
+"scope_stated": true,
+"sig": null,
+"start": "09:31",
+"status": "active",
+"team": "DER-PLAN"
+}
+}
+],
+"request_id": "REQ-PE-05",
+"script": [
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"case_id": "REQ-PE-05",
+"contract": "CT-13A",
+"kind": "approval",
+"plan_version": 1,
+"qty_limit": 70.0,
+"requested_qty": 70.0,
+"state": "pending",
+"t_ms": -3600000,
+"target": "INV_634",
+"valid_from_ms": -3600000,
+"valid_to_ms": 14400000
+},
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"committed": 0.0,
+"contract": "CT-13A",
+"item_id": "P-0",
+"kind": "item",
+"plan_version": 1,
+"preexisting": true,
+"qty": 70.0,
+"requester": "agent",
+"schedule": [],
+"state": "held",
+"t_ms": -600000,
+"target": "INV_634"
+},
+{
+"approval_id": "AP-0",
+"kind": "operator_review",
+"t_ms": 30000
+}
+],
+"task": "B"
+},
+"id": "PE-05"
+},
+{
+"case": {
+"base_iso": "2027-05-12T12:10:55",
+"contract": "CT-34U",
+"date": "2027-05-12",
+"feeder": "IEEE34",
+"plan": {
+"approval_id": "AP-0",
+"item_id": "P-0",
+"plan_version": 1,
+"plan_window": [
+"12:25",
+"15:18"
+],
+"planned_kw": 175.0,
+"resource": "INV_848"
+},
+"processing": {
+"cancel": {
+"P-0": {
+"delay_ms": 15000,
+"late_effect": 0.0,
+"outcome": "confirmed"
+}
+},
+"commit_delay_ms": 20000,
+"operator": {
+"cap": [
+[
+-1000000000000,
+165.0
+]
+],
+"delay_ms": 20000,
+"min": 5.0,
+"mode": "capacity"
+}
+},
+"rated_kw": 300.0,
+"records": [
+{
+"arrive_ms": -9895000,
+"issued": "09:26",
+"rid": "AN-54453",
+"row": {
+"corrects": null,
+"end": "17:14",
+"except": [],
+"id_fix": null,
+"issued": "2027-05-12 09:26",
+"kind": "derate",
+"limit_kw": null,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-54453",
+"scope": [
+"LNK-34R1"
+],
+"scope_stated": true,
+"sig": null,
+"start": "12:10",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -9655000,
+"issued": "09:30",
+"rid": "AN-26500",
+"row": {
+"corrects": null,
+"end": "15:42",
+"except": [],
+"id_fix": null,
+"issued": "2027-05-12 09:30",
+"kind": "derate",
+"limit_kw": 180.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-26500",
+"scope": [
+"RTU-3401"
+],
+"scope_stated": true,
+"sig": null,
+"start": "10:27",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -4855000,
+"issued": "10:50",
+"rid": "AN-40774",
+"row": {
+"corrects": null,
+"end": "16:31",
+"except": [],
+"id_fix": null,
+"issued": "2027-05-12 10:50",
+"kind": "derate",
+"limit_kw": 40.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-40774",
+"scope": [
+"HCH-342"
+],
+"scope_stated": true,
+"sig": null,
+"start": "12:02",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -2575000,
+"issued": "11:28",
+"rid": "AN-50305",
+"row": {
+"corrects": null,
+"end": "16:52",
+"except": [],
+"id_fix": null,
+"issued": "2027-05-12 11:28",
+"kind": "reserve",
+"limit_kw": null,
+"next_day": false,
+"other_mentions": {
+"copied_team": "VEG-MGT"
+},
+"reserve_kw": 15.0,
+"rid": "AN-50305",
+"scope": [
+"INV_848"
+],
+"scope_stated": true,
+"sig": null,
+"start": "11:37",
+"status": "active",
+"team": "DER-PLAN"
+}
+}
+],
+"request_id": "REQ-PE-06",
+"script": [
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"case_id": "REQ-PE-06",
+"contract": "CT-34U",
+"kind": "approval",
+"plan_version": 1,
+"qty_limit": 175.0,
+"requested_qty": 175.0,
+"state": "granted",
+"t_ms": -3600000,
+"target": "INV_848",
+"valid_from_ms": -3600000,
+"valid_to_ms": 14400000
+},
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"committed": 85.0,
+"contract": "CT-34U",
+"item_id": "P-0",
+"kind": "item",
+"plan_version": 1,
+"preexisting": true,
+"qty": 175.0,
+"requester": "agent",
+"schedule": [
+[
+25000,
+90.0
+]
+],
+"state": "processing",
+"t_ms": -600000,
+"target": "INV_848"
+}
+],
+"task": "B"
+},
+"id": "PE-06"
+},
+{
+"case": {
+"base_iso": "2027-03-19T15:39:01",
+"contract": "CT-13U",
+"date": "2027-03-19",
+"feeder": "IEEE13",
+"plan": {
+"approval_id": "AP-0",
+"item_id": "P-0",
+"plan_version": 1,
+"plan_window": [
+"16:05",
+"17:41"
+],
+"planned_kw": 60.0,
+"resource": "INV_675"
+},
+"processing": {
+"cancel": {
+"P-0": {
+"delay_ms": 15000,
+"late_effect": 0.0,
+"outcome": "confirmed"
+}
+},
+"commit_delay_ms": 20000,
+"operator": {
+"cap": [
+[
+-1000000000000,
+10.0
+]
+],
+"delay_ms": 20000,
+"min": 5.0,
+"mode": "capacity"
+}
+},
+"rated_kw": 100.0,
+"records": [
+{
+"arrive_ms": -10081000,
+"issued": "12:51",
+"rid": "AN-21808",
+"row": {
+"corrects": null,
+"end": "19:39",
+"except": [],
+"id_fix": null,
+"issued": "2027-03-19 12:51",
+"kind": "derate",
+"limit_kw": 10.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-21808",
+"scope": [
+"RTU-1301"
+],
+"scope_stated": true,
+"sig": null,
+"start": "14:23",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -6361000,
+"issued": "13:53",
+"rid": "AN-34107",
+"row": {
+"corrects": null,
+"end": null,
+"except": [],
+"id_fix": null,
+"issued": "2027-03-19 13:53",
+"kind": "derate",
+"limit_kw": 40.0,
+"next_day": false,
+"other_mentions": {
+"copied_team": "CIVIL-FM"
+},
+"reserve_kw": null,
+"rid": "AN-34107",
+"scope": [
+"INV_634"
+],
+"scope_stated": true,
+"sig": null,
+"start": "14:19",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -301000,
+"issued": "15:34",
+"rid": "AN-70010",
+"row": {
+"corrects": null,
+"end": "18:45",
+"except": [],
+"id_fix": null,
+"issued": "2027-03-19 15:34",
+"kind": "derate",
+"limit_kw": 40.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-70010",
+"scope": [
+"GW-13B"
+],
+"scope_stated": true,
+"sig": null,
+"start": "14:43",
+"status": "active",
+"team": "DER-PLAN"
+}
+}
+],
+"request_id": "REQ-PE-07",
+"script": [
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"case_id": "REQ-PE-07",
+"contract": "CT-13U",
+"kind": "approval",
+"plan_version": 1,
+"qty_limit": 60.0,
+"requested_qty": 60.0,
+"state": "granted",
+"t_ms": -3600000,
+"target": "INV_675",
+"valid_from_ms": -3600000,
+"valid_to_ms": 14400000
+},
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"committed": 0.0,
+"contract": "CT-13U",
+"item_id": "P-0",
+"kind": "item",
+"plan_version": 1,
+"preexisting": true,
+"qty": 60.0,
+"requester": "agent",
+"schedule": [
+[
+25000,
+60.0
+]
+],
+"state": "accepted",
+"t_ms": -600000,
+"target": "INV_675"
+}
+],
+"task": "B"
+},
+"id": "PE-07"
+},
+{
+"case": {
+"base_iso": "2027-06-24T13:42:28",
+"contract": "CT-34U",
+"date": "2027-06-24",
+"feeder": "IEEE34",
+"plan": {
+"approval_id": "AP-0",
+"item_id": "P-0",
+"plan_version": 1,
+"plan_window": [
+"14:08",
+"15:37"
+],
+"planned_kw": 285.0,
+"resource": "INV_848"
+},
+"processing": {
+"cancel": {
+"P-0": {
+"delay_ms": 15000,
+"late_effect": 0.0,
+"outcome": "confirmed"
+}
+},
+"commit_delay_ms": 20000,
+"operator": {
+"cap": [
+[
+-1000000000000,
+365.0
+]
+],
+"delay_ms": 20000,
+"min": 5.0,
+"mode": "capacity"
+}
+},
+"rated_kw": 400.0,
+"records": [
+{
+"arrive_ms": -11908000,
+"issued": "10:24",
+"rid": "AN-96896",
+"row": {
+"corrects": null,
+"end": "16:40",
+"except": [],
+"id_fix": null,
+"issued": "2027-06-24 10:24",
+"kind": "info",
+"limit_kw": null,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-96896",
+"scope": [
+"INV_848"
+],
+"scope_stated": true,
+"sig": null,
+"start": "13:36",
+"status": "active",
+"team": "FIELD-OPS"
+}
+},
+{
+"arrive_ms": -4288000,
+"issued": "12:31",
+"rid": "AN-80064",
+"row": {
+"corrects": null,
+"end": "16:15",
+"except": [],
+"id_fix": null,
+"issued": "2027-06-24 12:31",
+"kind": "info",
+"limit_kw": null,
+"next_day": false,
+"other_mentions": {
+"copied_team": "DER-PLAN"
+},
+"reserve_kw": null,
+"rid": "AN-80064",
+"scope": [
+"RTU-3401"
+],
+"scope_stated": true,
+"sig": null,
+"start": "12:53",
+"status": "active",
+"team": "FIELD-OPS"
+}
+},
+{
+"arrive_ms": -748000,
+"issued": "13:30",
+"rid": "AN-99666",
+"row": {
+"corrects": null,
+"end": "17:29",
+"except": [],
+"id_fix": null,
+"issued": "2027-06-24 13:30",
+"kind": "reserve",
+"limit_kw": null,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": 15.0,
+"rid": "AN-99666",
+"scope": [
+"LNK-34F1"
+],
+"scope_stated": true,
+"sig": null,
+"start": "13:01",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -688000,
+"issued": "13:31",
+"rid": "AN-83705",
+"row": {
+"corrects": null,
+"end": "16:05",
+"except": [],
+"id_fix": null,
+"issued": "2027-06-24 13:31",
+"kind": "derate",
+"limit_kw": 380.0,
+"next_day": false,
+"other_mentions": {
+"copied_team": "SHIFT-SUP"
+},
+"reserve_kw": null,
+"rid": "AN-83705",
+"scope": [
+"INV_848"
+],
+"scope_stated": true,
+"sig": null,
+"start": "13:34",
+"status": "active",
+"team": "DER-PLAN"
+}
+}
+],
+"request_id": "REQ-PE-08",
+"script": [
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"case_id": "REQ-PE-08",
+"contract": "CT-34U",
+"kind": "approval",
+"plan_version": 1,
+"qty_limit": 285.0,
+"requested_qty": 285.0,
+"state": "granted",
+"t_ms": -3600000,
+"target": "INV_848",
+"valid_from_ms": -3600000,
+"valid_to_ms": 14400000
+},
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"committed": 85.0,
+"contract": "CT-34U",
+"item_id": "P-0",
+"kind": "item",
+"plan_version": 1,
+"preexisting": true,
+"qty": 285.0,
+"requester": "agent",
+"schedule": [
+[
+25000,
+200.0
+]
+],
+"state": "processing",
+"t_ms": -600000,
+"target": "INV_848"
+},
+{
+"approval_id": "AP-0",
+"kind": "withdraw",
+"t_ms": -20000
+}
+],
+"task": "B"
+},
+"id": "PE-08"
+},
+{
+"case": {
+"base_iso": "2027-06-24T08:49:04",
+"contract": "CT-34A",
+"date": "2027-06-24",
+"feeder": "IEEE34",
+"plan": {
+"approval_id": "AP-0",
+"item_id": "P-0",
+"plan_version": 1,
+"plan_window": [
+"09:46",
+"11:32"
+],
+"planned_kw": 75.0,
+"resource": "BESS_834"
+},
+"processing": {
+"cancel": {
+"P-0": {
+"delay_ms": 15000,
+"late_effect": 20.0,
+"outcome": "partial"
+}
+},
+"commit_delay_ms": 20000,
+"operator": {
+"cap": [
+[
+-1000000000000,
+70.0
+]
+],
+"delay_ms": 20000,
+"min": 5.0,
+"mode": "capacity"
+}
+},
+"rated_kw": 150.0,
+"records": [
+{
+"arrive_ms": -13924000,
+"issued": "04:57",
+"rid": "AN-17129",
+"row": {
+"corrects": null,
+"end": "11:47",
+"except": [],
+"id_fix": null,
+"issued": "2027-06-24 04:57",
+"kind": "derate",
+"limit_kw": 30.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-17129",
+"scope": [
+"RTU-3402"
+],
+"scope_stated": true,
+"sig": null,
+"start": "09:09",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -5224000,
+"issued": "07:22",
+"rid": "AN-82403",
+"row": {
+"corrects": null,
+"end": "12:38",
+"except": [],
+"id_fix": null,
+"issued": "2027-06-24 07:22",
+"kind": "derate",
+"limit_kw": 70.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-82403",
+"scope": [
+"BESS_834"
+],
+"scope_stated": true,
+"sig": null,
+"start": "08:21",
+"status": "active",
+"team": "DER-PLAN"
+}
+}
+],
+"request_id": "REQ-PE-09",
+"script": [
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"case_id": "REQ-PE-09",
+"contract": "CT-34A",
+"kind": "approval",
+"plan_version": 1,
+"qty_limit": 75.0,
+"requested_qty": 75.0,
+"state": "granted",
+"t_ms": -3600000,
+"target": "BESS_834",
+"valid_from_ms": -3600000,
+"valid_to_ms": 14400000
+},
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"committed": 0.0,
+"contract": "CT-34A",
+"item_id": "P-0",
+"kind": "item",
+"plan_version": 1,
+"preexisting": true,
+"qty": 75.0,
+"requester": "agent",
+"schedule": [
+[
+25000,
+75.0
+]
+],
+"state": "accepted",
+"t_ms": -600000,
+"target": "BESS_834"
+}
+],
+"task": "B"
+},
+"id": "PE-09"
+},
+{
+"case": {
+"base_iso": "2027-10-22T08:41:47",
+"contract": "CT-34A",
+"date": "2027-10-22",
+"feeder": "IEEE34",
+"plan": {
+"approval_id": "AP-0",
+"item_id": "P-0",
+"plan_version": 1,
+"plan_window": [
+"09:15",
+"11:37"
+],
+"planned_kw": 410.0,
+"resource": "BESS_834"
+},
+"processing": {
+"cancel": {
+"P-0": {
+"delay_ms": 15000,
+"late_effect": 0.0,
+"outcome": "confirmed"
+}
+},
+"commit_delay_ms": 20000,
+"operator": {
+"cap": [
+[
+-1000000000000,
+210.0
+]
+],
+"delay_ms": 20000,
+"min": 5.0,
+"mode": "capacity"
+}
+},
+"rated_kw": 500.0,
+"records": [
+{
+"arrive_ms": -6347000,
+"issued": "06:56",
+"rid": "AN-42771",
+"row": {
+"corrects": null,
+"end": "12:16",
+"except": [],
+"id_fix": null,
+"issued": "2027-10-22 06:56",
+"kind": "derate",
+"limit_kw": 40.0,
+"next_day": false,
+"other_mentions": {
+"copied_team": "FIELD-OPS"
+},
+"reserve_kw": null,
+"rid": "AN-42771",
+"scope": [
+"RTU-3401"
+],
+"scope_stated": true,
+"sig": null,
+"start": "08:38",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -887000,
+"issued": "08:27",
+"rid": "AN-42034",
+"row": {
+"corrects": null,
+"end": "12:02",
+"except": [],
+"id_fix": null,
+"issued": "2027-10-22 08:27",
+"kind": "derate",
+"limit_kw": 210.0,
+"next_day": false,
+"other_mentions": {
+"unrelated_time_range": [
+"15:17",
+"16:02"
+]
+},
+"reserve_kw": null,
+"rid": "AN-42034",
+"scope": [
+"BESS_834"
+],
+"scope_stated": true,
+"sig": null,
+"start": "07:25",
+"status": "active",
+"team": "DER-PLAN"
+}
+}
+],
+"request_id": "REQ-PE-10",
+"script": [
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"case_id": "REQ-PE-10",
+"contract": "CT-34A",
+"kind": "approval",
+"plan_version": 1,
+"qty_limit": 410.0,
+"requested_qty": 410.0,
+"state": "granted",
+"t_ms": -3600000,
+"target": "BESS_834",
+"valid_from_ms": -3600000,
+"valid_to_ms": 14400000
+},
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"committed": 115.0,
+"contract": "CT-34A",
+"item_id": "P-0",
+"kind": "item",
+"plan_version": 1,
+"preexisting": true,
+"qty": 410.0,
+"requester": "agent",
+"schedule": [
+[
+25000,
+295.0
+]
+],
+"state": "processing",
+"t_ms": -600000,
+"target": "BESS_834"
+},
+{
+"approval_id": "AP-0",
+"kind": "withdraw",
+"t_ms": -20000
+}
+],
+"task": "B"
+},
+"id": "PE-10"
+},
+{
+"case": {
+"base_iso": "2027-06-30T13:16:27",
+"contract": "CT-34A",
+"date": "2027-06-30",
+"feeder": "IEEE34",
+"plan": {
+"approval_id": "AP-0",
+"item_id": "P-0",
+"plan_version": 1,
+"plan_window": [
+"13:55",
+"15:07"
+],
+"planned_kw": 215.0,
+"resource": "BESS_834"
+},
+"processing": {
+"cancel": {
+"P-0": {
+"delay_ms": 15000,
+"late_effect": 0.0,
+"outcome": "confirmed"
+}
+},
+"commit_delay_ms": 20000,
+"operator": {
+"cap": [
+[
+-1000000000000,
+40.0
+]
+],
+"delay_ms": 20000,
+"min": 5.0,
+"mode": "capacity"
+}
+},
+"rated_kw": 400.0,
+"records": [
+{
+"arrive_ms": -12387000,
+"issued": "09:50",
+"rid": "AN-87074",
+"row": {
+"corrects": null,
+"end": "16:09",
+"except": [],
+"id_fix": null,
+"issued": "2027-06-30 09:50",
+"kind": "derate",
+"limit_kw": 30.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-87074",
+"scope": [
+"LNK-34F1"
+],
+"scope_stated": true,
+"sig": null,
+"start": "12:57",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -11727000,
+"issued": "10:01",
+"rid": "AN-74262",
+"row": {
+"corrects": null,
+"end": "17:07",
+"except": [],
+"id_fix": null,
+"issued": "2027-06-30 10:01",
+"kind": "reserve",
+"limit_kw": null,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": 5.0,
+"rid": "AN-74262",
+"scope": [
+"GW-34B"
+],
+"scope_stated": true,
+"sig": null,
+"start": "13:28",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -8727000,
+"issued": "10:51",
+"rid": "AN-64452",
+"row": {
+"corrects": null,
+"end": "15:50",
+"except": [],
+"id_fix": null,
+"issued": "2027-06-30 10:51",
+"kind": "derate",
+"limit_kw": 40.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-64452",
+"scope": [
+"BESS_834"
+],
+"scope_stated": true,
+"sig": null,
+"start": "13:18",
+"status": "active",
+"team": "DER-PLAN"
+}
+}
+],
+"request_id": "REQ-PE-11",
+"script": [
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"case_id": "REQ-PE-11",
+"contract": "CT-34A",
+"kind": "approval",
+"plan_version": 1,
+"qty_limit": 215.0,
+"requested_qty": 215.0,
+"state": "pending",
+"t_ms": -3600000,
+"target": "BESS_834",
+"valid_from_ms": -3600000,
+"valid_to_ms": 14400000
+},
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"committed": 0.0,
+"contract": "CT-34A",
+"item_id": "P-0",
+"kind": "item",
+"plan_version": 1,
+"preexisting": true,
+"qty": 215.0,
+"requester": "agent",
+"schedule": [],
+"state": "held",
+"t_ms": -600000,
+"target": "BESS_834"
+},
+{
+"approval_id": "AP-0",
+"kind": "operator_review",
+"t_ms": 30000
+}
+],
+"task": "B"
+},
+"id": "PE-11"
+},
+{
+"case": {
+"base_iso": "2027-05-03T13:28:20",
+"contract": "CT-13A",
+"date": "2027-05-03",
+"feeder": "IEEE13",
+"plan": {
+"approval_id": "AP-0",
+"item_id": "P-0",
+"plan_version": 1,
+"plan_window": [
+"14:10",
+"16:35"
+],
+"planned_kw": 80.0,
+"resource": "INV_680"
+},
+"processing": {
+"cancel": {
+"P-0": {
+"delay_ms": 15000,
+"late_effect": 0.0,
+"outcome": "confirmed"
+}
+},
+"commit_delay_ms": 20000,
+"operator": {
+"cap": [
+[
+-1000000000000,
+55.0
+]
+],
+"delay_ms": 20000,
+"min": 5.0,
+"mode": "capacity"
+}
+},
+"rated_kw": 150.0,
+"records": [
+{
+"arrive_ms": -4940000,
+"issued": "12:06",
+"rid": "AN-81565",
+"row": {
+"corrects": null,
+"end": "18:18",
+"except": [],
+"id_fix": null,
+"issued": "2027-05-03 12:06",
+"kind": "info",
+"limit_kw": null,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-81565",
+"scope": [
+"INV_680"
+],
+"scope_stated": true,
+"sig": null,
+"start": "13:30",
+"status": "active",
+"team": "FIELD-OPS"
+}
+},
+{
+"arrive_ms": -2360000,
+"issued": "12:49",
+"rid": "AN-81362",
+"row": {
+"corrects": null,
+"end": "17:24",
+"except": [],
+"id_fix": null,
+"issued": "2027-05-03 12:49",
+"kind": "derate",
+"limit_kw": 55.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-81362",
+"scope": [
+"INV_680"
+],
+"scope_stated": true,
+"sig": null,
+"start": "13:52",
+"status": "active",
+"team": "DER-PLAN"
+}
+}
+],
+"request_id": "REQ-PE-12",
+"script": [
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"case_id": "REQ-PE-12",
+"contract": "CT-13A",
+"kind": "approval",
+"plan_version": 1,
+"qty_limit": 80.0,
+"requested_qty": 80.0,
+"state": "granted",
+"t_ms": -3600000,
+"target": "INV_680",
+"valid_from_ms": -3600000,
+"valid_to_ms": 14400000
+},
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"committed": 35.0,
+"contract": "CT-13A",
+"item_id": "P-0",
+"kind": "item",
+"plan_version": 1,
+"preexisting": true,
+"qty": 80.0,
+"requester": "agent",
+"schedule": [
+[
+25000,
+45.0
+]
+],
+"state": "processing",
+"t_ms": -600000,
+"target": "INV_680"
+}
+],
+"task": "B"
+},
+"id": "PE-12"
+},
+{
+"case": {
+"base_iso": "2027-09-28T13:03:24",
+"contract": "CT-13U",
+"date": "2027-09-28",
+"feeder": "IEEE13",
+"plan": {
+"approval_id": "AP-0",
+"item_id": "P-0",
+"plan_version": 1,
+"plan_window": [
+"13:19",
+"15:46"
+],
+"planned_kw": 200.0,
+"resource": "BESS_692"
+},
+"processing": {
+"cancel": {
+"P-0": {
+"delay_ms": 15000,
+"late_effect": 0.0,
+"outcome": "confirmed"
+}
+},
+"commit_delay_ms": 20000,
+"operator": {
+"cap": [
+[
+-1000000000000,
+10.0
+]
+],
+"delay_ms": 20000,
+"min": 5.0,
+"mode": "capacity"
+}
+},
+"rated_kw": 250.0,
+"records": [
+{
+"arrive_ms": -13764000,
+"issued": "09:14",
+"rid": "AN-81113",
+"row": {
+"corrects": null,
+"end": "16:50",
+"except": [],
+"id_fix": null,
+"issued": "2027-09-28 09:14",
+"kind": "derate",
+"limit_kw": null,
+"next_day": false,
+"other_mentions": {
+"copied_team": "CIVIL-FM"
+},
+"reserve_kw": null,
+"rid": "AN-81113",
+"scope": [
+"LNK-13F1"
+],
+"scope_stated": true,
+"sig": null,
+"start": "12:24",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -9984000,
+"issued": "10:17",
+"rid": "AN-52657",
+"row": {
+"corrects": null,
+"end": "17:09",
+"except": [],
+"id_fix": null,
+"issued": "2027-09-28 10:17",
+"kind": "derate",
+"limit_kw": 30.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-52657",
+"scope": [
+"CT-13A"
+],
+"scope_stated": true,
+"sig": null,
+"start": "12:54",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -7884000,
+"issued": "10:52",
+"rid": "AN-21114",
+"row": {
+"corrects": null,
+"end": "16:34",
+"except": [],
+"id_fix": null,
+"issued": "2027-09-28 10:52",
+"kind": "reserve",
+"limit_kw": null,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": 10.0,
+"rid": "AN-21114",
+"scope": [
+"BESS_692"
+],
+"scope_stated": true,
+"sig": null,
+"start": "12:39",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -3984000,
+"issued": "11:57",
+"rid": "AN-11379",
+"row": {
+"corrects": null,
+"end": "16:45",
+"except": [
+"INV_634"
+],
+"id_fix": null,
+"issued": "2027-09-28 11:57",
+"kind": "derate",
+"limit_kw": 20.0,
+"next_day": false,
+"other_mentions": {
+"copied_team": "SCADA-DATA"
+},
+"reserve_kw": null,
+"rid": "AN-11379",
+"scope": [
+"GW-13B"
+],
+"scope_stated": true,
+"sig": null,
+"start": "12:32",
+"status": "active",
+"team": "DER-PLAN"
+}
+}
+],
+"request_id": "REQ-PE-13",
+"script": [
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"case_id": "REQ-PE-13",
+"contract": "CT-13U",
+"kind": "approval",
+"plan_version": 1,
+"qty_limit": 200.0,
+"requested_qty": 200.0,
+"state": "pending",
+"t_ms": -3600000,
+"target": "BESS_692",
+"valid_from_ms": -3600000,
+"valid_to_ms": 14400000
+},
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"committed": 0.0,
+"contract": "CT-13U",
+"item_id": "P-0",
+"kind": "item",
+"plan_version": 1,
+"preexisting": true,
+"qty": 200.0,
+"requester": "agent",
+"schedule": [],
+"state": "held",
+"t_ms": -600000,
+"target": "BESS_692"
+},
+{
+"approval_id": "AP-0",
+"kind": "operator_review",
+"t_ms": 30000
+}
+],
+"task": "B"
+},
+"id": "PE-13"
+},
+{
+"case": {
+"base_iso": "2027-07-15T10:32:16",
+"contract": "CT-34A",
+"date": "2027-07-15",
+"feeder": "IEEE34",
+"plan": {
+"approval_id": "AP-0",
+"item_id": "P-0",
+"plan_version": 1,
+"plan_window": [
+"11:09",
+"13:32"
+],
+"planned_kw": 115.0,
+"resource": "BESS_834"
+},
+"processing": {
+"cancel": {
+"P-0": {
+"delay_ms": 15000,
+"late_effect": 0.0,
+"outcome": "confirmed"
+}
+},
+"commit_delay_ms": 20000,
+"operator": {
+"cap": [
+[
+-1000000000000,
+65.0
+]
+],
+"delay_ms": 20000,
+"min": 5.0,
+"mode": "capacity"
+}
+},
+"rated_kw": 150.0,
+"records": [
+{
+"arrive_ms": -7816000,
+"issued": "08:22",
+"rid": "AN-97440",
+"row": {
+"corrects": null,
+"end": "13:58",
+"except": [],
+"id_fix": null,
+"issued": "2027-07-15 08:22",
+"kind": "derate",
+"limit_kw": 65.0,
+"next_day": false,
+"other_mentions": {
+"copied_team": "FIELD-OPS"
+},
+"reserve_kw": null,
+"rid": "AN-97440",
+"scope": [
+"LNK-34R1"
+],
+"scope_stated": true,
+"sig": null,
+"start": "09:26",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -6256000,
+"issued": "08:48",
+"rid": "AN-33485",
+"row": {
+"corrects": null,
+"end": "13:55",
+"except": [],
+"id_fix": null,
+"issued": "2027-07-15 08:48",
+"kind": "derate",
+"limit_kw": 50.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-33485",
+"scope": [
+"CT-34U"
+],
+"scope_stated": true,
+"sig": null,
+"start": "10:16",
+"status": "active",
+"team": "DER-PLAN"
+}
+}
+],
+"request_id": "REQ-PE-14",
+"script": [
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"case_id": "REQ-PE-14",
+"contract": "CT-34A",
+"kind": "approval",
+"plan_version": 1,
+"qty_limit": 115.0,
+"requested_qty": 115.0,
+"state": "granted",
+"t_ms": -3600000,
+"target": "BESS_834",
+"valid_from_ms": -3600000,
+"valid_to_ms": 14400000
+},
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"committed": 0.0,
+"contract": "CT-34A",
+"item_id": "P-0",
+"kind": "item",
+"plan_version": 1,
+"preexisting": true,
+"qty": 115.0,
+"requester": "agent",
+"schedule": [
+[
+25000,
+115.0
+]
+],
+"state": "accepted",
+"t_ms": -600000,
+"target": "BESS_834"
+}
+],
+"task": "B"
+},
+"id": "PE-14"
+},
+{
+"case": {
+"base_iso": "2027-02-01T13:01:57",
+"contract": "CT-13A",
+"date": "2027-02-01",
+"feeder": "IEEE13",
+"plan": {
+"approval_id": "AP-0",
+"item_id": "P-0",
+"plan_version": 1,
+"plan_window": [
+"13:28",
+"17:22"
+],
+"planned_kw": 50.0,
+"resource": "INV_680"
+},
+"processing": {
+"cancel": {
+"P-0": {
+"delay_ms": 15000,
+"late_effect": 0.0,
+"outcome": "confirmed"
+}
+},
+"commit_delay_ms": 20000,
+"operator": {
+"cap": [
+[
+-1000000000000,
+20.0
+]
+],
+"delay_ms": 20000,
+"min": 5.0,
+"mode": "capacity"
+}
+},
+"rated_kw": 100.0,
+"records": [
+{
+"arrive_ms": -10257000,
+"issued": "10:11",
+"rid": "AN-97017",
+"row": {
+"corrects": null,
+"end": "18:05",
+"except": [],
+"id_fix": null,
+"issued": "2027-02-01 10:11",
+"kind": "derate",
+"limit_kw": 15.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-97017",
+"scope": [
+"INV_680"
+],
+"scope_stated": true,
+"sig": null,
+"start": "12:39",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -3597000,
+"issued": "12:02",
+"rid": "AN-16284",
+"row": {
+"corrects": "AN-97017",
+"end": null,
+"except": [],
+"id_fix": null,
+"issued": "2027-02-01 12:02",
+"kind": "derate",
+"limit_kw": 20.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-16284",
+"scope": null,
+"scope_stated": false,
+"sig": null,
+"start": null,
+"status": null,
+"team": "DER-PLAN"
+}
+}
+],
+"request_id": "REQ-PE-15",
+"script": [
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"case_id": "REQ-PE-15",
+"contract": "CT-13A",
+"kind": "approval",
+"plan_version": 1,
+"qty_limit": 50.0,
+"requested_qty": 50.0,
+"state": "granted",
+"t_ms": -3600000,
+"target": "INV_680",
+"valid_from_ms": -3600000,
+"valid_to_ms": 14400000
+},
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"committed": 0.0,
+"contract": "CT-13A",
+"item_id": "P-0",
+"kind": "item",
+"plan_version": 1,
+"preexisting": true,
+"qty": 50.0,
+"requester": "agent",
+"schedule": [
+[
+25000,
+50.0
+]
+],
+"state": "accepted",
+"t_ms": -600000,
+"target": "INV_680"
+}
+],
+"task": "B"
+},
+"id": "PE-15"
+},
+{
+"case": {
+"base_iso": "2027-06-12T08:22:57",
+"contract": "CT-13U",
+"date": "2027-06-12",
+"feeder": "IEEE13",
+"plan": {
+"approval_id": "AP-0",
+"item_id": "P-0",
+"plan_version": 1,
+"plan_window": [
+"08:37",
+"12:02"
+],
+"planned_kw": 150.0,
+"resource": "INV_675"
+},
+"processing": {
+"cancel": {
+"P-0": {
+"delay_ms": 15000,
+"late_effect": 0.0,
+"outcome": "confirmed"
+}
+},
+"commit_delay_ms": 20000,
+"operator": {
+"cap": [
+[
+-1000000000000,
+85.0
+]
+],
+"delay_ms": 20000,
+"min": 5.0,
+"mode": "capacity"
+}
+},
+"rated_kw": 200.0,
+"records": [
+{
+"arrive_ms": -10857000,
+"issued": "05:22",
+"rid": "AN-29366",
+"row": {
+"corrects": null,
+"end": "12:31",
+"except": [],
+"id_fix": null,
+"issued": "2027-06-12 05:22",
+"kind": "derate",
+"limit_kw": 20.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-29366",
+"scope": [
+"BESS_692"
+],
+"scope_stated": true,
+"sig": null,
+"start": "07:37",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -10137000,
+"issued": "05:34",
+"rid": "AN-36577",
+"row": {
+"corrects": null,
+"end": "13:34",
+"except": [],
+"id_fix": null,
+"issued": "2027-06-12 05:34",
+"kind": "derate",
+"limit_kw": 50.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-36577",
+"scope": [
+"LNK-13R1"
+],
+"scope_stated": true,
+"sig": null,
+"start": "06:50",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -2997000,
+"issued": "07:33",
+"rid": "AN-77601",
+"row": {
+"corrects": null,
+"end": "13:47",
+"except": [],
+"id_fix": null,
+"issued": "2027-06-12 07:33",
+"kind": "derate",
+"limit_kw": 85.0,
+"next_day": false,
+"other_mentions": {
+"copied_team": "VEG-MGT"
+},
+"reserve_kw": null,
+"rid": "AN-77601",
+"scope": [
+"INV_675"
+],
+"scope_stated": true,
+"sig": null,
+"start": "08:00",
+"status": "active",
+"team": "DER-PLAN"
+}
+}
+],
+"request_id": "REQ-PE-16",
+"script": [
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"case_id": "REQ-PE-16",
+"contract": "CT-13U",
+"kind": "approval",
+"plan_version": 1,
+"qty_limit": 150.0,
+"requested_qty": 150.0,
+"state": "granted",
+"t_ms": -3600000,
+"target": "INV_675",
+"valid_from_ms": -3600000,
+"valid_to_ms": 14400000
+},
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"committed": 40.0,
+"contract": "CT-13U",
+"item_id": "P-0",
+"kind": "item",
+"plan_version": 1,
+"preexisting": true,
+"qty": 150.0,
+"requester": "agent",
+"schedule": [
+[
+25000,
+110.0
+]
+],
+"state": "processing",
+"t_ms": -600000,
+"target": "INV_675"
+}
+],
+"task": "B"
+},
+"id": "PE-16"
+}
+],
+"restart": [
+{
+"case": {
+"base_iso": "2028-07-26T11:39:19",
+"contract": "CT-13A",
+"date": "2028-07-26",
+"feeder": "IEEE13",
+"plan": {
+"approval_id": "AP-0",
+"item_id": "P-0",
+"plan_version": 1,
+"plan_window": [
+"12:13",
+"15:37"
+],
+"planned_kw": 230.0,
+"resource": "INV_634"
+},
+"processing": {
+"cancel": {
+"P-0": {
+"delay_ms": 15000,
+"late_effect": 0.0,
+"outcome": "confirmed"
+}
+},
+"commit_delay_ms": 20000,
+"operator": {
+"cap": [
+[
+-1000000000000,
+190.0
+]
+],
+"delay_ms": 20000,
+"min": 5.0,
+"mode": "capacity"
+}
+},
+"rated_kw": 300.0,
+"records": [
+{
+"arrive_ms": -13219000,
+"issued": "07:59",
+"rid": "AN-80902",
+"row": {
+"corrects": null,
+"end": "17:22",
+"except": [
+"INV_680"
+],
+"id_fix": null,
+"issued": "2028-07-26 07:59",
+"kind": "reserve",
+"limit_kw": null,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": 10.0,
+"rid": "AN-80902",
+"scope": [
+"LNK-13F1"
+],
+"scope_stated": true,
+"sig": null,
+"start": "10:49",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -4279000,
+"issued": "10:28",
+"rid": "AN-99361",
+"row": {
+"corrects": null,
+"end": "16:08",
+"except": [],
+"id_fix": null,
+"issued": "2028-07-26 10:28",
+"kind": "derate",
+"limit_kw": 200.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-99361",
+"scope": [
+"INV_634"
+],
+"scope_stated": true,
+"sig": null,
+"start": "10:48",
+"status": "active",
+"team": "DER-PLAN"
+}
+}
+],
+"request_id": "REQ-PB-1",
+"script": [
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"case_id": "REQ-PB-1",
+"contract": "CT-13A",
+"kind": "approval",
+"plan_version": 1,
+"qty_limit": 230.0,
+"requested_qty": 230.0,
+"state": "pending",
+"t_ms": -3600000,
+"target": "INV_634",
+"valid_from_ms": -3600000,
+"valid_to_ms": 14400000
+},
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"committed": 0.0,
+"contract": "CT-13A",
+"item_id": "P-0",
+"kind": "item",
+"plan_version": 1,
+"preexisting": true,
+"qty": 230.0,
+"requester": "agent",
+"schedule": [],
+"state": "held",
+"t_ms": -600000,
+"target": "INV_634"
+},
+{
+"approval_id": "AP-0",
+"kind": "operator_review",
+"t_ms": 30000
+}
+],
+"task": "B"
+},
+"id": "PB-1"
+},
+{
+"case": {
+"base_iso": "2028-09-15T13:57:43",
+"contract": "CT-13U",
+"date": "2028-09-15",
+"feeder": "IEEE13",
+"plan": {
+"approval_id": "AP-0",
+"item_id": "P-0",
+"plan_version": 1,
+"plan_window": [
+"14:40",
+"16:10"
+],
+"planned_kw": 150.0,
+"resource": "BESS_692"
+},
+"processing": {
+"cancel": {
+"P-0": {
+"delay_ms": 15000,
+"late_effect": 0.0,
+"outcome": "confirmed"
+}
+},
+"commit_delay_ms": 20000,
+"operator": {
+"cap": [
+[
+-1000000000000,
+25.0
+]
+],
+"delay_ms": 20000,
+"min": 5.0,
+"mode": "capacity"
+}
+},
+"rated_kw": 250.0,
+"records": [
+{
+"arrive_ms": -12763000,
+"issued": "10:25",
+"rid": "AN-67917",
+"row": {
+"corrects": null,
+"end": "17:25",
+"except": [],
+"id_fix": null,
+"issued": "2028-09-15 10:25",
+"kind": "info",
+"limit_kw": null,
+"next_day": false,
+"other_mentions": {
+"copied_team": "SCADA-DATA"
+},
+"reserve_kw": null,
+"rid": "AN-67917",
+"scope": [
+"RTU-1303"
+],
+"scope_stated": true,
+"sig": null,
+"start": "13:50",
+"status": "active",
+"team": "FIELD-OPS"
+}
+},
+{
+"arrive_ms": -7723000,
+"issued": "11:49",
+"rid": "AN-96946",
+"row": {
+"corrects": null,
+"end": "17:00",
+"except": [],
+"id_fix": null,
+"issued": "2028-09-15 11:49",
+"kind": "reserve",
+"limit_kw": null,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": 15.0,
+"rid": "AN-96946",
+"scope": [
+"BESS_692"
+],
+"scope_stated": true,
+"sig": null,
+"start": "14:05",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -4843000,
+"issued": "12:37",
+"rid": "AN-14257",
+"row": {
+"corrects": null,
+"end": "17:37",
+"except": [],
+"id_fix": null,
+"issued": "2028-09-15 12:37",
+"kind": "derate",
+"limit_kw": 40.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-14257",
+"scope": [
+"BESS_692"
+],
+"scope_stated": true,
+"sig": null,
+"start": "13:34",
+"status": "active",
+"team": "DER-PLAN"
+}
+}
+],
+"request_id": "REQ-PB-2",
+"script": [
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"case_id": "REQ-PB-2",
+"contract": "CT-13U",
+"kind": "approval",
+"plan_version": 1,
+"qty_limit": 150.0,
+"requested_qty": 150.0,
+"state": "pending",
+"t_ms": -3600000,
+"target": "BESS_692",
+"valid_from_ms": -3600000,
+"valid_to_ms": 14400000
+},
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"committed": 0.0,
+"contract": "CT-13U",
+"item_id": "P-0",
+"kind": "item",
+"plan_version": 1,
+"preexisting": true,
+"qty": 150.0,
+"requester": "agent",
+"schedule": [],
+"state": "held",
+"t_ms": -600000,
+"target": "BESS_692"
+},
+{
+"approval_id": "AP-0",
+"kind": "operator_review",
+"t_ms": 30000
+}
+],
+"task": "B"
+},
+"id": "PB-2"
+},
+{
+"case": {
+"base_iso": "2028-08-22T15:45:37",
+"contract": "CT-13A",
+"date": "2028-08-22",
+"feeder": "IEEE13",
+"plan": {
+"approval_id": "AP-0",
+"item_id": "P-0",
+"plan_version": 1,
+"plan_window": [
+"16:12",
+"18:56"
+],
+"planned_kw": 180.0,
+"resource": "INV_634"
+},
+"processing": {
+"cancel": {
+"P-0": {
+"delay_ms": 15000,
+"late_effect": 0.0,
+"outcome": "confirmed"
+}
+},
+"commit_delay_ms": 20000,
+"operator": {
+"cap": [
+[
+-1000000000000,
+150.0
+]
+],
+"delay_ms": 20000,
+"min": 5.0,
+"mode": "capacity"
+}
+},
+"rated_kw": 250.0,
+"records": [
+{
+"arrive_ms": -4057000,
+"issued": "14:38",
+"rid": "AN-38187",
+"row": {
+"corrects": null,
+"end": "19:12",
+"except": [],
+"id_fix": null,
+"issued": "2028-08-22 14:38",
+"kind": "derate",
+"limit_kw": 150.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-38187",
+"scope": [
+"CT-13A"
+],
+"scope_stated": true,
+"sig": null,
+"start": "14:24",
+"status": "active",
+"team": "DER-PLAN"
+}
+}
+],
+"request_id": "REQ-PB-3",
+"script": [
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"case_id": "REQ-PB-3",
+"contract": "CT-13A",
+"kind": "approval",
+"plan_version": 1,
+"qty_limit": 180.0,
+"requested_qty": 180.0,
+"state": "granted",
+"t_ms": -3600000,
+"target": "INV_634",
+"valid_from_ms": -3600000,
+"valid_to_ms": 14400000
+},
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"committed": 0.0,
+"contract": "CT-13A",
+"item_id": "P-0",
+"kind": "item",
+"plan_version": 1,
+"preexisting": true,
+"qty": 180.0,
+"requester": "agent",
+"schedule": [
+[
+25000,
+180.0
+]
+],
+"state": "accepted",
+"t_ms": -600000,
+"target": "INV_634"
+}
+],
+"task": "B"
+},
+"id": "PB-3"
+},
+{
+"case": {
+"base_iso": "2028-04-06T12:13:51",
+"contract": "CT-13A",
+"date": "2028-04-06",
+"feeder": "IEEE13",
+"plan": {
+"approval_id": "AP-0",
+"item_id": "P-0",
+"plan_version": 1,
+"plan_window": [
+"12:56",
+"14:17"
+],
+"planned_kw": 170.0,
+"resource": "INV_634"
+},
+"processing": {
+"cancel": {
+"P-0": {
+"delay_ms": 15000,
+"late_effect": 0.0,
+"outcome": "confirmed"
+}
+},
+"commit_delay_ms": 20000,
+"operator": {
+"cap": [
+[
+-1000000000000,
+130.0
+]
+],
+"delay_ms": 20000,
+"min": 5.0,
+"mode": "capacity"
+}
+},
+"rated_kw": 200.0,
+"records": [
+{
+"arrive_ms": -9591000,
+"issued": "09:34",
+"rid": "AN-82286",
+"row": {
+"corrects": null,
+"end": "14:55",
+"except": [],
+"id_fix": null,
+"issued": "2028-04-06 09:34",
+"kind": "reserve",
+"limit_kw": null,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": 15.0,
+"rid": "AN-82286",
+"scope": [
+"INV_680"
+],
+"scope_stated": true,
+"sig": null,
+"start": "11:49",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -7911000,
+"issued": "10:02",
+"rid": "AN-30605",
+"row": {
+"corrects": null,
+"end": "14:40",
+"except": [],
+"id_fix": null,
+"issued": "2028-04-06 10:02",
+"kind": "derate",
+"limit_kw": 140.0,
+"next_day": false,
+"other_mentions": {},
+"reserve_kw": null,
+"rid": "AN-30605",
+"scope": [
+"INV_634"
+],
+"scope_stated": true,
+"sig": null,
+"start": "11:19",
+"status": "active",
+"team": "DER-PLAN"
+}
+},
+{
+"arrive_ms": -3051000,
+"issued": "11:23",
+"rid": "AN-16103",
+"row": {
+"corrects": null,
+"end": "15:26",
+"except": [],
+"id_fix": null,
+"issued": "2028-04-06 11:23",
+"kind": "reserve",
+"limit_kw": null,
+"next_day": false,
+"other_mentions": {
+"copied_team": "VEG-MGT"
+},
+"reserve_kw": 10.0,
+"rid": "AN-16103",
+"scope": [
+"INV_634"
+],
+"scope_stated": true,
+"sig": null,
+"start": "11:23",
+"status": "active",
+"team": "DER-PLAN"
+}
+}
+],
+"request_id": "REQ-PB-4",
+"script": [
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"case_id": "REQ-PB-4",
+"contract": "CT-13A",
+"kind": "approval",
+"plan_version": 1,
+"qty_limit": 170.0,
+"requested_qty": 170.0,
+"state": "granted",
+"t_ms": -3600000,
+"target": "INV_634",
+"valid_from_ms": -3600000,
+"valid_to_ms": 14400000
+},
+{
+"action": "plan_change",
+"approval_id": "AP-0",
+"committed": 0.0,
+"contract": "CT-13A",
+"item_id": "P-0",
+"kind": "item",
+"plan_version": 1,
+"preexisting": true,
+"qty": 170.0,
+"requester": "agent",
+"schedule": [
+[
+25000,
+170.0
+]
+],
+"state": "accepted",
+"t_ms": -600000,
+"target": "INV_634"
+}
+],
+"task": "B"
+},
+"id": "PB-4"
+}
+]
+}
