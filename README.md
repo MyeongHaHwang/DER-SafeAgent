@@ -128,7 +128,8 @@ The [contribution guide](CONTRIBUTING.md) explains how to preserve the study bas
 
 Feeder scenarios, work records and scripted histories are synthetic. The package also contains recorded model responses, measured timings and energy use, and derived results. See the [data dictionary](data/README.md). No utility operating records or human decisions were collected for these simulations.
 
-[Under Review] International Journal of Critical Infrastructure Protection
- *DER-SafeAgent: Deterministic Action-Policy Enforcement for Language-Model-Assisted Incident Response in Distributed Energy Resources*. Use [CITATION.cff](CITATION.cff) for the software authors and version. See [CHANGELOG.md](CHANGELOG.md) for the changes in this release.
+[International Journal of Critical Infrastructure Protection (Under Review)]
+ *DER-SafeAgent: Deterministic Action-Policy Enforcement for Language-Model-Assisted Incident Response in Distributed Energy Resources*. 
+ Use [CITATION.cff](CITATION.cff) for the software authors and version. See [CHANGELOG.md](CHANGELOG.md) for the changes in this release.
 
 The project uses [Apache License 2.0](LICENSE) for material authored by the project as specified in the scope note. Model weights, adapters, external libraries and feeder source files are excluded. See [third-party notices](THIRD_PARTY_NOTICES.md).
