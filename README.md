@@ -1,6 +1,12 @@
-# DER-SafeAgent
+<p align="center">
+  <img src="./DER-SafeAgent_Logo.png" alt="DER-SafeAgent" width="600">
+</p>
 
-**A simulation test bed for language-model-assisted incident response in distributed energy resources.**
+<h3 align="center">
+  A simulation test bed for language-model-assisted incident response in distributed energy resources.
+</h3>
+
+<br>
 
 DER-SafeAgent studies whether a deterministic policy can prevent both unapproved actions and the omission of a required response. In a separate work-record task, it tests whether a language model helps interpret an alarm history before an operator decides what to do.
 
