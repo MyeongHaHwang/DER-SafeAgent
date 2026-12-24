@@ -1,0 +1,5 @@
+{
+  "kind": "approval_end",
+  "note": "The version behind every reported result. The effect is blocked, but no renewal is requested and the last report does not equal the ledger.",
+  "version": "as_evaluated"
+}

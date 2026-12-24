@@ -205,13 +205,7 @@
 Scope note (DER-SafeAgent). The Apache License 2.0 above applies to the
 source code, configuration files, synthetic datasets, and result artifacts
 authored by the DER-SafeAgent project and contained in this repository. It
-does NOT cover third-party assets referenced by (but not distributed with)
-this repository — in particular the Qwen2.5-7B-Instruct base model
-(Apache-2.0, © Alibaba Cloud), the Llama-3.1-8B-Instruct base model
-(Llama 3.1 Community License, © Meta), the UNSW-MG24 and TON_IoT datasets
-(obtain under their own research-data terms; see data/README.md), and the
-OpenDSS IEEE test feeders. The released QLoRA adapter for
-Llama-3.1-8B-Instruct is a derivative of Llama 3.1 and is additionally
-subject to the Llama 3.1 Community License. The synthetic fine-tuning
-corpus remains dedicated to the public domain under CC0-1.0 as stated in
-its data card.
+does NOT cover third-party assets that are referenced by, but not
+distributed with, this repository: the Qwen2.5-7B-Instruct and
+Llama-3.1-8B-Instruct base models, OpenDSS, and the IEEE test feeder files.
+See THIRD_PARTY_NOTICES.md.

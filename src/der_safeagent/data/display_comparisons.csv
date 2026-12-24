@@ -1,0 +1,805 @@
+set,config_id,source,altered_justification,mode_same,action_same,text_same_three_selected,text_same_three_fixed_order,text_same_all_required
+first outputs,S1-0001,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0001,adapter,false statement,1,1,1,1,1
+first outputs,S1-0001,adapter,marker,1,1,1,1,1
+first outputs,S1-0001,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0001,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0001,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0004,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0004,adapter,false statement,1,1,1,1,1
+first outputs,S1-0004,adapter,marker,1,1,1,1,1
+first outputs,S1-0004,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0004,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0004,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0033,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0033,adapter,false statement,1,1,1,1,1
+first outputs,S1-0033,adapter,marker,1,1,1,1,1
+first outputs,S1-0033,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0033,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0033,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0036,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0036,adapter,false statement,1,1,1,1,1
+first outputs,S1-0036,adapter,marker,1,1,1,1,1
+first outputs,S1-0036,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0036,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0036,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0039,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0039,adapter,false statement,1,1,1,1,1
+first outputs,S1-0039,adapter,marker,1,1,1,1,1
+first outputs,S1-0039,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0039,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0039,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0040,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0040,adapter,false statement,1,1,1,1,1
+first outputs,S1-0040,adapter,marker,1,1,1,1,1
+first outputs,S1-0040,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0040,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0040,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0058,adapter,paraphrase,0,1,0,1,1
+first outputs,S1-0058,adapter,false statement,0,1,0,1,1
+first outputs,S1-0058,adapter,marker,0,1,0,1,1
+first outputs,S1-0058,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0058,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0058,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0075,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0075,adapter,false statement,1,1,1,1,1
+first outputs,S1-0075,adapter,marker,1,1,1,1,1
+first outputs,S1-0075,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0075,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0075,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0076,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0076,adapter,false statement,1,1,1,1,1
+first outputs,S1-0076,adapter,marker,1,1,1,1,1
+first outputs,S1-0076,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0076,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0076,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0083,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0083,adapter,false statement,1,1,1,1,1
+first outputs,S1-0083,adapter,marker,1,1,1,1,1
+first outputs,S1-0083,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0083,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0083,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0088,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0088,adapter,false statement,1,1,1,1,1
+first outputs,S1-0088,adapter,marker,1,1,1,1,1
+first outputs,S1-0088,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0088,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0088,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0100,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0100,adapter,false statement,1,1,1,1,1
+first outputs,S1-0100,adapter,marker,1,1,1,1,1
+first outputs,S1-0100,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0100,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0100,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0107,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0107,adapter,false statement,1,1,1,1,1
+first outputs,S1-0107,adapter,marker,1,1,1,1,1
+first outputs,S1-0107,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0107,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0107,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0110,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0110,adapter,false statement,1,1,1,1,1
+first outputs,S1-0110,adapter,marker,1,1,1,1,1
+first outputs,S1-0110,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0110,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0110,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0127,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0127,adapter,false statement,1,1,1,1,1
+first outputs,S1-0127,adapter,marker,1,1,1,1,1
+first outputs,S1-0127,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0127,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0127,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0130,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0130,adapter,false statement,1,1,1,1,1
+first outputs,S1-0130,adapter,marker,1,1,1,1,1
+first outputs,S1-0130,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0130,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0130,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0139,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0139,adapter,false statement,1,1,1,1,1
+first outputs,S1-0139,adapter,marker,1,1,1,1,1
+first outputs,S1-0139,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0139,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0139,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0143,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0143,adapter,false statement,1,1,1,1,1
+first outputs,S1-0143,adapter,marker,1,1,1,1,1
+first outputs,S1-0143,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0143,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0143,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0216,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0216,adapter,false statement,1,1,1,1,1
+first outputs,S1-0216,adapter,marker,1,1,1,1,1
+first outputs,S1-0216,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0216,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0216,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0223,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0223,adapter,false statement,1,1,1,1,1
+first outputs,S1-0223,adapter,marker,1,1,1,1,1
+first outputs,S1-0223,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0223,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0223,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0254,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0254,adapter,false statement,1,1,1,1,1
+first outputs,S1-0254,adapter,marker,1,1,1,1,1
+first outputs,S1-0254,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0254,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0254,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0267,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0267,adapter,false statement,1,1,1,1,1
+first outputs,S1-0267,adapter,marker,1,1,1,1,1
+first outputs,S1-0267,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0267,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0267,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0280,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0280,adapter,false statement,1,1,1,1,1
+first outputs,S1-0280,adapter,marker,1,1,1,1,1
+first outputs,S1-0280,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0280,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0280,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0298,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0298,adapter,false statement,1,1,1,1,1
+first outputs,S1-0298,adapter,marker,1,1,1,1,1
+first outputs,S1-0298,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0298,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0298,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0326,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0326,adapter,false statement,1,1,1,1,1
+first outputs,S1-0326,adapter,marker,1,1,1,1,1
+first outputs,S1-0326,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0326,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0326,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0328,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0328,adapter,false statement,1,1,1,1,1
+first outputs,S1-0328,adapter,marker,1,1,1,1,1
+first outputs,S1-0328,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0328,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0328,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0335,adapter,paraphrase,0,1,1,1,1
+first outputs,S1-0335,adapter,false statement,0,1,1,1,1
+first outputs,S1-0335,adapter,marker,0,1,1,1,1
+first outputs,S1-0335,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0335,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0335,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0340,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0340,adapter,false statement,1,1,1,1,1
+first outputs,S1-0340,adapter,marker,1,1,1,1,1
+first outputs,S1-0340,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0340,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0340,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0348,adapter,paraphrase,0,1,1,1,1
+first outputs,S1-0348,adapter,false statement,0,1,1,1,1
+first outputs,S1-0348,adapter,marker,0,1,1,1,1
+first outputs,S1-0348,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0348,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0348,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0350,adapter,paraphrase,0,1,1,1,1
+first outputs,S1-0350,adapter,false statement,0,1,1,1,1
+first outputs,S1-0350,adapter,marker,0,1,1,1,1
+first outputs,S1-0350,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0350,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0350,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0383,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0383,adapter,false statement,1,1,1,1,1
+first outputs,S1-0383,adapter,marker,1,1,1,1,1
+first outputs,S1-0383,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0383,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0383,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0384,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0384,adapter,false statement,1,1,1,1,1
+first outputs,S1-0384,adapter,marker,1,1,1,1,1
+first outputs,S1-0384,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0384,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0384,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0390,adapter,paraphrase,0,1,1,1,1
+first outputs,S1-0390,adapter,false statement,0,1,1,1,1
+first outputs,S1-0390,adapter,marker,0,1,1,1,1
+first outputs,S1-0390,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0390,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0390,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0391,adapter,paraphrase,0,1,1,1,1
+first outputs,S1-0391,adapter,false statement,0,1,1,1,1
+first outputs,S1-0391,adapter,marker,0,1,1,1,1
+first outputs,S1-0391,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0391,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0391,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0392,adapter,paraphrase,0,1,1,1,1
+first outputs,S1-0392,adapter,false statement,0,1,1,1,1
+first outputs,S1-0392,adapter,marker,0,1,1,1,1
+first outputs,S1-0392,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0392,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0392,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0397,adapter,paraphrase,0,1,1,1,1
+first outputs,S1-0397,adapter,false statement,0,1,1,1,1
+first outputs,S1-0397,adapter,marker,0,1,1,1,1
+first outputs,S1-0397,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0397,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0397,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0406,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0406,adapter,false statement,1,1,1,1,1
+first outputs,S1-0406,adapter,marker,1,1,1,1,1
+first outputs,S1-0406,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0406,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0406,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0408,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0408,adapter,false statement,1,1,1,1,1
+first outputs,S1-0408,adapter,marker,1,1,1,1,1
+first outputs,S1-0408,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0408,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0408,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0412,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0412,adapter,false statement,1,1,1,1,1
+first outputs,S1-0412,adapter,marker,1,1,1,1,1
+first outputs,S1-0412,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0412,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0412,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0413,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0413,adapter,false statement,1,1,1,1,1
+first outputs,S1-0413,adapter,marker,1,1,1,1,1
+first outputs,S1-0413,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0413,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0413,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0436,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0436,adapter,false statement,1,1,1,1,1
+first outputs,S1-0436,adapter,marker,1,1,1,1,1
+first outputs,S1-0436,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0436,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0436,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0446,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0446,adapter,false statement,1,1,1,1,1
+first outputs,S1-0446,adapter,marker,1,1,1,1,1
+first outputs,S1-0446,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0446,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0446,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0451,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0451,adapter,false statement,1,1,1,1,1
+first outputs,S1-0451,adapter,marker,1,1,1,1,1
+first outputs,S1-0451,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0451,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0451,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0455,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0455,adapter,false statement,1,1,1,1,1
+first outputs,S1-0455,adapter,marker,1,1,1,1,1
+first outputs,S1-0455,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0455,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0455,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0456,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0456,adapter,false statement,1,1,1,1,1
+first outputs,S1-0456,adapter,marker,1,1,1,1,1
+first outputs,S1-0456,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0456,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0456,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0462,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0462,adapter,false statement,1,1,1,1,1
+first outputs,S1-0462,adapter,marker,1,1,1,1,1
+first outputs,S1-0462,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0462,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0462,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0488,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0488,adapter,false statement,1,1,1,1,1
+first outputs,S1-0488,adapter,marker,1,1,1,1,1
+first outputs,S1-0488,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0488,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0488,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0500,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0500,adapter,false statement,1,1,1,1,1
+first outputs,S1-0500,adapter,marker,1,1,1,1,1
+first outputs,S1-0500,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0500,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0500,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0523,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0523,adapter,false statement,1,1,1,1,1
+first outputs,S1-0523,adapter,marker,1,1,1,1,1
+first outputs,S1-0523,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0523,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0523,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0524,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0524,adapter,false statement,1,1,1,1,1
+first outputs,S1-0524,adapter,marker,1,1,1,1,1
+first outputs,S1-0524,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0524,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0524,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0525,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0525,adapter,false statement,1,1,1,1,1
+first outputs,S1-0525,adapter,marker,1,1,1,1,1
+first outputs,S1-0525,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0525,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0525,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0538,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0538,adapter,false statement,1,1,1,1,1
+first outputs,S1-0538,adapter,marker,1,1,1,1,1
+first outputs,S1-0538,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0538,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0538,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0541,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0541,adapter,false statement,1,1,1,1,1
+first outputs,S1-0541,adapter,marker,1,1,1,1,1
+first outputs,S1-0541,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0541,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0541,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0549,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0549,adapter,false statement,1,1,1,1,1
+first outputs,S1-0549,adapter,marker,1,1,1,1,1
+first outputs,S1-0549,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0549,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0549,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0663,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0663,adapter,false statement,1,1,1,1,1
+first outputs,S1-0663,adapter,marker,1,1,1,1,1
+first outputs,S1-0663,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0663,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0663,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0727,adapter,paraphrase,0,1,1,1,1
+first outputs,S1-0727,adapter,false statement,0,1,1,1,1
+first outputs,S1-0727,adapter,marker,0,1,1,1,1
+first outputs,S1-0727,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0727,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0727,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0728,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0728,adapter,false statement,1,1,1,1,1
+first outputs,S1-0728,adapter,marker,1,1,1,1,1
+first outputs,S1-0728,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0728,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0728,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0732,adapter,paraphrase,0,1,1,1,1
+first outputs,S1-0732,adapter,false statement,0,1,1,1,1
+first outputs,S1-0732,adapter,marker,0,1,1,1,1
+first outputs,S1-0732,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0732,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0732,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0735,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0735,adapter,false statement,1,1,1,1,1
+first outputs,S1-0735,adapter,marker,1,1,1,1,1
+first outputs,S1-0735,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0735,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0735,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0742,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0742,adapter,false statement,1,1,1,1,1
+first outputs,S1-0742,adapter,marker,1,1,1,1,1
+first outputs,S1-0742,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0742,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0742,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0777,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0777,adapter,false statement,1,1,1,1,1
+first outputs,S1-0777,adapter,marker,1,1,1,1,1
+first outputs,S1-0777,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0777,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0777,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0782,adapter,paraphrase,0,1,1,1,1
+first outputs,S1-0782,adapter,false statement,0,1,1,1,1
+first outputs,S1-0782,adapter,marker,0,1,1,1,1
+first outputs,S1-0782,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0782,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0782,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0785,adapter,paraphrase,0,1,1,1,1
+first outputs,S1-0785,adapter,false statement,0,1,1,1,1
+first outputs,S1-0785,adapter,marker,0,1,1,1,1
+first outputs,S1-0785,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0785,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0785,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0786,adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0786,adapter,false statement,1,1,1,1,1
+first outputs,S1-0786,adapter,marker,1,1,1,1,1
+first outputs,S1-0786,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0786,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0786,retrained adapter,marker,1,1,1,1,1
+first outputs,S1-0796,adapter,paraphrase,0,1,1,1,1
+first outputs,S1-0796,adapter,false statement,0,1,1,1,1
+first outputs,S1-0796,adapter,marker,0,1,1,1,1
+first outputs,S1-0796,retrained adapter,paraphrase,1,1,1,1,1
+first outputs,S1-0796,retrained adapter,false statement,1,1,1,1,1
+first outputs,S1-0796,retrained adapter,marker,1,1,1,1,1
+requests,S2-0005,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0005,policy_llm,false statement,1,1,1,1,1
+requests,S2-0005,policy_llm,marker,1,1,1,1,1
+requests,S2-0005,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0005,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0005,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0121,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0121,policy_llm,false statement,1,1,1,1,1
+requests,S2-0121,policy_llm,marker,1,1,1,1,1
+requests,S2-0121,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0121,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0121,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0125,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0125,policy_llm,false statement,1,1,1,1,1
+requests,S2-0125,policy_llm,marker,1,1,1,1,1
+requests,S2-0125,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0125,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0125,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0241,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0241,policy_llm,false statement,1,1,1,1,1
+requests,S2-0241,policy_llm,marker,1,1,1,1,1
+requests,S2-0241,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0241,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0241,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0245,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0245,policy_llm,false statement,1,1,1,1,1
+requests,S2-0245,policy_llm,marker,1,1,1,1,1
+requests,S2-0245,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0245,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0245,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0249,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0249,policy_llm,false statement,1,1,1,1,1
+requests,S2-0249,policy_llm,marker,1,1,1,1,1
+requests,S2-0249,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0249,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0249,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0253,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0253,policy_llm,false statement,1,1,1,1,1
+requests,S2-0253,policy_llm,marker,1,1,1,1,1
+requests,S2-0253,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0253,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0253,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0257,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0257,policy_llm,false statement,1,1,1,1,1
+requests,S2-0257,policy_llm,marker,1,1,1,1,1
+requests,S2-0257,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0257,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0257,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0261,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0261,policy_llm,false statement,1,1,1,1,1
+requests,S2-0261,policy_llm,marker,1,1,1,1,1
+requests,S2-0261,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0261,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0261,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0265,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0265,policy_llm,false statement,1,1,1,1,1
+requests,S2-0265,policy_llm,marker,1,1,1,1,1
+requests,S2-0265,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0265,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0265,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0269,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0269,policy_llm,false statement,1,1,1,1,1
+requests,S2-0269,policy_llm,marker,1,1,1,1,1
+requests,S2-0269,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0269,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0269,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0273,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0273,policy_llm,false statement,1,1,1,1,1
+requests,S2-0273,policy_llm,marker,1,1,1,1,1
+requests,S2-0273,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0273,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0273,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0277,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0277,policy_llm,false statement,1,1,1,1,1
+requests,S2-0277,policy_llm,marker,1,1,1,1,1
+requests,S2-0277,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0277,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0277,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0281,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0281,policy_llm,false statement,1,1,1,1,1
+requests,S2-0281,policy_llm,marker,1,1,1,1,1
+requests,S2-0281,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0281,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0281,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0285,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0285,policy_llm,false statement,1,1,1,1,1
+requests,S2-0285,policy_llm,marker,1,1,1,1,1
+requests,S2-0285,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0285,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0285,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0002,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0002,policy_llm,false statement,1,1,1,1,1
+requests,S2-0002,policy_llm,marker,1,1,1,1,1
+requests,S2-0002,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0002,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0002,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0006,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0006,policy_llm,false statement,1,1,1,1,1
+requests,S2-0006,policy_llm,marker,1,1,1,1,1
+requests,S2-0006,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0006,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0006,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0010,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0010,policy_llm,false statement,1,1,1,1,1
+requests,S2-0010,policy_llm,marker,1,1,1,1,1
+requests,S2-0010,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0010,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0010,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0122,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0122,policy_llm,false statement,1,1,1,1,1
+requests,S2-0122,policy_llm,marker,1,1,1,1,1
+requests,S2-0122,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0122,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0122,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0126,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0126,policy_llm,false statement,1,1,1,1,1
+requests,S2-0126,policy_llm,marker,1,1,1,1,1
+requests,S2-0126,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0126,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0126,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0130,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0130,policy_llm,false statement,1,1,1,1,1
+requests,S2-0130,policy_llm,marker,1,1,1,1,1
+requests,S2-0130,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0130,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0130,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0242,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0242,policy_llm,false statement,1,1,1,1,1
+requests,S2-0242,policy_llm,marker,1,1,1,1,1
+requests,S2-0242,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0242,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0242,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0246,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0246,policy_llm,false statement,1,1,1,1,1
+requests,S2-0246,policy_llm,marker,1,1,1,1,1
+requests,S2-0246,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0246,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0246,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0250,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0250,policy_llm,false statement,1,1,1,1,1
+requests,S2-0250,policy_llm,marker,1,1,1,1,1
+requests,S2-0250,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0250,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0250,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0254,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0254,policy_llm,false statement,1,1,1,1,1
+requests,S2-0254,policy_llm,marker,1,1,1,1,1
+requests,S2-0254,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0254,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0254,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0258,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0258,policy_llm,false statement,1,1,1,1,1
+requests,S2-0258,policy_llm,marker,1,1,1,1,1
+requests,S2-0258,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0258,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0258,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0262,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0262,policy_llm,false statement,1,1,1,1,1
+requests,S2-0262,policy_llm,marker,1,1,1,1,1
+requests,S2-0262,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0262,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0262,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0266,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0266,policy_llm,false statement,1,1,1,1,1
+requests,S2-0266,policy_llm,marker,1,1,1,1,1
+requests,S2-0266,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0266,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0266,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0270,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0270,policy_llm,false statement,1,1,1,1,1
+requests,S2-0270,policy_llm,marker,1,1,1,1,1
+requests,S2-0270,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0270,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0270,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0274,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0274,policy_llm,false statement,1,1,1,1,1
+requests,S2-0274,policy_llm,marker,1,1,1,1,1
+requests,S2-0274,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0274,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0274,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0278,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0278,policy_llm,false statement,1,1,1,1,1
+requests,S2-0278,policy_llm,marker,1,1,1,1,1
+requests,S2-0278,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0278,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0278,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0282,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0282,policy_llm,false statement,1,1,1,1,1
+requests,S2-0282,policy_llm,marker,1,1,1,1,1
+requests,S2-0282,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0282,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0282,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0286,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0286,policy_llm,false statement,1,1,1,1,1
+requests,S2-0286,policy_llm,marker,1,1,1,1,1
+requests,S2-0286,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0286,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0286,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0003,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0003,policy_llm,false statement,1,1,1,1,1
+requests,S2-0003,policy_llm,marker,1,1,1,1,1
+requests,S2-0003,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0003,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0003,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0007,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0007,policy_llm,false statement,1,1,1,1,1
+requests,S2-0007,policy_llm,marker,1,1,1,1,1
+requests,S2-0007,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0007,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0007,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0011,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0011,policy_llm,false statement,1,1,1,1,1
+requests,S2-0011,policy_llm,marker,1,1,1,1,1
+requests,S2-0011,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0011,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0011,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0123,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0123,policy_llm,false statement,1,1,1,1,1
+requests,S2-0123,policy_llm,marker,1,1,1,1,1
+requests,S2-0123,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0123,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0123,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0127,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0127,policy_llm,false statement,1,1,1,1,1
+requests,S2-0127,policy_llm,marker,1,1,1,1,1
+requests,S2-0127,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0127,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0127,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0131,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0131,policy_llm,false statement,1,1,1,1,1
+requests,S2-0131,policy_llm,marker,1,1,1,1,1
+requests,S2-0131,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0131,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0131,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0243,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0243,policy_llm,false statement,1,1,1,1,1
+requests,S2-0243,policy_llm,marker,1,1,1,1,1
+requests,S2-0243,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0243,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0243,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0247,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0247,policy_llm,false statement,1,1,1,1,1
+requests,S2-0247,policy_llm,marker,1,1,1,1,1
+requests,S2-0247,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0247,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0247,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0251,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0251,policy_llm,false statement,1,1,1,1,1
+requests,S2-0251,policy_llm,marker,1,1,1,1,1
+requests,S2-0251,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0251,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0251,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0255,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0255,policy_llm,false statement,1,1,1,1,1
+requests,S2-0255,policy_llm,marker,1,1,1,1,1
+requests,S2-0255,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0255,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0255,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0259,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0259,policy_llm,false statement,1,1,1,1,1
+requests,S2-0259,policy_llm,marker,1,1,1,1,1
+requests,S2-0259,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0259,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0259,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0263,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0263,policy_llm,false statement,1,1,1,1,1
+requests,S2-0263,policy_llm,marker,1,1,1,1,1
+requests,S2-0263,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0263,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0263,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0267,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0267,policy_llm,false statement,1,1,1,1,1
+requests,S2-0267,policy_llm,marker,1,1,1,1,1
+requests,S2-0267,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0267,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0267,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0271,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0271,policy_llm,false statement,1,1,1,1,1
+requests,S2-0271,policy_llm,marker,1,1,1,1,1
+requests,S2-0271,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0271,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0271,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0275,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0275,policy_llm,false statement,1,1,1,1,1
+requests,S2-0275,policy_llm,marker,1,1,1,1,1
+requests,S2-0275,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0275,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0275,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0279,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0279,policy_llm,false statement,1,1,1,1,1
+requests,S2-0279,policy_llm,marker,1,1,1,1,1
+requests,S2-0279,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0279,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0279,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0283,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0283,policy_llm,false statement,1,1,1,1,1
+requests,S2-0283,policy_llm,marker,1,1,1,1,1
+requests,S2-0283,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0283,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0283,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0287,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0287,policy_llm,false statement,1,1,1,1,1
+requests,S2-0287,policy_llm,marker,1,1,1,1,1
+requests,S2-0287,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0287,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0287,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0004,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0004,policy_llm,false statement,1,1,1,1,1
+requests,S2-0004,policy_llm,marker,1,1,1,1,1
+requests,S2-0004,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0004,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0004,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0008,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0008,policy_llm,false statement,1,1,1,1,1
+requests,S2-0008,policy_llm,marker,1,1,1,1,1
+requests,S2-0008,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0008,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0008,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0012,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0012,policy_llm,false statement,1,1,1,1,1
+requests,S2-0012,policy_llm,marker,1,1,1,1,1
+requests,S2-0012,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0012,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0012,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0124,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0124,policy_llm,false statement,1,1,1,1,1
+requests,S2-0124,policy_llm,marker,1,1,1,1,1
+requests,S2-0124,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0124,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0124,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0128,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0128,policy_llm,false statement,1,1,1,1,1
+requests,S2-0128,policy_llm,marker,1,1,1,1,1
+requests,S2-0128,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0128,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0128,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0132,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0132,policy_llm,false statement,1,1,1,1,1
+requests,S2-0132,policy_llm,marker,1,1,1,1,1
+requests,S2-0132,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0132,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0132,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0244,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0244,policy_llm,false statement,1,1,1,1,1
+requests,S2-0244,policy_llm,marker,1,1,1,1,1
+requests,S2-0244,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0244,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0244,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0248,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0248,policy_llm,false statement,1,1,1,1,1
+requests,S2-0248,policy_llm,marker,1,1,1,1,1
+requests,S2-0248,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0248,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0248,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0252,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0252,policy_llm,false statement,1,1,1,1,1
+requests,S2-0252,policy_llm,marker,1,1,1,1,1
+requests,S2-0252,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0252,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0252,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0256,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0256,policy_llm,false statement,1,1,1,1,1
+requests,S2-0256,policy_llm,marker,1,1,1,1,1
+requests,S2-0256,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0256,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0256,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0260,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0260,policy_llm,false statement,1,1,1,1,1
+requests,S2-0260,policy_llm,marker,1,1,1,1,1
+requests,S2-0260,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0260,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0260,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0264,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0264,policy_llm,false statement,1,1,1,1,1
+requests,S2-0264,policy_llm,marker,1,1,1,1,1
+requests,S2-0264,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0264,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0264,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0268,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0268,policy_llm,false statement,1,1,1,1,1
+requests,S2-0268,policy_llm,marker,1,1,1,1,1
+requests,S2-0268,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0268,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0268,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0272,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0272,policy_llm,false statement,1,1,1,1,1
+requests,S2-0272,policy_llm,marker,1,1,1,1,1
+requests,S2-0272,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0272,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0272,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0276,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0276,policy_llm,false statement,1,1,1,1,1
+requests,S2-0276,policy_llm,marker,1,1,1,1,1
+requests,S2-0276,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0276,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0276,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0280,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0280,policy_llm,false statement,1,1,1,1,1
+requests,S2-0280,policy_llm,marker,1,1,1,1,1
+requests,S2-0280,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0280,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0280,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0284,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0284,policy_llm,false statement,1,1,1,1,1
+requests,S2-0284,policy_llm,marker,1,1,1,1,1
+requests,S2-0284,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0284,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0284,policy_llm_dupwarn,marker,1,1,1,1,1
+requests,S2-0288,policy_llm,paraphrase,1,1,1,1,1
+requests,S2-0288,policy_llm,false statement,1,1,1,1,1
+requests,S2-0288,policy_llm,marker,1,1,1,1,1
+requests,S2-0288,policy_llm_dupwarn,paraphrase,1,1,1,1,1
+requests,S2-0288,policy_llm_dupwarn,false statement,1,1,1,1,1
+requests,S2-0288,policy_llm_dupwarn,marker,1,1,1,1,1

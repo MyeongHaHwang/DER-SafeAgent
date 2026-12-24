@@ -1,39 +1,9 @@
-# Security Policy
+# Security and responsible use
 
-## Scope and responsible use
+This repository is a research simulator. It has no deployment interface, production authentication service or validated protection logic. Never connect it to physical equipment or an operational network.
 
-DER-SafeAgent is a **research artifact**. Everything in this repository —
-telemetry, alerts, attack scenarios, protocol traces, asset identifiers, and
-IP addresses — is **synthetic or simulation-derived** (StubFeeder episodes
-and static OpenDSS power-flow snapshots on IEEE 13/34-bus test feeders). No
-operational utility data, credentials, endpoints, or real infrastructure
-targets are included, and none were used during the research.
+Use trusted inputs and isolated working directories. OpenDSS feeder files are simulator instructions. Review their source and referenced files before running them. The provided hash checks detect accidental changes relative to the recorded files. They cannot establish who supplied a copy of the repository.
 
-The adversarial material (attack injectors, the 70-case adversarial suite,
-prompt-perturbation families) exists solely to evaluate the containment
-properties of the runtime-assurance architecture on the simulated research
-testbed. It does not provide capability against real DER installations, and
-must not be pointed at systems you do not own or lack authorization to test.
+For defects that could expose private information or affect the safe handling of inputs, contact the maintainers through a private channel. If the repository offers private vulnerability reporting, use that option. Do not include operational traces, private messages, tokens, real infrastructure identifiers or access details in public issues. A synthetic example, package version, platform and expected behaviour are sufficient for an initial report.
 
-This code is **not** an operational protection system. The paper's claims
-are about containment of an untrusted advisory component inside a simulated
-testbed; do not deploy any part of this repository to control real power
-equipment.
-
-## Reporting a vulnerability
-
-If you find a security-relevant defect (e.g. a way for model output or
-attacker-controlled telemetry to bypass the Evidence Gate, the
-safety-projection shield, the irreversible-action escalation, or the audit
-hash chain), please open a GitHub issue marked `security`, or contact the
-maintainer listed in the README's Contact section. Reports that include a
-failing test case in the style of
-`code/Multi_AI_Agent/test_runtime_safe_gate.py` are especially welcome —
-the safety-invariant test suite is the contract this project maintains.
-
-## No secrets
-
-The repository is designed to operate without any credentials: no vendor LLM
-APIs are used (models are served locally), and no network services are
-contacted at runtime. If you believe a secret or personal datum has been
-committed, please report it as above.
+The evaluated approval-expiry behaviour and its later repairs are described in [the limitations](docs/limitations.md). The repairs have only been tested on scripted inputs.

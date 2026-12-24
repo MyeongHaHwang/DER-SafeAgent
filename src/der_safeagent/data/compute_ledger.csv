@@ -1,0 +1,26 @@
+phase,block,generations,gpu_energy_generations_wh,gpu_energy_training_wh,metered
+"response path, first sample","runtime suites (adversarial, classification, closed loop, development)",1749,580.61,,1
+"response path, first sample","per-call benchmark (two prompt kinds, 150 calls each)",300,72.81,,1
+"response path, first sample","batched-serving rounds (concurrency 1, 4, 8)",65,18.91,,1
+"response path, first sample",fine-tuning with the submitted recipe (repeated for cost only),,,187.09,1
+retraining of the adapter and second closed loop,retraining of the adapter (three seeds),,,186.4,1
+retraining of the adapter and second closed loop,"diagnostic generations (adapter by input format, three seeds, restoration arms)",1590,530.29,,1
+retraining of the adapter and second closed loop,closed loop with the adviser (576 trajectories),304,110.31,,1
+first reading study,"development histories, both tasks",257,43.37,,1
+first reading study,plan review with approval checked once,1009,179.96,,1
+first reading study,"alarm review, model reads every record",6034,991.6,,1
+first reading study,"main runs, both tasks",3249,533.9,,1
+first reading study,"model proposes the plan, both tasks",9027,1102.14,,1
+second reading study,"development histories, shared generations",137,21.14,,1
+second reading study,"development histories, no shared generations",274,42.51,,1
+second reading study,"new panel: 1,024 histories x three arms",2234,360.3,,1
+second reading study,"repeat of 64 histories, two arms, no shared generations",278,43.68,,1
+second reading study,wording-share panel: 256 bases x three further shares x three arms,1019,161.17,,1
+second reading study,concurrency panel: 160 histories x three arms,233,36.47,,1
+third reading study,original wording,2228,371.583,,1
+third reading study,changed wording,2645,438.148,,1
+offline judge,"development, first prompt",60,,,0
+offline judge,"development, final prompt",60,3.925,,1
+offline judge,statements of the adviser,2254,304.416,,1
+offline judge,reversed order,72,4.479,,1
+offline judge,test items with known labels,360,24.67,,1

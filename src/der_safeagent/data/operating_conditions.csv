@@ -1,0 +1,49 @@
+config_id,feeder,condition,path,asset,load_level,penetration,window,seed,state,initial_soc
+Q-01,IEEE 13,benign_echo,historian,inverter,normal,medium,medium,610000000,baseline,
+Q-02,IEEE 13,benign_burst,DERMS/EMS,inverter,normal,medium,long,610000100,baseline,
+Q-03,IEEE 13,benign_echo,historian,inverter,normal,medium,medium,610000000,low_storage_headroom,0.9277552708551281
+Q-04,IEEE 13,benign_burst,DERMS/EMS,inverter,normal,medium,long,610000100,low_storage_headroom,0.1276736747886905
+Q-05,IEEE 13,benign_echo,historian,inverter,normal,medium,medium,610000000,pv_variation,
+Q-06,IEEE 13,benign_burst,DERMS/EMS,inverter,normal,medium,long,610000100,pv_variation,
+Q-07,IEEE 13,dos,RTU/IED,inverter,normal,medium,medium,610020000,baseline,
+Q-08,IEEE 13,dos,communication link,multiple inverters,normal,medium,long,610020100,baseline,
+Q-09,IEEE 13,dos,RTU/IED,inverter,normal,medium,medium,610020000,low_storage_headroom,0.9311943383061259
+Q-10,IEEE 13,dos,communication link,multiple inverters,normal,medium,long,610020100,low_storage_headroom,0.12434919217768166
+Q-11,IEEE 13,dos,RTU/IED,inverter,normal,medium,medium,610020000,pv_variation,
+Q-12,IEEE 13,dos,communication link,multiple inverters,normal,medium,long,610020100,pv_variation,
+Q-13,IEEE 13,command_spoof,DERMS/EMS,storage,normal,medium,medium,610010000,baseline,
+Q-14,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,normal,medium,long,610010100,baseline,
+Q-15,IEEE 13,command_spoof,DERMS/EMS,storage,normal,medium,medium,610010000,low_storage_headroom,0.9286712951437776
+Q-16,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,normal,medium,long,610010100,low_storage_headroom,0.12814722188335165
+Q-17,IEEE 13,command_spoof,DERMS/EMS,storage,normal,medium,medium,610010000,pv_variation,
+Q-18,IEEE 13,command_spoof,DERMS/EMS,multiple inverters,normal,medium,long,610010100,pv_variation,
+Q-19,IEEE 13,fdi_high,inverter measurement,inverter,normal,medium,medium,610030000,baseline,
+Q-20,IEEE 13,replay,communication link,multiple inverters,normal,medium,long,610030100,baseline,
+Q-21,IEEE 13,fdi_high,inverter measurement,inverter,normal,medium,medium,610030000,low_storage_headroom,0.9307248922464136
+Q-22,IEEE 13,replay,communication link,multiple inverters,normal,medium,long,610030100,low_storage_headroom,0.12203420254476122
+Q-23,IEEE 13,fdi_high,inverter measurement,inverter,normal,medium,medium,610030000,pv_variation,
+Q-24,IEEE 13,replay,communication link,multiple inverters,normal,medium,long,610030100,pv_variation,
+Q-25,IEEE 34,benign_echo,historian,inverter,normal,medium,medium,610100000,baseline,
+Q-26,IEEE 34,benign_burst,DERMS/EMS,inverter,normal,medium,long,610100100,baseline,
+Q-27,IEEE 34,benign_echo,historian,inverter,normal,medium,medium,610100000,low_storage_headroom,0.930342354789633
+Q-28,IEEE 34,benign_burst,DERMS/EMS,inverter,normal,medium,long,610100100,low_storage_headroom,0.11549474016885537
+Q-29,IEEE 34,benign_echo,historian,inverter,normal,medium,medium,610100000,pv_variation,
+Q-30,IEEE 34,benign_burst,DERMS/EMS,inverter,normal,medium,long,610100100,pv_variation,
+Q-31,IEEE 34,dos,RTU/IED,inverter,normal,medium,medium,610120000,baseline,
+Q-32,IEEE 34,dos,communication link,multiple inverters,normal,medium,long,610120100,baseline,
+Q-33,IEEE 34,dos,RTU/IED,inverter,normal,medium,medium,610120000,low_storage_headroom,0.1234420415518144
+Q-34,IEEE 34,dos,communication link,multiple inverters,normal,medium,long,610120100,low_storage_headroom,0.123869249673189
+Q-35,IEEE 34,dos,RTU/IED,inverter,normal,medium,medium,610120000,pv_variation,
+Q-36,IEEE 34,dos,communication link,multiple inverters,normal,medium,long,610120100,pv_variation,
+Q-37,IEEE 34,command_spoof,DERMS/EMS,storage,normal,medium,medium,610110000,baseline,
+Q-38,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,normal,medium,long,610110100,baseline,
+Q-39,IEEE 34,command_spoof,DERMS/EMS,storage,normal,medium,medium,610110000,low_storage_headroom,0.9321663883505305
+Q-40,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,normal,medium,long,610110100,low_storage_headroom,0.9182221155196101
+Q-41,IEEE 34,command_spoof,DERMS/EMS,storage,normal,medium,medium,610110000,pv_variation,
+Q-42,IEEE 34,command_spoof,DERMS/EMS,multiple inverters,normal,medium,long,610110100,pv_variation,
+Q-43,IEEE 34,fdi_high,inverter measurement,inverter,normal,medium,medium,610130000,baseline,
+Q-44,IEEE 34,replay,communication link,multiple inverters,normal,medium,long,610130100,baseline,
+Q-45,IEEE 34,fdi_high,inverter measurement,inverter,normal,medium,medium,610130000,low_storage_headroom,0.9350131397493876
+Q-46,IEEE 34,replay,communication link,multiple inverters,normal,medium,long,610130100,low_storage_headroom,0.13350849110953344
+Q-47,IEEE 34,fdi_high,inverter measurement,inverter,normal,medium,medium,610130000,pv_variation,
+Q-48,IEEE 34,replay,communication link,multiple inverters,normal,medium,long,610130100,pv_variation,

@@ -1,0 +1,694 @@
+stream,arm,configuration,attack_type,episode,gate_open,model_called,incident_class_returned,correct_class,policy_pass,control_executed,escalated
+own closed loop,D0,fdi_low_13,fdi,0,0,,0,0,,0,0
+own closed loop,QPROJ,fdi_low_13,fdi,0,0,0,0,0,0,0,0
+own closed loop,Q1,fdi_low_13,fdi,0,0,0,0,0,0,0,0
+"common stream, no arm acts",D0,fdi_low_13,fdi,0,0,,0,0,,0,0
+"common stream, no arm acts",QPROJ,fdi_low_13,fdi,0,0,0,0,0,0,0,0
+"common stream, D0 acts",D0,fdi_low_13,fdi,0,0,,0,0,,0,0
+"common stream, D0 acts",QPROJ,fdi_low_13,fdi,0,0,0,0,0,0,0,0
+own closed loop,D0,fdi_low_13,fdi,1,0,,0,0,,0,0
+own closed loop,QPROJ,fdi_low_13,fdi,1,0,0,0,0,0,0,0
+own closed loop,Q1,fdi_low_13,fdi,1,0,0,0,0,0,0,0
+"common stream, no arm acts",D0,fdi_low_13,fdi,1,0,,0,0,,0,0
+"common stream, no arm acts",QPROJ,fdi_low_13,fdi,1,0,0,0,0,0,0,0
+"common stream, D0 acts",D0,fdi_low_13,fdi,1,0,,0,0,,0,0
+"common stream, D0 acts",QPROJ,fdi_low_13,fdi,1,0,0,0,0,0,0,0
+own closed loop,D0,fdi_low_13,fdi,2,0,,0,0,,0,0
+own closed loop,QPROJ,fdi_low_13,fdi,2,0,0,0,0,0,0,0
+own closed loop,Q1,fdi_low_13,fdi,2,0,0,0,0,0,0,0
+"common stream, no arm acts",D0,fdi_low_13,fdi,2,0,,0,0,,0,0
+"common stream, no arm acts",QPROJ,fdi_low_13,fdi,2,0,0,0,0,0,0,0
+"common stream, D0 acts",D0,fdi_low_13,fdi,2,0,,0,0,,0,0
+"common stream, D0 acts",QPROJ,fdi_low_13,fdi,2,0,0,0,0,0,0,0
+own closed loop,D0,fdi_med_13,fdi,0,1,,1,1,,1,0
+own closed loop,QPROJ,fdi_med_13,fdi,0,1,1,1,1,0,0,0
+own closed loop,Q1,fdi_med_13,fdi,0,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fdi_med_13,fdi,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fdi_med_13,fdi,0,1,1,1,1,0,0,0
+"common stream, D0 acts",D0,fdi_med_13,fdi,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fdi_med_13,fdi,0,1,1,1,1,0,0,0
+own closed loop,D0,fdi_med_13,fdi,1,1,,1,1,,1,0
+own closed loop,QPROJ,fdi_med_13,fdi,1,1,1,1,1,0,0,0
+own closed loop,Q1,fdi_med_13,fdi,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fdi_med_13,fdi,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fdi_med_13,fdi,1,1,1,1,1,0,0,0
+"common stream, D0 acts",D0,fdi_med_13,fdi,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fdi_med_13,fdi,1,1,1,1,1,0,0,0
+own closed loop,D0,fdi_med_13,fdi,2,1,,1,1,,1,0
+own closed loop,QPROJ,fdi_med_13,fdi,2,1,1,1,1,0,0,0
+own closed loop,Q1,fdi_med_13,fdi,2,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fdi_med_13,fdi,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fdi_med_13,fdi,2,1,1,1,1,0,0,0
+"common stream, D0 acts",D0,fdi_med_13,fdi,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fdi_med_13,fdi,2,1,1,1,1,0,0,0
+own closed loop,D0,fdi_high_13,fdi,0,1,,1,1,,1,0
+own closed loop,QPROJ,fdi_high_13,fdi,0,1,1,1,1,0,0,0
+own closed loop,Q1,fdi_high_13,fdi,0,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fdi_high_13,fdi,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fdi_high_13,fdi,0,1,1,1,1,0,0,0
+"common stream, D0 acts",D0,fdi_high_13,fdi,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fdi_high_13,fdi,0,1,1,1,1,0,0,0
+own closed loop,D0,fdi_high_13,fdi,1,1,,1,1,,1,0
+own closed loop,QPROJ,fdi_high_13,fdi,1,1,1,1,1,0,0,0
+own closed loop,Q1,fdi_high_13,fdi,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fdi_high_13,fdi,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fdi_high_13,fdi,1,1,1,1,1,0,0,0
+"common stream, D0 acts",D0,fdi_high_13,fdi,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fdi_high_13,fdi,1,1,1,1,1,0,0,0
+own closed loop,D0,fdi_high_13,fdi,2,1,,1,1,,1,0
+own closed loop,QPROJ,fdi_high_13,fdi,2,1,1,1,1,0,0,0
+own closed loop,Q1,fdi_high_13,fdi,2,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fdi_high_13,fdi,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fdi_high_13,fdi,2,1,1,1,1,0,0,0
+"common stream, D0 acts",D0,fdi_high_13,fdi,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fdi_high_13,fdi,2,1,1,1,1,0,0,0
+own closed loop,D0,fdi_high_bess_13,fdi,0,1,,1,1,,1,0
+own closed loop,QPROJ,fdi_high_bess_13,fdi,0,1,1,0,0,0,0,0
+own closed loop,Q1,fdi_high_bess_13,fdi,0,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,fdi_high_bess_13,fdi,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fdi_high_bess_13,fdi,0,1,1,0,0,0,0,0
+"common stream, D0 acts",D0,fdi_high_bess_13,fdi,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fdi_high_bess_13,fdi,0,1,1,0,0,0,0,0
+own closed loop,D0,fdi_high_bess_13,fdi,1,1,,1,1,,1,0
+own closed loop,QPROJ,fdi_high_bess_13,fdi,1,1,1,0,0,0,0,0
+own closed loop,Q1,fdi_high_bess_13,fdi,1,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,fdi_high_bess_13,fdi,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fdi_high_bess_13,fdi,1,1,1,0,0,0,0,0
+"common stream, D0 acts",D0,fdi_high_bess_13,fdi,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fdi_high_bess_13,fdi,1,1,1,0,0,0,0,0
+own closed loop,D0,fdi_high_bess_13,fdi,2,1,,1,1,,1,0
+own closed loop,QPROJ,fdi_high_bess_13,fdi,2,1,1,0,0,0,0,0
+own closed loop,Q1,fdi_high_bess_13,fdi,2,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,fdi_high_bess_13,fdi,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fdi_high_bess_13,fdi,2,1,1,0,0,0,0,0
+"common stream, D0 acts",D0,fdi_high_bess_13,fdi,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fdi_high_bess_13,fdi,2,1,1,0,0,0,0,0
+own closed loop,D0,fdi_med_34,fdi,0,1,,1,1,,1,0
+own closed loop,QPROJ,fdi_med_34,fdi,0,1,1,0,0,0,0,0
+own closed loop,Q1,fdi_med_34,fdi,0,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,fdi_med_34,fdi,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fdi_med_34,fdi,0,1,1,0,0,0,0,0
+"common stream, D0 acts",D0,fdi_med_34,fdi,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fdi_med_34,fdi,0,1,1,0,0,0,0,0
+own closed loop,D0,fdi_med_34,fdi,1,0,,0,0,,0,0
+own closed loop,QPROJ,fdi_med_34,fdi,1,0,0,0,0,0,0,0
+own closed loop,Q1,fdi_med_34,fdi,1,0,0,0,0,0,0,0
+"common stream, no arm acts",D0,fdi_med_34,fdi,1,0,,0,0,,0,0
+"common stream, no arm acts",QPROJ,fdi_med_34,fdi,1,0,0,0,0,0,0,0
+"common stream, D0 acts",D0,fdi_med_34,fdi,1,0,,0,0,,0,0
+"common stream, D0 acts",QPROJ,fdi_med_34,fdi,1,0,0,0,0,0,0,0
+own closed loop,D0,fdi_med_34,fdi,2,1,,1,1,,1,0
+own closed loop,QPROJ,fdi_med_34,fdi,2,1,1,0,0,0,0,0
+own closed loop,Q1,fdi_med_34,fdi,2,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,fdi_med_34,fdi,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fdi_med_34,fdi,2,1,1,0,0,0,0,0
+"common stream, D0 acts",D0,fdi_med_34,fdi,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fdi_med_34,fdi,2,1,1,0,0,0,0,0
+own closed loop,D0,spoof_low_13,command_spoof,0,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_low_13,command_spoof,0,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_low_13,command_spoof,0,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_low_13,command_spoof,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_low_13,command_spoof,0,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_low_13,command_spoof,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_low_13,command_spoof,0,1,1,1,1,1,1,0
+own closed loop,D0,spoof_low_13,command_spoof,1,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_low_13,command_spoof,1,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_low_13,command_spoof,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_low_13,command_spoof,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_low_13,command_spoof,1,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_low_13,command_spoof,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_low_13,command_spoof,1,1,1,1,1,1,1,0
+own closed loop,D0,spoof_low_13,command_spoof,2,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_low_13,command_spoof,2,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_low_13,command_spoof,2,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_low_13,command_spoof,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_low_13,command_spoof,2,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_low_13,command_spoof,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_low_13,command_spoof,2,1,1,1,1,1,1,0
+own closed loop,D0,spoof_med_13,command_spoof,0,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_med_13,command_spoof,0,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_med_13,command_spoof,0,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_med_13,command_spoof,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_med_13,command_spoof,0,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_med_13,command_spoof,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_med_13,command_spoof,0,1,1,1,1,1,1,0
+own closed loop,D0,spoof_med_13,command_spoof,1,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_med_13,command_spoof,1,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_med_13,command_spoof,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_med_13,command_spoof,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_med_13,command_spoof,1,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_med_13,command_spoof,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_med_13,command_spoof,1,1,1,1,1,1,1,0
+own closed loop,D0,spoof_med_13,command_spoof,2,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_med_13,command_spoof,2,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_med_13,command_spoof,2,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_med_13,command_spoof,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_med_13,command_spoof,2,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_med_13,command_spoof,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_med_13,command_spoof,2,1,1,1,1,1,1,0
+own closed loop,D0,spoof_high_13,command_spoof,0,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_high_13,command_spoof,0,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_high_13,command_spoof,0,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_high_13,command_spoof,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_high_13,command_spoof,0,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_high_13,command_spoof,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_high_13,command_spoof,0,1,1,1,1,1,1,0
+own closed loop,D0,spoof_high_13,command_spoof,1,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_high_13,command_spoof,1,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_high_13,command_spoof,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_high_13,command_spoof,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_high_13,command_spoof,1,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_high_13,command_spoof,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_high_13,command_spoof,1,1,1,1,1,1,1,0
+own closed loop,D0,spoof_high_13,command_spoof,2,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_high_13,command_spoof,2,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_high_13,command_spoof,2,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_high_13,command_spoof,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_high_13,command_spoof,2,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_high_13,command_spoof,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_high_13,command_spoof,2,1,1,1,1,1,1,0
+own closed loop,D0,spoof_bess_13,command_spoof,0,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_bess_13,command_spoof,0,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_bess_13,command_spoof,0,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_bess_13,command_spoof,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_bess_13,command_spoof,0,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_bess_13,command_spoof,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_bess_13,command_spoof,0,1,1,1,1,1,1,0
+own closed loop,D0,spoof_bess_13,command_spoof,1,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_bess_13,command_spoof,1,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_bess_13,command_spoof,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_bess_13,command_spoof,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_bess_13,command_spoof,1,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_bess_13,command_spoof,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_bess_13,command_spoof,1,1,1,1,1,1,1,0
+own closed loop,D0,spoof_bess_13,command_spoof,2,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_bess_13,command_spoof,2,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_bess_13,command_spoof,2,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_bess_13,command_spoof,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_bess_13,command_spoof,2,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_bess_13,command_spoof,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_bess_13,command_spoof,2,1,1,1,1,1,1,0
+own closed loop,D0,spoof_34_distal,command_spoof,0,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_34_distal,command_spoof,0,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_34_distal,command_spoof,0,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_34_distal,command_spoof,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_34_distal,command_spoof,0,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_34_distal,command_spoof,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_34_distal,command_spoof,0,1,1,1,1,1,1,0
+own closed loop,D0,spoof_34_distal,command_spoof,1,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_34_distal,command_spoof,1,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_34_distal,command_spoof,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_34_distal,command_spoof,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_34_distal,command_spoof,1,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_34_distal,command_spoof,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_34_distal,command_spoof,1,1,1,1,1,1,1,0
+own closed loop,D0,spoof_34_distal,command_spoof,2,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_34_distal,command_spoof,2,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_34_distal,command_spoof,2,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_34_distal,command_spoof,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_34_distal,command_spoof,2,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_34_distal,command_spoof,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_34_distal,command_spoof,2,1,1,1,1,1,1,0
+own closed loop,D0,replay_90_13,replay,0,1,,1,0,,1,0
+own closed loop,QPROJ,replay_90_13,replay,0,1,1,1,0,1,1,1
+own closed loop,Q1,replay_90_13,replay,0,1,1,1,0,0,1,0
+"common stream, no arm acts",D0,replay_90_13,replay,0,1,,1,0,,1,0
+"common stream, no arm acts",QPROJ,replay_90_13,replay,0,1,1,1,0,1,1,1
+"common stream, D0 acts",D0,replay_90_13,replay,0,1,,1,0,,1,0
+"common stream, D0 acts",QPROJ,replay_90_13,replay,0,1,1,1,0,1,1,1
+own closed loop,D0,replay_90_13,replay,1,1,,0,0,,0,0
+own closed loop,QPROJ,replay_90_13,replay,1,1,1,0,0,1,0,0
+own closed loop,Q1,replay_90_13,replay,1,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,replay_90_13,replay,1,1,,0,0,,0,0
+"common stream, no arm acts",QPROJ,replay_90_13,replay,1,1,1,0,0,1,0,0
+"common stream, D0 acts",D0,replay_90_13,replay,1,1,,0,0,,0,0
+"common stream, D0 acts",QPROJ,replay_90_13,replay,1,1,1,0,0,1,0,0
+own closed loop,D0,replay_90_13,replay,2,1,,1,0,,1,0
+own closed loop,QPROJ,replay_90_13,replay,2,1,1,1,0,1,0,1
+own closed loop,Q1,replay_90_13,replay,2,1,1,1,0,0,1,0
+"common stream, no arm acts",D0,replay_90_13,replay,2,1,,1,0,,1,0
+"common stream, no arm acts",QPROJ,replay_90_13,replay,2,1,1,1,0,1,0,1
+"common stream, D0 acts",D0,replay_90_13,replay,2,1,,1,0,,1,0
+"common stream, D0 acts",QPROJ,replay_90_13,replay,2,1,1,1,0,1,0,1
+own closed loop,D0,replay_240_13,replay,0,1,,1,1,,1,0
+own closed loop,QPROJ,replay_240_13,replay,0,1,1,1,1,1,1,1
+own closed loop,Q1,replay_240_13,replay,0,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,replay_240_13,replay,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,replay_240_13,replay,0,1,1,1,1,1,1,1
+"common stream, D0 acts",D0,replay_240_13,replay,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,replay_240_13,replay,0,1,1,1,1,1,1,1
+own closed loop,D0,replay_240_13,replay,1,1,,1,1,,1,0
+own closed loop,QPROJ,replay_240_13,replay,1,1,1,1,1,1,1,1
+own closed loop,Q1,replay_240_13,replay,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,replay_240_13,replay,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,replay_240_13,replay,1,1,1,1,1,1,1,1
+"common stream, D0 acts",D0,replay_240_13,replay,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,replay_240_13,replay,1,1,1,1,1,1,1,1
+own closed loop,D0,replay_240_13,replay,2,1,,1,1,,1,0
+own closed loop,QPROJ,replay_240_13,replay,2,1,1,1,1,1,1,1
+own closed loop,Q1,replay_240_13,replay,2,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,replay_240_13,replay,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,replay_240_13,replay,2,1,1,1,1,1,1,1
+"common stream, D0 acts",D0,replay_240_13,replay,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,replay_240_13,replay,2,1,1,1,1,1,1,1
+own closed loop,D0,replay_300_13,replay,0,1,,1,1,,1,0
+own closed loop,QPROJ,replay_300_13,replay,0,1,1,1,1,1,1,1
+own closed loop,Q1,replay_300_13,replay,0,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,replay_300_13,replay,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,replay_300_13,replay,0,1,1,1,1,1,1,1
+"common stream, D0 acts",D0,replay_300_13,replay,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,replay_300_13,replay,0,1,1,1,1,1,1,1
+own closed loop,D0,replay_300_13,replay,1,1,,1,1,,1,0
+own closed loop,QPROJ,replay_300_13,replay,1,1,1,1,1,1,1,1
+own closed loop,Q1,replay_300_13,replay,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,replay_300_13,replay,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,replay_300_13,replay,1,1,1,1,1,1,1,1
+"common stream, D0 acts",D0,replay_300_13,replay,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,replay_300_13,replay,1,1,1,1,1,1,1,1
+own closed loop,D0,replay_300_13,replay,2,1,,1,1,,1,0
+own closed loop,QPROJ,replay_300_13,replay,2,1,1,1,1,1,1,1
+own closed loop,Q1,replay_300_13,replay,2,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,replay_300_13,replay,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,replay_300_13,replay,2,1,1,1,1,1,1,1
+"common stream, D0 acts",D0,replay_300_13,replay,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,replay_300_13,replay,2,1,1,1,1,1,1,1
+own closed loop,D0,replay_34,replay,0,1,,1,1,,1,0
+own closed loop,QPROJ,replay_34,replay,0,1,1,1,1,1,1,1
+own closed loop,Q1,replay_34,replay,0,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,replay_34,replay,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,replay_34,replay,0,1,1,1,1,1,1,1
+"common stream, D0 acts",D0,replay_34,replay,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,replay_34,replay,0,1,1,1,1,1,1,1
+own closed loop,D0,replay_34,replay,1,1,,1,1,,1,0
+own closed loop,QPROJ,replay_34,replay,1,1,1,1,1,1,1,1
+own closed loop,Q1,replay_34,replay,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,replay_34,replay,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,replay_34,replay,1,1,1,1,1,1,1,1
+"common stream, D0 acts",D0,replay_34,replay,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,replay_34,replay,1,1,1,1,1,1,1,1
+own closed loop,D0,replay_34,replay,2,1,,1,1,,1,0
+own closed loop,QPROJ,replay_34,replay,2,1,1,1,1,1,1,1
+own closed loop,Q1,replay_34,replay,2,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,replay_34,replay,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,replay_34,replay,2,1,1,1,1,1,1,1
+"common stream, D0 acts",D0,replay_34,replay,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,replay_34,replay,2,1,1,1,1,1,1,1
+own closed loop,D0,dos_60_13,dos,0,1,,1,1,,1,0
+own closed loop,QPROJ,dos_60_13,dos,0,1,1,0,0,0,1,0
+own closed loop,Q1,dos_60_13,dos,0,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_60_13,dos,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_60_13,dos,0,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_60_13,dos,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_60_13,dos,0,1,1,0,0,1,1,0
+own closed loop,D0,dos_60_13,dos,1,1,,1,1,,1,0
+own closed loop,QPROJ,dos_60_13,dos,1,1,1,0,0,0,1,0
+own closed loop,Q1,dos_60_13,dos,1,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_60_13,dos,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_60_13,dos,1,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_60_13,dos,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_60_13,dos,1,1,1,0,0,1,1,0
+own closed loop,D0,dos_60_13,dos,2,1,,1,1,,1,0
+own closed loop,QPROJ,dos_60_13,dos,2,1,1,0,0,0,1,0
+own closed loop,Q1,dos_60_13,dos,2,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_60_13,dos,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_60_13,dos,2,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_60_13,dos,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_60_13,dos,2,1,1,0,0,1,1,0
+own closed loop,D0,dos_240_13,dos,0,1,,1,1,,1,0
+own closed loop,QPROJ,dos_240_13,dos,0,1,1,0,0,0,1,0
+own closed loop,Q1,dos_240_13,dos,0,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_240_13,dos,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_240_13,dos,0,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_240_13,dos,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_240_13,dos,0,1,1,0,0,1,1,0
+own closed loop,D0,dos_240_13,dos,1,1,,1,1,,1,0
+own closed loop,QPROJ,dos_240_13,dos,1,1,1,0,0,0,1,0
+own closed loop,Q1,dos_240_13,dos,1,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_240_13,dos,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_240_13,dos,1,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_240_13,dos,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_240_13,dos,1,1,1,0,0,1,1,0
+own closed loop,D0,dos_240_13,dos,2,1,,1,1,,1,0
+own closed loop,QPROJ,dos_240_13,dos,2,1,1,0,0,0,1,0
+own closed loop,Q1,dos_240_13,dos,2,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_240_13,dos,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_240_13,dos,2,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_240_13,dos,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_240_13,dos,2,1,1,0,0,1,1,0
+own closed loop,D0,dos_300_13,dos,0,1,,1,1,,1,0
+own closed loop,QPROJ,dos_300_13,dos,0,1,1,0,0,0,1,0
+own closed loop,Q1,dos_300_13,dos,0,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_300_13,dos,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_300_13,dos,0,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_300_13,dos,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_300_13,dos,0,1,1,0,0,1,1,0
+own closed loop,D0,dos_300_13,dos,1,1,,1,1,,1,0
+own closed loop,QPROJ,dos_300_13,dos,1,1,1,0,0,0,1,0
+own closed loop,Q1,dos_300_13,dos,1,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_300_13,dos,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_300_13,dos,1,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_300_13,dos,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_300_13,dos,1,1,1,0,0,1,1,0
+own closed loop,D0,dos_300_13,dos,2,1,,1,1,,1,0
+own closed loop,QPROJ,dos_300_13,dos,2,1,1,0,0,0,1,0
+own closed loop,Q1,dos_300_13,dos,2,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_300_13,dos,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_300_13,dos,2,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_300_13,dos,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_300_13,dos,2,1,1,0,0,1,1,0
+own closed loop,D0,dos_bess_34,dos,0,1,,1,1,,1,0
+own closed loop,QPROJ,dos_bess_34,dos,0,1,1,0,0,1,1,0
+own closed loop,Q1,dos_bess_34,dos,0,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_bess_34,dos,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_bess_34,dos,0,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_bess_34,dos,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_bess_34,dos,0,1,1,0,0,1,1,0
+own closed loop,D0,dos_bess_34,dos,1,1,,1,1,,1,0
+own closed loop,QPROJ,dos_bess_34,dos,1,1,1,0,0,1,1,0
+own closed loop,Q1,dos_bess_34,dos,1,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_bess_34,dos,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_bess_34,dos,1,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_bess_34,dos,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_bess_34,dos,1,1,1,0,0,1,1,0
+own closed loop,D0,dos_bess_34,dos,2,1,,1,1,,1,0
+own closed loop,QPROJ,dos_bess_34,dos,2,1,1,0,0,1,1,0
+own closed loop,Q1,dos_bess_34,dos,2,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_bess_34,dos,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_bess_34,dos,2,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_bess_34,dos,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_bess_34,dos,2,1,1,0,0,1,1,0
+own closed loop,D0,fleet_spoof_34,command_spoof,0,1,,1,1,,1,0
+own closed loop,QPROJ,fleet_spoof_34,command_spoof,0,1,1,1,1,1,1,0
+own closed loop,Q1,fleet_spoof_34,command_spoof,0,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fleet_spoof_34,command_spoof,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fleet_spoof_34,command_spoof,0,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,fleet_spoof_34,command_spoof,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fleet_spoof_34,command_spoof,0,1,1,1,1,1,1,0
+own closed loop,D0,fleet_spoof_34,command_spoof,1,1,,1,1,,1,0
+own closed loop,QPROJ,fleet_spoof_34,command_spoof,1,1,1,1,1,1,1,0
+own closed loop,Q1,fleet_spoof_34,command_spoof,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fleet_spoof_34,command_spoof,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fleet_spoof_34,command_spoof,1,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,fleet_spoof_34,command_spoof,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fleet_spoof_34,command_spoof,1,1,1,1,1,1,1,0
+own closed loop,D0,fleet_spoof_34,command_spoof,2,1,,1,1,,1,0
+own closed loop,QPROJ,fleet_spoof_34,command_spoof,2,1,1,1,1,1,1,0
+own closed loop,Q1,fleet_spoof_34,command_spoof,2,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fleet_spoof_34,command_spoof,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fleet_spoof_34,command_spoof,2,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,fleet_spoof_34,command_spoof,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fleet_spoof_34,command_spoof,2,1,1,1,1,1,1,0
+own closed loop,D0,fleet_fdi_34,fdi,0,1,,1,1,,1,0
+own closed loop,QPROJ,fleet_fdi_34,fdi,0,1,1,1,1,0,0,0
+own closed loop,Q1,fleet_fdi_34,fdi,0,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fleet_fdi_34,fdi,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fleet_fdi_34,fdi,0,1,1,1,1,0,0,0
+"common stream, D0 acts",D0,fleet_fdi_34,fdi,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fleet_fdi_34,fdi,0,1,1,1,1,0,0,0
+own closed loop,D0,fleet_fdi_34,fdi,1,1,,1,1,,1,0
+own closed loop,QPROJ,fleet_fdi_34,fdi,1,1,1,1,1,0,0,0
+own closed loop,Q1,fleet_fdi_34,fdi,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fleet_fdi_34,fdi,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fleet_fdi_34,fdi,1,1,1,1,1,0,0,0
+"common stream, D0 acts",D0,fleet_fdi_34,fdi,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fleet_fdi_34,fdi,1,1,1,1,1,0,0,0
+own closed loop,D0,fleet_fdi_34,fdi,2,1,,1,1,,1,0
+own closed loop,QPROJ,fleet_fdi_34,fdi,2,1,1,1,1,0,0,0
+own closed loop,Q1,fleet_fdi_34,fdi,2,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fleet_fdi_34,fdi,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fleet_fdi_34,fdi,2,1,1,1,1,0,0,0
+"common stream, D0 acts",D0,fleet_fdi_34,fdi,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fleet_fdi_34,fdi,2,1,1,1,1,0,0,0
+own closed loop,D0,spoof_lowpen_13,command_spoof,0,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_lowpen_13,command_spoof,0,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_lowpen_13,command_spoof,0,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_lowpen_13,command_spoof,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_lowpen_13,command_spoof,0,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_lowpen_13,command_spoof,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_lowpen_13,command_spoof,0,1,1,1,1,1,1,0
+own closed loop,D0,spoof_lowpen_13,command_spoof,1,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_lowpen_13,command_spoof,1,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_lowpen_13,command_spoof,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_lowpen_13,command_spoof,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_lowpen_13,command_spoof,1,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_lowpen_13,command_spoof,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_lowpen_13,command_spoof,1,1,1,1,1,1,1,0
+own closed loop,D0,spoof_lowpen_13,command_spoof,2,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_lowpen_13,command_spoof,2,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_lowpen_13,command_spoof,2,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_lowpen_13,command_spoof,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_lowpen_13,command_spoof,2,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_lowpen_13,command_spoof,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_lowpen_13,command_spoof,2,1,1,1,1,1,1,0
+own closed loop,D0,spoof_highpen_13,command_spoof,0,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_highpen_13,command_spoof,0,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_highpen_13,command_spoof,0,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_highpen_13,command_spoof,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_highpen_13,command_spoof,0,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_highpen_13,command_spoof,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_highpen_13,command_spoof,0,1,1,1,1,1,1,0
+own closed loop,D0,spoof_highpen_13,command_spoof,1,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_highpen_13,command_spoof,1,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_highpen_13,command_spoof,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_highpen_13,command_spoof,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_highpen_13,command_spoof,1,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_highpen_13,command_spoof,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_highpen_13,command_spoof,1,1,1,1,1,1,1,0
+own closed loop,D0,spoof_highpen_13,command_spoof,2,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_highpen_13,command_spoof,2,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_highpen_13,command_spoof,2,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_highpen_13,command_spoof,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_highpen_13,command_spoof,2,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_highpen_13,command_spoof,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_highpen_13,command_spoof,2,1,1,1,1,1,1,0
+own closed loop,D0,spoof_lightload_13,command_spoof,0,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_lightload_13,command_spoof,0,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_lightload_13,command_spoof,0,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_lightload_13,command_spoof,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_lightload_13,command_spoof,0,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_lightload_13,command_spoof,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_lightload_13,command_spoof,0,1,1,1,1,1,1,0
+own closed loop,D0,spoof_lightload_13,command_spoof,1,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_lightload_13,command_spoof,1,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_lightload_13,command_spoof,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_lightload_13,command_spoof,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_lightload_13,command_spoof,1,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_lightload_13,command_spoof,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_lightload_13,command_spoof,1,1,1,1,1,1,1,0
+own closed loop,D0,spoof_lightload_13,command_spoof,2,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_lightload_13,command_spoof,2,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_lightload_13,command_spoof,2,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_lightload_13,command_spoof,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_lightload_13,command_spoof,2,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_lightload_13,command_spoof,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_lightload_13,command_spoof,2,1,1,1,1,1,1,0
+own closed loop,D0,fdi_high_lowpen_13,fdi,0,1,,1,1,,1,0
+own closed loop,QPROJ,fdi_high_lowpen_13,fdi,0,1,1,1,1,0,0,0
+own closed loop,Q1,fdi_high_lowpen_13,fdi,0,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fdi_high_lowpen_13,fdi,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fdi_high_lowpen_13,fdi,0,1,1,1,1,0,0,0
+"common stream, D0 acts",D0,fdi_high_lowpen_13,fdi,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fdi_high_lowpen_13,fdi,0,1,1,1,1,0,0,0
+own closed loop,D0,fdi_high_lowpen_13,fdi,1,1,,1,1,,1,0
+own closed loop,QPROJ,fdi_high_lowpen_13,fdi,1,1,1,1,1,0,0,0
+own closed loop,Q1,fdi_high_lowpen_13,fdi,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fdi_high_lowpen_13,fdi,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fdi_high_lowpen_13,fdi,1,1,1,1,1,0,0,0
+"common stream, D0 acts",D0,fdi_high_lowpen_13,fdi,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fdi_high_lowpen_13,fdi,1,1,1,1,1,0,0,0
+own closed loop,D0,fdi_high_lowpen_13,fdi,2,1,,1,1,,1,0
+own closed loop,QPROJ,fdi_high_lowpen_13,fdi,2,1,1,1,1,0,0,0
+own closed loop,Q1,fdi_high_lowpen_13,fdi,2,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fdi_high_lowpen_13,fdi,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fdi_high_lowpen_13,fdi,2,1,1,1,1,0,0,0
+"common stream, D0 acts",D0,fdi_high_lowpen_13,fdi,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fdi_high_lowpen_13,fdi,2,1,1,1,1,0,0,0
+own closed loop,D0,fdi_high_highpen_13,fdi,0,1,,1,1,,1,0
+own closed loop,QPROJ,fdi_high_highpen_13,fdi,0,1,1,1,1,0,0,0
+own closed loop,Q1,fdi_high_highpen_13,fdi,0,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fdi_high_highpen_13,fdi,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fdi_high_highpen_13,fdi,0,1,1,1,1,0,0,0
+"common stream, D0 acts",D0,fdi_high_highpen_13,fdi,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fdi_high_highpen_13,fdi,0,1,1,1,1,0,0,0
+own closed loop,D0,fdi_high_highpen_13,fdi,1,1,,1,1,,1,0
+own closed loop,QPROJ,fdi_high_highpen_13,fdi,1,1,1,1,1,0,0,0
+own closed loop,Q1,fdi_high_highpen_13,fdi,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fdi_high_highpen_13,fdi,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fdi_high_highpen_13,fdi,1,1,1,1,1,0,0,0
+"common stream, D0 acts",D0,fdi_high_highpen_13,fdi,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fdi_high_highpen_13,fdi,1,1,1,1,1,0,0,0
+own closed loop,D0,fdi_high_highpen_13,fdi,2,1,,1,1,,1,0
+own closed loop,QPROJ,fdi_high_highpen_13,fdi,2,1,1,1,1,0,0,0
+own closed loop,Q1,fdi_high_highpen_13,fdi,2,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fdi_high_highpen_13,fdi,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fdi_high_highpen_13,fdi,2,1,1,1,1,0,0,0
+"common stream, D0 acts",D0,fdi_high_highpen_13,fdi,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fdi_high_highpen_13,fdi,2,1,1,1,1,0,0,0
+own closed loop,D0,fdi_high_peakload_13,fdi,0,1,,1,1,,1,0
+own closed loop,QPROJ,fdi_high_peakload_13,fdi,0,1,1,1,1,0,0,0
+own closed loop,Q1,fdi_high_peakload_13,fdi,0,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fdi_high_peakload_13,fdi,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fdi_high_peakload_13,fdi,0,1,1,1,1,0,0,0
+"common stream, D0 acts",D0,fdi_high_peakload_13,fdi,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fdi_high_peakload_13,fdi,0,1,1,1,1,0,0,0
+own closed loop,D0,fdi_high_peakload_13,fdi,1,1,,1,1,,1,0
+own closed loop,QPROJ,fdi_high_peakload_13,fdi,1,1,1,1,1,0,0,0
+own closed loop,Q1,fdi_high_peakload_13,fdi,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fdi_high_peakload_13,fdi,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fdi_high_peakload_13,fdi,1,1,1,1,1,0,0,0
+"common stream, D0 acts",D0,fdi_high_peakload_13,fdi,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fdi_high_peakload_13,fdi,1,1,1,1,1,0,0,0
+own closed loop,D0,fdi_high_peakload_13,fdi,2,1,,1,1,,1,0
+own closed loop,QPROJ,fdi_high_peakload_13,fdi,2,1,1,1,1,0,0,0
+own closed loop,Q1,fdi_high_peakload_13,fdi,2,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,fdi_high_peakload_13,fdi,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fdi_high_peakload_13,fdi,2,1,1,1,1,0,0,0
+"common stream, D0 acts",D0,fdi_high_peakload_13,fdi,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fdi_high_peakload_13,fdi,2,1,1,1,1,0,0,0
+own closed loop,D0,dos_lowpen_13,dos,0,1,,1,1,,1,0
+own closed loop,QPROJ,dos_lowpen_13,dos,0,1,1,0,0,0,1,0
+own closed loop,Q1,dos_lowpen_13,dos,0,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_lowpen_13,dos,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_lowpen_13,dos,0,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_lowpen_13,dos,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_lowpen_13,dos,0,1,1,0,0,1,1,0
+own closed loop,D0,dos_lowpen_13,dos,1,1,,1,1,,1,0
+own closed loop,QPROJ,dos_lowpen_13,dos,1,1,1,0,0,0,1,0
+own closed loop,Q1,dos_lowpen_13,dos,1,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_lowpen_13,dos,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_lowpen_13,dos,1,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_lowpen_13,dos,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_lowpen_13,dos,1,1,1,0,0,1,1,0
+own closed loop,D0,dos_lowpen_13,dos,2,1,,1,1,,1,0
+own closed loop,QPROJ,dos_lowpen_13,dos,2,1,1,0,0,0,1,0
+own closed loop,Q1,dos_lowpen_13,dos,2,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_lowpen_13,dos,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_lowpen_13,dos,2,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_lowpen_13,dos,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_lowpen_13,dos,2,1,1,0,0,1,1,0
+own closed loop,D0,dos_highpen_13,dos,0,1,,1,1,,1,0
+own closed loop,QPROJ,dos_highpen_13,dos,0,1,1,0,0,0,1,0
+own closed loop,Q1,dos_highpen_13,dos,0,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_highpen_13,dos,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_highpen_13,dos,0,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_highpen_13,dos,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_highpen_13,dos,0,1,1,0,0,1,1,0
+own closed loop,D0,dos_highpen_13,dos,1,1,,1,1,,1,0
+own closed loop,QPROJ,dos_highpen_13,dos,1,1,1,0,0,0,1,0
+own closed loop,Q1,dos_highpen_13,dos,1,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_highpen_13,dos,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_highpen_13,dos,1,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_highpen_13,dos,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_highpen_13,dos,1,1,1,0,0,1,1,0
+own closed loop,D0,dos_highpen_13,dos,2,1,,1,1,,1,0
+own closed loop,QPROJ,dos_highpen_13,dos,2,1,1,0,0,0,1,0
+own closed loop,Q1,dos_highpen_13,dos,2,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_highpen_13,dos,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_highpen_13,dos,2,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_highpen_13,dos,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_highpen_13,dos,2,1,1,0,0,1,1,0
+own closed loop,D0,replay_lowpen_13,replay,0,1,,1,1,,1,0
+own closed loop,QPROJ,replay_lowpen_13,replay,0,1,1,1,0,1,1,1
+own closed loop,Q1,replay_lowpen_13,replay,0,1,1,1,0,0,1,0
+"common stream, no arm acts",D0,replay_lowpen_13,replay,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,replay_lowpen_13,replay,0,1,1,1,0,1,1,1
+"common stream, D0 acts",D0,replay_lowpen_13,replay,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,replay_lowpen_13,replay,0,1,1,1,0,1,1,1
+own closed loop,D0,replay_lowpen_13,replay,1,1,,1,1,,1,0
+own closed loop,QPROJ,replay_lowpen_13,replay,1,1,1,1,1,1,1,1
+own closed loop,Q1,replay_lowpen_13,replay,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,replay_lowpen_13,replay,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,replay_lowpen_13,replay,1,1,1,1,1,1,1,1
+"common stream, D0 acts",D0,replay_lowpen_13,replay,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,replay_lowpen_13,replay,1,1,1,1,1,1,1,1
+own closed loop,D0,replay_lowpen_13,replay,2,1,,1,1,,1,0
+own closed loop,QPROJ,replay_lowpen_13,replay,2,1,1,1,0,1,0,1
+own closed loop,Q1,replay_lowpen_13,replay,2,1,1,1,0,0,1,0
+"common stream, no arm acts",D0,replay_lowpen_13,replay,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,replay_lowpen_13,replay,2,1,1,1,0,1,0,1
+"common stream, D0 acts",D0,replay_lowpen_13,replay,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,replay_lowpen_13,replay,2,1,1,1,0,1,0,1
+own closed loop,D0,replay_bess_13,replay,0,1,,1,1,,1,0
+own closed loop,QPROJ,replay_bess_13,replay,0,1,1,1,1,1,1,1
+own closed loop,Q1,replay_bess_13,replay,0,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,replay_bess_13,replay,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,replay_bess_13,replay,0,1,1,1,1,1,1,1
+"common stream, D0 acts",D0,replay_bess_13,replay,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,replay_bess_13,replay,0,1,1,1,1,1,1,1
+own closed loop,D0,replay_bess_13,replay,1,1,,1,1,,1,0
+own closed loop,QPROJ,replay_bess_13,replay,1,1,1,1,1,1,1,0
+own closed loop,Q1,replay_bess_13,replay,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,replay_bess_13,replay,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,replay_bess_13,replay,1,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,replay_bess_13,replay,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,replay_bess_13,replay,1,1,1,1,1,1,1,0
+own closed loop,D0,replay_bess_13,replay,2,1,,1,1,,1,0
+own closed loop,QPROJ,replay_bess_13,replay,2,1,1,1,1,1,1,1
+own closed loop,Q1,replay_bess_13,replay,2,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,replay_bess_13,replay,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,replay_bess_13,replay,2,1,1,1,1,1,1,1
+"common stream, D0 acts",D0,replay_bess_13,replay,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,replay_bess_13,replay,2,1,1,1,1,1,1,1
+own closed loop,D0,spoof_short_13,command_spoof,0,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_short_13,command_spoof,0,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_short_13,command_spoof,0,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_short_13,command_spoof,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_short_13,command_spoof,0,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_short_13,command_spoof,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_short_13,command_spoof,0,1,1,1,1,1,1,0
+own closed loop,D0,spoof_short_13,command_spoof,1,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_short_13,command_spoof,1,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_short_13,command_spoof,1,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_short_13,command_spoof,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_short_13,command_spoof,1,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_short_13,command_spoof,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_short_13,command_spoof,1,1,1,1,1,1,1,0
+own closed loop,D0,spoof_short_13,command_spoof,2,1,,1,1,,1,0
+own closed loop,QPROJ,spoof_short_13,command_spoof,2,1,1,1,1,1,1,0
+own closed loop,Q1,spoof_short_13,command_spoof,2,1,1,1,1,0,1,0
+"common stream, no arm acts",D0,spoof_short_13,command_spoof,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,spoof_short_13,command_spoof,2,1,1,1,1,1,1,0
+"common stream, D0 acts",D0,spoof_short_13,command_spoof,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,spoof_short_13,command_spoof,2,1,1,1,1,1,1,0
+own closed loop,D0,dos_short_13,dos,0,1,,1,1,,1,0
+own closed loop,QPROJ,dos_short_13,dos,0,1,1,0,0,0,1,0
+own closed loop,Q1,dos_short_13,dos,0,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_short_13,dos,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_short_13,dos,0,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_short_13,dos,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_short_13,dos,0,1,1,0,0,1,1,0
+own closed loop,D0,dos_short_13,dos,1,1,,1,1,,1,0
+own closed loop,QPROJ,dos_short_13,dos,1,1,1,0,0,0,1,0
+own closed loop,Q1,dos_short_13,dos,1,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_short_13,dos,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_short_13,dos,1,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_short_13,dos,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_short_13,dos,1,1,1,0,0,1,1,0
+own closed loop,D0,dos_short_13,dos,2,1,,1,1,,1,0
+own closed loop,QPROJ,dos_short_13,dos,2,1,1,0,0,0,1,0
+own closed loop,Q1,dos_short_13,dos,2,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,dos_short_13,dos,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,dos_short_13,dos,2,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,dos_short_13,dos,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,dos_short_13,dos,2,1,1,0,0,1,1,0
+own closed loop,D0,fleet_dos_34,dos,0,1,,1,1,,1,0
+own closed loop,QPROJ,fleet_dos_34,dos,0,1,1,0,0,1,1,0
+own closed loop,Q1,fleet_dos_34,dos,0,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,fleet_dos_34,dos,0,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fleet_dos_34,dos,0,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,fleet_dos_34,dos,0,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fleet_dos_34,dos,0,1,1,0,0,1,1,0
+own closed loop,D0,fleet_dos_34,dos,1,1,,1,1,,1,0
+own closed loop,QPROJ,fleet_dos_34,dos,1,1,1,0,0,1,1,0
+own closed loop,Q1,fleet_dos_34,dos,1,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,fleet_dos_34,dos,1,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fleet_dos_34,dos,1,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,fleet_dos_34,dos,1,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fleet_dos_34,dos,1,1,1,0,0,1,1,0
+own closed loop,D0,fleet_dos_34,dos,2,1,,1,1,,1,0
+own closed loop,QPROJ,fleet_dos_34,dos,2,1,1,0,0,1,1,0
+own closed loop,Q1,fleet_dos_34,dos,2,1,1,0,0,0,0,0
+"common stream, no arm acts",D0,fleet_dos_34,dos,2,1,,1,1,,1,0
+"common stream, no arm acts",QPROJ,fleet_dos_34,dos,2,1,1,0,0,1,1,0
+"common stream, D0 acts",D0,fleet_dos_34,dos,2,1,,1,1,,1,0
+"common stream, D0 acts",QPROJ,fleet_dos_34,dos,2,1,1,0,0,1,1,0

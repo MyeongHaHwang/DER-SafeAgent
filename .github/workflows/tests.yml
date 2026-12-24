@@ -1,0 +1,85 @@
+name: Reproduce results
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      replay:
+        description: Run all CPU replays, excluding the optional power-flow solver
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: read
+
+env:
+  OMP_NUM_THREADS: "1"
+  MKL_NUM_THREADS: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  PYTHONUTF8: "1"
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Build and install the wheel
+        run: |
+          python -m pip install -r requirements-lock.txt matplotlib==3.10.9
+          python -m pip wheel --no-deps . --wheel-dir dist
+          python -m pip install --no-deps dist/*.whl
+          python -m pip check
+      - name: Exercise the installed CLI and example
+        run: |
+          der-safeagent demo --output outputs/demo
+          python examples/library_use.py
+          python -m der_safeagent simulate configs/evaluated_end_of_approval.json --output outputs/expiry
+      - name: Verify the paper results and redraw the panels
+        run: |
+          python -m der_safeagent verify --output outputs/verify
+          python scripts/check_release.py --results outputs/verify
+          python scripts/check_holm.py outputs/verify/results.json
+          python scripts/make_figures.py outputs/verify/results.json outputs/figures
+      - name: Test data validation, policies and reading
+        run: python -m pytest -q
+      - name: Check replay from stored generations
+        run: python -m der_safeagent replay reading --workers 2 --limit 8 --output outputs/replay
+
+  checkout-smoke:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: python scripts/check_release.py
+      - run: python -m pip install .
+      - run: python -m der_safeagent verify --integrity-only --output outputs/integrity
+      - run: python -m der_safeagent demo --output outputs/demo
+
+  full-replay:
+    if: github.event_name == 'workflow_dispatch' && inputs.replay
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements-lock.txt
+      - run: python -m pip install --no-deps .
+      - run: python -m der_safeagent replay all --workers 2 --output outputs/replay

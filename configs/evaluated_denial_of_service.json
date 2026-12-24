@@ -1,0 +1,16 @@
+{
+  "kind": "closed_loop",
+  "note": "One released configuration with the settings of the evaluation. The hold keeps a unit running without a heartbeat; this is an assumption about the device.",
+  "configuration": "S2-0150",
+  "arms": [
+    "direct",
+    "direct_dos_hold",
+    "policy",
+    "policy_dupwarn"
+  ],
+  "command_policy": "failed_only",
+  "device": {
+    "watchdog_s": 5,
+    "hold_exempt": true
+  }
+}

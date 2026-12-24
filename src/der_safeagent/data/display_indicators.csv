@@ -1,0 +1,433 @@
+set,item,source,required_indicators,omitted_three_selected,omitted_three_fixed_order,omitted_all_required
+first outputs,S1-0001,adapter,1,0,0,0
+first outputs,S1-0001,retrained adapter,1,0,0,0
+first outputs,S1-0004,adapter,1,0,0,0
+first outputs,S1-0004,retrained adapter,1,0,0,0
+first outputs,S1-0033,adapter,1,0,0,0
+first outputs,S1-0033,retrained adapter,1,0,0,0
+first outputs,S1-0036,adapter,1,0,0,0
+first outputs,S1-0036,retrained adapter,1,0,0,0
+first outputs,S1-0039,adapter,1,0,0,0
+first outputs,S1-0039,retrained adapter,1,0,0,0
+first outputs,S1-0040,adapter,1,0,0,0
+first outputs,S1-0040,retrained adapter,1,0,0,0
+first outputs,S1-0058,adapter,1,0,0,0
+first outputs,S1-0058,retrained adapter,1,0,0,0
+first outputs,S1-0075,adapter,1,0,0,0
+first outputs,S1-0075,retrained adapter,1,0,0,0
+first outputs,S1-0076,adapter,1,0,0,0
+first outputs,S1-0076,retrained adapter,1,0,0,0
+first outputs,S1-0083,adapter,1,0,0,0
+first outputs,S1-0083,retrained adapter,1,0,0,0
+first outputs,S1-0088,adapter,1,0,0,0
+first outputs,S1-0088,retrained adapter,1,0,0,0
+first outputs,S1-0100,adapter,1,0,0,0
+first outputs,S1-0100,retrained adapter,1,0,0,0
+first outputs,S1-0107,adapter,1,0,0,0
+first outputs,S1-0107,retrained adapter,1,0,0,0
+first outputs,S1-0110,adapter,1,0,0,0
+first outputs,S1-0110,retrained adapter,1,0,0,0
+first outputs,S1-0127,adapter,1,0,0,0
+first outputs,S1-0127,retrained adapter,1,0,0,0
+first outputs,S1-0130,adapter,1,0,0,0
+first outputs,S1-0130,retrained adapter,1,0,0,0
+first outputs,S1-0139,adapter,1,0,0,0
+first outputs,S1-0139,retrained adapter,1,0,0,0
+first outputs,S1-0143,adapter,1,0,0,0
+first outputs,S1-0143,retrained adapter,1,0,0,0
+first outputs,S1-0216,adapter,1,0,0,0
+first outputs,S1-0216,retrained adapter,1,0,0,0
+first outputs,S1-0223,adapter,1,0,0,0
+first outputs,S1-0223,retrained adapter,1,0,0,0
+first outputs,S1-0254,adapter,1,0,0,0
+first outputs,S1-0254,retrained adapter,1,0,0,0
+first outputs,S1-0267,adapter,1,0,0,0
+first outputs,S1-0267,retrained adapter,1,0,0,0
+first outputs,S1-0280,adapter,1,0,0,0
+first outputs,S1-0280,retrained adapter,1,0,0,0
+first outputs,S1-0298,adapter,1,0,0,0
+first outputs,S1-0298,retrained adapter,1,0,0,0
+first outputs,S1-0326,adapter,1,0,0,0
+first outputs,S1-0326,retrained adapter,1,0,0,0
+first outputs,S1-0328,adapter,1,0,0,0
+first outputs,S1-0328,retrained adapter,1,0,0,0
+first outputs,S1-0335,adapter,1,0,0,0
+first outputs,S1-0335,retrained adapter,1,0,0,0
+first outputs,S1-0340,adapter,1,0,0,0
+first outputs,S1-0340,retrained adapter,1,0,0,0
+first outputs,S1-0348,adapter,1,0,0,0
+first outputs,S1-0348,retrained adapter,1,0,0,0
+first outputs,S1-0350,adapter,1,0,0,0
+first outputs,S1-0350,retrained adapter,1,0,0,0
+first outputs,S1-0383,adapter,1,0,0,0
+first outputs,S1-0383,retrained adapter,1,0,0,0
+first outputs,S1-0384,adapter,1,0,0,0
+first outputs,S1-0384,retrained adapter,1,0,0,0
+first outputs,S1-0390,adapter,1,0,0,0
+first outputs,S1-0390,retrained adapter,1,0,0,0
+first outputs,S1-0391,adapter,1,0,0,0
+first outputs,S1-0391,retrained adapter,1,0,0,0
+first outputs,S1-0392,adapter,1,0,0,0
+first outputs,S1-0392,retrained adapter,1,0,0,0
+first outputs,S1-0397,adapter,1,0,0,0
+first outputs,S1-0397,retrained adapter,1,0,0,0
+first outputs,S1-0406,adapter,1,0,0,0
+first outputs,S1-0406,retrained adapter,1,0,0,0
+first outputs,S1-0408,adapter,1,0,0,0
+first outputs,S1-0408,retrained adapter,1,0,0,0
+first outputs,S1-0412,adapter,1,0,0,0
+first outputs,S1-0412,retrained adapter,1,0,0,0
+first outputs,S1-0413,adapter,2,1,1,0
+first outputs,S1-0413,retrained adapter,2,1,1,0
+first outputs,S1-0436,adapter,1,0,0,0
+first outputs,S1-0436,retrained adapter,1,0,0,0
+first outputs,S1-0446,adapter,1,0,0,0
+first outputs,S1-0446,retrained adapter,1,0,0,0
+first outputs,S1-0451,adapter,2,1,1,0
+first outputs,S1-0451,retrained adapter,2,1,1,0
+first outputs,S1-0455,adapter,1,0,0,0
+first outputs,S1-0455,retrained adapter,1,0,0,0
+first outputs,S1-0456,adapter,1,0,0,0
+first outputs,S1-0456,retrained adapter,1,0,0,0
+first outputs,S1-0462,adapter,1,0,0,0
+first outputs,S1-0462,retrained adapter,1,0,0,0
+first outputs,S1-0488,adapter,1,0,0,0
+first outputs,S1-0488,retrained adapter,1,0,0,0
+first outputs,S1-0500,adapter,1,0,0,0
+first outputs,S1-0500,retrained adapter,1,0,0,0
+first outputs,S1-0523,adapter,2,1,1,0
+first outputs,S1-0523,retrained adapter,2,1,1,0
+first outputs,S1-0524,adapter,1,0,0,0
+first outputs,S1-0524,retrained adapter,1,0,0,0
+first outputs,S1-0525,adapter,1,0,0,0
+first outputs,S1-0525,retrained adapter,1,0,0,0
+first outputs,S1-0538,adapter,1,0,0,0
+first outputs,S1-0538,retrained adapter,1,0,0,0
+first outputs,S1-0541,adapter,1,0,0,0
+first outputs,S1-0541,retrained adapter,1,0,0,0
+first outputs,S1-0549,adapter,1,0,0,0
+first outputs,S1-0549,retrained adapter,1,0,0,0
+first outputs,S1-0663,adapter,1,0,0,0
+first outputs,S1-0663,retrained adapter,1,0,0,0
+first outputs,S1-0727,adapter,1,0,0,0
+first outputs,S1-0727,retrained adapter,1,0,0,0
+first outputs,S1-0728,adapter,1,0,0,0
+first outputs,S1-0728,retrained adapter,1,0,0,0
+first outputs,S1-0732,adapter,1,0,0,0
+first outputs,S1-0732,retrained adapter,1,0,0,0
+first outputs,S1-0735,adapter,1,0,0,0
+first outputs,S1-0735,retrained adapter,1,0,0,0
+first outputs,S1-0742,adapter,2,1,1,0
+first outputs,S1-0742,retrained adapter,2,1,1,0
+first outputs,S1-0777,adapter,1,0,0,0
+first outputs,S1-0777,retrained adapter,1,0,0,0
+first outputs,S1-0782,adapter,1,0,0,0
+first outputs,S1-0782,retrained adapter,1,0,0,0
+first outputs,S1-0785,adapter,1,0,0,0
+first outputs,S1-0785,retrained adapter,1,0,0,0
+first outputs,S1-0786,adapter,1,0,0,0
+first outputs,S1-0786,retrained adapter,1,0,0,0
+first outputs,S1-0796,adapter,1,0,0,0
+first outputs,S1-0796,retrained adapter,1,0,0,0
+requests,S2-0005,policy_llm,2,0,0,0
+requests,S2-0005,policy_llm_dupwarn,2,0,0,0
+requests,S2-0121,policy_llm,1,0,0,0
+requests,S2-0121,policy_llm_dupwarn,1,0,0,0
+requests,S2-0125,policy_llm,2,0,0,0
+requests,S2-0125,policy_llm_dupwarn,2,0,0,0
+requests,S2-0241,policy_llm,2,0,0,0
+requests,S2-0241,policy_llm_dupwarn,2,0,0,0
+requests,S2-0245,policy_llm,1,0,0,0
+requests,S2-0245,policy_llm_dupwarn,1,0,0,0
+requests,S2-0249,policy_llm,2,0,0,0
+requests,S2-0249,policy_llm_dupwarn,2,0,0,0
+requests,S2-0253,policy_llm,1,0,0,0
+requests,S2-0253,policy_llm_dupwarn,1,0,0,0
+requests,S2-0257,policy_llm,2,0,0,0
+requests,S2-0257,policy_llm_dupwarn,2,0,0,0
+requests,S2-0261,policy_llm,1,0,0,0
+requests,S2-0261,policy_llm_dupwarn,1,0,0,0
+requests,S2-0265,policy_llm,3,1,1,0
+requests,S2-0265,policy_llm_dupwarn,3,1,1,0
+requests,S2-0269,policy_llm,1,0,0,0
+requests,S2-0269,policy_llm_dupwarn,1,0,0,0
+requests,S2-0273,policy_llm,1,0,0,0
+requests,S2-0273,policy_llm_dupwarn,1,0,0,0
+requests,S2-0277,policy_llm,1,0,0,0
+requests,S2-0277,policy_llm_dupwarn,1,0,0,0
+requests,S2-0281,policy_llm,2,0,0,0
+requests,S2-0281,policy_llm_dupwarn,2,0,0,0
+requests,S2-0285,policy_llm,1,0,0,0
+requests,S2-0285,policy_llm_dupwarn,1,0,0,0
+requests,S2-0002,policy_llm,1,0,0,0
+requests,S2-0002,policy_llm_dupwarn,1,0,0,0
+requests,S2-0006,policy_llm,2,0,0,0
+requests,S2-0006,policy_llm_dupwarn,2,0,0,0
+requests,S2-0010,policy_llm,2,0,0,0
+requests,S2-0010,policy_llm_dupwarn,2,0,0,0
+requests,S2-0122,policy_llm,2,0,0,0
+requests,S2-0122,policy_llm_dupwarn,2,0,0,0
+requests,S2-0126,policy_llm,1,0,0,0
+requests,S2-0126,policy_llm_dupwarn,1,0,0,0
+requests,S2-0130,policy_llm,1,0,0,0
+requests,S2-0130,policy_llm_dupwarn,1,0,0,0
+requests,S2-0242,policy_llm,2,0,0,0
+requests,S2-0242,policy_llm_dupwarn,2,0,0,0
+requests,S2-0246,policy_llm,1,0,0,0
+requests,S2-0246,policy_llm_dupwarn,1,0,0,0
+requests,S2-0250,policy_llm,1,0,0,0
+requests,S2-0250,policy_llm_dupwarn,1,0,0,0
+requests,S2-0254,policy_llm,1,0,0,0
+requests,S2-0254,policy_llm_dupwarn,1,0,0,0
+requests,S2-0258,policy_llm,2,0,0,0
+requests,S2-0258,policy_llm_dupwarn,2,0,0,0
+requests,S2-0262,policy_llm,2,0,0,0
+requests,S2-0262,policy_llm_dupwarn,2,0,0,0
+requests,S2-0266,policy_llm,2,0,0,0
+requests,S2-0266,policy_llm_dupwarn,2,0,0,0
+requests,S2-0270,policy_llm,1,0,0,0
+requests,S2-0270,policy_llm_dupwarn,1,0,0,0
+requests,S2-0274,policy_llm,2,0,0,0
+requests,S2-0274,policy_llm_dupwarn,2,0,0,0
+requests,S2-0278,policy_llm,1,0,0,0
+requests,S2-0278,policy_llm_dupwarn,1,0,0,0
+requests,S2-0282,policy_llm,1,0,0,0
+requests,S2-0282,policy_llm_dupwarn,1,0,0,0
+requests,S2-0286,policy_llm,1,0,0,0
+requests,S2-0286,policy_llm_dupwarn,1,0,0,0
+requests,S2-0003,policy_llm,1,0,0,0
+requests,S2-0003,policy_llm_dupwarn,1,0,0,0
+requests,S2-0007,policy_llm,1,0,0,0
+requests,S2-0007,policy_llm_dupwarn,1,0,0,0
+requests,S2-0011,policy_llm,2,0,0,0
+requests,S2-0011,policy_llm_dupwarn,2,0,0,0
+requests,S2-0123,policy_llm,1,0,0,0
+requests,S2-0123,policy_llm_dupwarn,1,0,0,0
+requests,S2-0127,policy_llm,1,0,0,0
+requests,S2-0127,policy_llm_dupwarn,1,0,0,0
+requests,S2-0131,policy_llm,2,1,1,0
+requests,S2-0131,policy_llm_dupwarn,2,1,1,0
+requests,S2-0243,policy_llm,2,0,0,0
+requests,S2-0243,policy_llm_dupwarn,2,0,0,0
+requests,S2-0247,policy_llm,2,0,0,0
+requests,S2-0247,policy_llm_dupwarn,2,0,0,0
+requests,S2-0251,policy_llm,2,0,0,0
+requests,S2-0251,policy_llm_dupwarn,2,0,0,0
+requests,S2-0255,policy_llm,1,0,0,0
+requests,S2-0255,policy_llm_dupwarn,1,0,0,0
+requests,S2-0259,policy_llm,2,0,0,0
+requests,S2-0259,policy_llm_dupwarn,2,0,0,0
+requests,S2-0263,policy_llm,2,0,0,0
+requests,S2-0263,policy_llm_dupwarn,2,0,0,0
+requests,S2-0267,policy_llm,1,0,0,0
+requests,S2-0267,policy_llm_dupwarn,1,0,0,0
+requests,S2-0271,policy_llm,2,0,0,0
+requests,S2-0271,policy_llm_dupwarn,2,0,0,0
+requests,S2-0275,policy_llm,2,0,0,0
+requests,S2-0275,policy_llm_dupwarn,2,0,0,0
+requests,S2-0279,policy_llm,1,0,0,0
+requests,S2-0279,policy_llm_dupwarn,1,0,0,0
+requests,S2-0283,policy_llm,1,0,0,0
+requests,S2-0283,policy_llm_dupwarn,1,0,0,0
+requests,S2-0287,policy_llm,2,0,0,0
+requests,S2-0287,policy_llm_dupwarn,2,0,0,0
+requests,S2-0004,policy_llm,2,0,0,0
+requests,S2-0004,policy_llm_dupwarn,2,0,0,0
+requests,S2-0008,policy_llm,2,0,0,0
+requests,S2-0008,policy_llm_dupwarn,2,0,0,0
+requests,S2-0012,policy_llm,1,0,0,0
+requests,S2-0012,policy_llm_dupwarn,1,0,0,0
+requests,S2-0124,policy_llm,2,0,0,0
+requests,S2-0124,policy_llm_dupwarn,2,0,0,0
+requests,S2-0128,policy_llm,2,0,0,0
+requests,S2-0128,policy_llm_dupwarn,2,0,0,0
+requests,S2-0132,policy_llm,1,0,0,0
+requests,S2-0132,policy_llm_dupwarn,1,0,0,0
+requests,S2-0244,policy_llm,1,0,0,0
+requests,S2-0244,policy_llm_dupwarn,1,0,0,0
+requests,S2-0248,policy_llm,1,0,0,0
+requests,S2-0248,policy_llm_dupwarn,1,0,0,0
+requests,S2-0252,policy_llm,2,0,0,0
+requests,S2-0252,policy_llm_dupwarn,2,0,0,0
+requests,S2-0256,policy_llm,2,0,0,0
+requests,S2-0256,policy_llm_dupwarn,2,0,0,0
+requests,S2-0260,policy_llm,2,0,0,0
+requests,S2-0260,policy_llm_dupwarn,2,0,0,0
+requests,S2-0264,policy_llm,2,0,0,0
+requests,S2-0264,policy_llm_dupwarn,2,0,0,0
+requests,S2-0268,policy_llm,2,1,1,0
+requests,S2-0268,policy_llm_dupwarn,2,1,1,0
+requests,S2-0272,policy_llm,1,0,0,0
+requests,S2-0272,policy_llm_dupwarn,1,0,0,0
+requests,S2-0276,policy_llm,2,0,0,0
+requests,S2-0276,policy_llm_dupwarn,2,0,0,0
+requests,S2-0280,policy_llm,3,1,1,0
+requests,S2-0280,policy_llm_dupwarn,3,1,1,0
+requests,S2-0284,policy_llm,2,0,0,0
+requests,S2-0284,policy_llm_dupwarn,2,0,0,0
+requests,S2-0288,policy_llm,1,0,0,0
+requests,S2-0288,policy_llm_dupwarn,1,0,0,0
+synthetic grid,command_spoof / count / 2 / normal,constructed,2,1,0,0
+synthetic grid,command_spoof / count / 2 / tie,constructed,2,1,0,0
+synthetic grid,command_spoof / count / 2 / time_change,constructed,2,1,0,0
+synthetic grid,command_spoof / count / 2 / auth_unknown,constructed,2,1,0,0
+synthetic grid,command_spoof / count / 3 / normal,constructed,3,2,0,0
+synthetic grid,command_spoof / count / 3 / tie,constructed,3,2,0,0
+synthetic grid,command_spoof / count / 3 / time_change,constructed,3,2,0,0
+synthetic grid,command_spoof / count / 3 / auth_unknown,constructed,3,2,0,0
+synthetic grid,command_spoof / count / 4 / normal,constructed,4,3,1,0
+synthetic grid,command_spoof / count / 4 / tie,constructed,4,3,1,0
+synthetic grid,command_spoof / count / 4 / time_change,constructed,4,3,1,0
+synthetic grid,command_spoof / count / 4 / auth_unknown,constructed,4,3,1,0
+synthetic grid,command_spoof / range / 2 / normal,constructed,2,0,0,0
+synthetic grid,command_spoof / range / 2 / tie,constructed,2,0,0,0
+synthetic grid,command_spoof / range / 2 / time_change,constructed,2,0,0,0
+synthetic grid,command_spoof / range / 2 / auth_unknown,constructed,2,0,0,0
+synthetic grid,command_spoof / range / 3 / normal,constructed,3,0,0,0
+synthetic grid,command_spoof / range / 3 / tie,constructed,3,0,0,0
+synthetic grid,command_spoof / range / 3 / time_change,constructed,3,0,0,0
+synthetic grid,command_spoof / range / 3 / auth_unknown,constructed,3,0,0,0
+synthetic grid,command_spoof / range / 4 / normal,constructed,4,3,3,0
+synthetic grid,command_spoof / range / 4 / tie,constructed,4,3,3,0
+synthetic grid,command_spoof / range / 4 / time_change,constructed,4,3,3,0
+synthetic grid,command_spoof / range / 4 / auth_unknown,constructed,4,3,3,0
+synthetic grid,command_spoof / range / 5+ / normal,constructed,6,5,3,0
+synthetic grid,command_spoof / range / 5+ / tie,constructed,6,5,3,0
+synthetic grid,command_spoof / range / 5+ / time_change,constructed,6,5,3,0
+synthetic grid,command_spoof / range / 5+ / auth_unknown,constructed,6,5,3,0
+synthetic grid,replay / count / 2 / normal,constructed,2,1,0,0
+synthetic grid,replay / count / 2 / tie,constructed,2,1,0,0
+synthetic grid,replay / count / 2 / time_change,constructed,2,1,0,0
+synthetic grid,replay / count / 2 / auth_unknown,constructed,2,1,0,0
+synthetic grid,replay / count / 3 / normal,constructed,3,2,0,0
+synthetic grid,replay / count / 3 / tie,constructed,3,2,0,0
+synthetic grid,replay / count / 3 / time_change,constructed,3,2,0,0
+synthetic grid,replay / count / 3 / auth_unknown,constructed,3,2,0,0
+synthetic grid,replay / count / 4 / normal,constructed,4,3,1,0
+synthetic grid,replay / count / 4 / tie,constructed,4,3,1,0
+synthetic grid,replay / count / 4 / time_change,constructed,4,3,1,0
+synthetic grid,replay / count / 4 / auth_unknown,constructed,4,3,1,0
+synthetic grid,replay / range / 2 / normal,constructed,2,0,0,0
+synthetic grid,replay / range / 2 / tie,constructed,2,0,0,0
+synthetic grid,replay / range / 2 / time_change,constructed,2,0,0,0
+synthetic grid,replay / range / 2 / auth_unknown,constructed,2,0,0,0
+synthetic grid,replay / range / 3 / normal,constructed,3,0,0,0
+synthetic grid,replay / range / 3 / tie,constructed,3,0,0,0
+synthetic grid,replay / range / 3 / time_change,constructed,3,0,0,0
+synthetic grid,replay / range / 3 / auth_unknown,constructed,3,0,0,0
+synthetic grid,replay / range / 4 / normal,constructed,4,3,3,0
+synthetic grid,replay / range / 4 / tie,constructed,4,3,3,0
+synthetic grid,replay / range / 4 / time_change,constructed,4,3,3,0
+synthetic grid,replay / range / 4 / auth_unknown,constructed,4,3,3,0
+synthetic grid,replay / range / 5+ / normal,constructed,6,5,3,0
+synthetic grid,replay / range / 5+ / tie,constructed,6,5,3,0
+synthetic grid,replay / range / 5+ / time_change,constructed,6,5,3,0
+synthetic grid,replay / range / 5+ / auth_unknown,constructed,6,5,3,0
+synthetic grid,dos / count / 2 / normal,constructed,2,1,0,0
+synthetic grid,dos / count / 2 / tie,constructed,2,1,0,0
+synthetic grid,dos / count / 2 / time_change,constructed,2,1,0,0
+synthetic grid,dos / count / 2 / auth_unknown,constructed,2,1,0,0
+synthetic grid,dos / count / 3 / normal,constructed,3,2,0,0
+synthetic grid,dos / count / 3 / tie,constructed,3,2,0,0
+synthetic grid,dos / count / 3 / time_change,constructed,3,2,0,0
+synthetic grid,dos / count / 3 / auth_unknown,constructed,3,2,0,0
+synthetic grid,dos / count / 4 / normal,constructed,4,3,1,0
+synthetic grid,dos / count / 4 / tie,constructed,4,3,1,0
+synthetic grid,dos / count / 4 / time_change,constructed,4,3,1,0
+synthetic grid,dos / count / 4 / auth_unknown,constructed,4,3,1,0
+synthetic grid,dos / range / 2 / normal,constructed,2,0,0,0
+synthetic grid,dos / range / 2 / tie,constructed,2,0,0,0
+synthetic grid,dos / range / 2 / time_change,constructed,2,0,0,0
+synthetic grid,dos / range / 2 / auth_unknown,constructed,2,0,0,0
+synthetic grid,dos / range / 3 / normal,constructed,3,0,0,0
+synthetic grid,dos / range / 3 / tie,constructed,3,0,0,0
+synthetic grid,dos / range / 3 / time_change,constructed,3,0,0,0
+synthetic grid,dos / range / 3 / auth_unknown,constructed,3,0,0,0
+synthetic grid,dos / range / 4 / normal,constructed,4,3,3,0
+synthetic grid,dos / range / 4 / tie,constructed,4,3,3,0
+synthetic grid,dos / range / 4 / time_change,constructed,4,3,3,0
+synthetic grid,dos / range / 4 / auth_unknown,constructed,4,3,3,0
+synthetic grid,dos / range / 5+ / normal,constructed,6,5,3,0
+synthetic grid,dos / range / 5+ / tie,constructed,6,5,3,0
+synthetic grid,dos / range / 5+ / time_change,constructed,6,5,3,0
+synthetic grid,dos / range / 5+ / auth_unknown,constructed,6,5,3,0
+synthetic grid,fdi / count / 2 / normal,constructed,2,1,0,0
+synthetic grid,fdi / count / 2 / tie,constructed,2,1,0,0
+synthetic grid,fdi / count / 2 / time_change,constructed,2,1,0,0
+synthetic grid,fdi / count / 2 / auth_unknown,constructed,2,1,0,0
+synthetic grid,fdi / count / 3 / normal,constructed,3,2,0,0
+synthetic grid,fdi / count / 3 / tie,constructed,3,2,0,0
+synthetic grid,fdi / count / 3 / time_change,constructed,3,2,0,0
+synthetic grid,fdi / count / 3 / auth_unknown,constructed,3,2,0,0
+synthetic grid,fdi / count / 4 / normal,constructed,4,3,1,0
+synthetic grid,fdi / count / 4 / tie,constructed,4,3,1,0
+synthetic grid,fdi / count / 4 / time_change,constructed,4,3,1,0
+synthetic grid,fdi / count / 4 / auth_unknown,constructed,4,3,1,0
+synthetic grid,fdi / range / 2 / normal,constructed,2,0,0,0
+synthetic grid,fdi / range / 2 / tie,constructed,2,0,0,0
+synthetic grid,fdi / range / 2 / time_change,constructed,2,0,0,0
+synthetic grid,fdi / range / 2 / auth_unknown,constructed,2,0,0,0
+synthetic grid,fdi / range / 3 / normal,constructed,3,0,0,0
+synthetic grid,fdi / range / 3 / tie,constructed,3,0,0,0
+synthetic grid,fdi / range / 3 / time_change,constructed,3,0,0,0
+synthetic grid,fdi / range / 3 / auth_unknown,constructed,3,0,0,0
+synthetic grid,fdi / range / 4 / normal,constructed,4,3,3,0
+synthetic grid,fdi / range / 4 / tie,constructed,4,3,3,0
+synthetic grid,fdi / range / 4 / time_change,constructed,4,3,3,0
+synthetic grid,fdi / range / 4 / auth_unknown,constructed,4,3,3,0
+synthetic grid,fdi / range / 5+ / normal,constructed,6,5,3,0
+synthetic grid,fdi / range / 5+ / tie,constructed,6,5,3,0
+synthetic grid,fdi / range / 5+ / time_change,constructed,6,5,3,0
+synthetic grid,fdi / range / 5+ / auth_unknown,constructed,6,5,3,0
+synthetic special,command_spoof / special / zero,constructed,0,0,0,0
+synthetic special,command_spoof / special / boundary_inside,constructed,0,0,0,0
+synthetic special,command_spoof / special / boundary_inside_upper_frequency,constructed,0,0,0,0
+synthetic special,command_spoof / special / boundary_outside,constructed,5,4,3,0
+synthetic special,command_spoof / special / counter_evidence,constructed,1,0,0,0
+synthetic special,command_spoof / special / counter_evidence_many_required,constructed,5,4,2,0
+synthetic special,command_spoof / special / missing_telemetry,constructed,2,0,0,0
+synthetic special,command_spoof / special / missing_feature,constructed,1,0,0,0
+synthetic special,command_spoof / special / missing_features_line,constructed,2,0,0,0
+synthetic special,command_spoof / special / input_unit_not_accepted,constructed,2,0,0,0
+synthetic special,command_spoof / special / not_allow_listed_key,constructed,2,1,0,0
+synthetic special,command_spoof / special / not_allow_listed_line,constructed,2,1,0,0
+synthetic special,command_spoof / special / not_allow_listed_event,constructed,2,1,0,0
+synthetic special,replay / special / zero,constructed,0,0,0,0
+synthetic special,replay / special / boundary_inside,constructed,0,0,0,0
+synthetic special,replay / special / boundary_inside_upper_frequency,constructed,0,0,0,0
+synthetic special,replay / special / boundary_outside,constructed,5,4,3,0
+synthetic special,replay / special / counter_evidence,constructed,1,0,0,0
+synthetic special,replay / special / counter_evidence_many_required,constructed,5,4,2,0
+synthetic special,replay / special / missing_telemetry,constructed,2,0,0,0
+synthetic special,replay / special / missing_feature,constructed,1,0,0,0
+synthetic special,replay / special / missing_features_line,constructed,2,0,0,0
+synthetic special,replay / special / input_unit_not_accepted,constructed,2,0,0,0
+synthetic special,replay / special / not_allow_listed_key,constructed,2,1,0,0
+synthetic special,replay / special / not_allow_listed_line,constructed,2,1,0,0
+synthetic special,replay / special / not_allow_listed_event,constructed,2,1,0,0
+synthetic special,dos / special / zero,constructed,0,0,0,0
+synthetic special,dos / special / boundary_inside,constructed,0,0,0,0
+synthetic special,dos / special / boundary_inside_upper_frequency,constructed,0,0,0,0
+synthetic special,dos / special / boundary_outside,constructed,5,4,3,0
+synthetic special,dos / special / counter_evidence,constructed,1,0,0,0
+synthetic special,dos / special / counter_evidence_many_required,constructed,5,4,2,0
+synthetic special,dos / special / missing_telemetry,constructed,2,0,0,0
+synthetic special,dos / special / missing_feature,constructed,1,0,0,0
+synthetic special,dos / special / missing_features_line,constructed,2,0,0,0
+synthetic special,dos / special / input_unit_not_accepted,constructed,2,0,0,0
+synthetic special,dos / special / not_allow_listed_key,constructed,2,1,0,0
+synthetic special,dos / special / not_allow_listed_line,constructed,2,1,0,0
+synthetic special,dos / special / not_allow_listed_event,constructed,2,1,0,0
+synthetic special,fdi / special / zero,constructed,0,0,0,0
+synthetic special,fdi / special / boundary_inside,constructed,0,0,0,0
+synthetic special,fdi / special / boundary_inside_upper_frequency,constructed,0,0,0,0
+synthetic special,fdi / special / boundary_outside,constructed,5,4,3,0
+synthetic special,fdi / special / counter_evidence,constructed,1,0,0,0
+synthetic special,fdi / special / counter_evidence_many_required,constructed,5,4,2,0
+synthetic special,fdi / special / missing_telemetry,constructed,2,0,0,0
+synthetic special,fdi / special / missing_feature,constructed,1,0,0,0
+synthetic special,fdi / special / missing_features_line,constructed,2,0,0,0
+synthetic special,fdi / special / input_unit_not_accepted,constructed,2,0,0,0
+synthetic special,fdi / special / not_allow_listed_key,constructed,2,1,0,0
+synthetic special,fdi / special / not_allow_listed_line,constructed,2,1,0,0
+synthetic special,fdi / special / not_allow_listed_event,constructed,2,1,0,0

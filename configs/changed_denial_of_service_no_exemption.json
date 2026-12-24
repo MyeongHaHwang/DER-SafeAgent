@@ -1,0 +1,16 @@
+{
+  "kind": "closed_loop",
+  "note": "The same configuration without the exemption: a held unit also falls back when its heartbeat is lost, and the advantage of the hold disappears.",
+  "configuration": "S2-0150",
+  "arms": [
+    "direct",
+    "direct_dos_hold",
+    "policy",
+    "policy_dupwarn"
+  ],
+  "command_policy": "failed_only",
+  "device": {
+    "watchdog_s": 5,
+    "hold_exempt": false
+  }
+}
