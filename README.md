@@ -2,9 +2,9 @@
   <img src="./DER-SafeAgent_Logo.png" alt="DER-SafeAgent" width="600">
 </p>
 
-<h3 align="center">
+<h1 align="center">
   A simulation test bed for language-model-assisted incident response in distributed energy resources.
-</h3>
+</h1>
 
 <br>
 
